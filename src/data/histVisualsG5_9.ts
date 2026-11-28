@@ -1,7 +1,8 @@
 import type { Language } from '../types';
+import { supportText } from './visualI18n';
 
 type Pair = [string, string];
-const l = (lang: Language, p: Pair) => (lang === 'it' ? p[1] : p[0]);
+const l = (lang: Language, p: Pair) => supportText(p[0], p[1], lang);
 
 const svg = (label: string, body: string, h = 215) =>
   `<svg viewBox="0 0 640 ${h}" class="dia" role="img" aria-label="${label}">${body}</svg>`;

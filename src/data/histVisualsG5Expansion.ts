@@ -1,4 +1,5 @@
 import type { Language } from '../types';
+import { supportText } from './visualI18n';
 
 /**
  * Diagrams for the Grade 5 History missions added to follow the whole textbook
@@ -8,7 +9,7 @@ import type { Language } from '../types';
 type Pair = [string, string];
 type Column = { title: Pair; lines: [Pair, Pair, Pair] };
 
-const l = (lang: Language, p: Pair) => (lang === 'it' ? p[1] : p[0]);
+const l = (lang: Language, p: Pair) => supportText(p[0], p[1], lang);
 
 const panel = (x: number, y: number, w: number, h: number, stroke: string, bg = 'rgba(255,255,255,0.03)') =>
   `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${bg}" stroke="${stroke}" stroke-width="1.6"/>`;
