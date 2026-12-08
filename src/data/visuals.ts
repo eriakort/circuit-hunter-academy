@@ -12,6 +12,7 @@ import { animateVisual } from "./visualsMotion";
 
 import { PHYS_VISUAL_BUILDERS } from './physVisualsG9';
 import { MATH9_BUILDERS } from './mathVisualsG9';
+import { G5_SCIENCE_BUILDERS } from './grade5ScienceVisuals';
 import { getGhanaComputingVisual } from './ghanaComputingVisuals';
 let currentLang: Language = "en";
 const L: any = (x: any) => origL(x, currentLang);
@@ -890,6 +891,8 @@ B13: =A13*(1-$B$10)</p><p class="muted" style="font-size:14px;margin-top:6px">${
 for (const [key, build] of Object.entries(PHYS_VISUAL_BUILDERS)) VIS[key] = () => build(currentLang);
 // Italian Grade 9 Maths diagrams redrawn in mathVisualsG9.ts.
 for (const [key, build] of Object.entries(MATH9_BUILDERS)) VIS[key] = () => build(currentLang);
+// Italian Grade 5 Science opening-scene diagrams in grade5ScienceVisuals.ts.
+for (const [key, build] of Object.entries(G5_SCIENCE_BUILDERS)) VIS[key] = () => build(currentLang);
 
 export function getVisualHtml(key: string, lang: Language, missionId?: string): string {
   currentLang = lang;

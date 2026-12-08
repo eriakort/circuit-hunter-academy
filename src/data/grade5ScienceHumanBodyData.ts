@@ -10,7 +10,7 @@ const makeMission = (item: Input): Mission => ({
   id: item.id, arc: 0, sec: item.sec, pages: item.pages, hue: item.hue,
   horns: 2, eyes: 2, title: item.title, topic: item.topic, demon: item.demon, tech: item.tech,
   scenes: [
-    { who: 's', text: item.lessons[0] },
+    { who: 's', text: item.lessons[0], vis: item.id },
     { who: 's', text: item.lessons[1] },
     { who: 's', text: item.lessons[2] },
     { who: 'd', text: [

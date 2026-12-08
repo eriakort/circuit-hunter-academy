@@ -34,7 +34,7 @@ const makeMission = (item: MissionInput): Mission => ({
   demon: item.demon,
   tech: item.tech,
   scenes: [
-    { who: 's', text: item.lessons[0] },
+    { who: 's', text: item.lessons[0], vis: item.id },
     { who: 's', text: item.lessons[1] },
     { who: 's', text: item.lessons[2] },
     { who: 'd', text: [
