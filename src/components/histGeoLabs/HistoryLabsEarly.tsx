@@ -43,7 +43,7 @@ export const PolisExplorerLab: React.FC<Props> = ({ lang }) => {
       </div>
       <div className="cl-controls">
         <div className="cl-row">
-          <button type="button" className={`cl-btn ${city === 'athens' ? 'primary' : ''}`} onClick={() => setCity('athens')}>🦉 Athens</button>
+          <button type="button" className={`cl-btn ${city === 'athens' ? 'primary' : ''}`} onClick={() => setCity('athens')}>🦉 {pick(lang, 'Athens', 'Atene')}</button>
           <button type="button" className={`cl-btn ${city === 'sparta' ? 'primary' : ''}`} onClick={() => setCity('sparta')}>🛡️ Sparta</button>
         </div>
         <div className="cl-row">
@@ -75,7 +75,7 @@ export const EtruscanArchBuilderLab: React.FC<Props> = ({ lang }) => {
           {keystone ? (
             <polygon points="165,18 182,42 148,42" fill="#38ef7d" />
           ) : (
-            <text x="165" y="42" textAnchor="middle" fill="#ff6b8b" fontSize="14" fontWeight="800">⚠️ NO KEYSTONE!</text>
+            <text x="165" y="42" textAnchor="middle" fill="#ff6b8b" fontSize="14" fontWeight="800">⚠️ {pick(lang, 'NO KEYSTONE!', 'MANCA LA CHIAVE DI VOLTA!')}</text>
           )}
           <text x="165" y="138" textAnchor="middle" fill="#45d8ff" fontSize="12" fontWeight="700">
             {keystone ? pick(lang, 'Arch Locked ✓', 'Arco Stabile ✓') : pick(lang, 'Unstable Gap ✕', 'Crollo senza Chiave ✕')}
@@ -343,7 +343,7 @@ export const CleisthenesDemesLab: React.FC<Props> = ({ lang }) => {
             {mixed ? pick(lang, 'Rich nobles can no longer bully local votes!', 'Nessun clan locale può più comprare i voti!') : pick(lang, 'Wealthy families control neighborhood assemblies', 'Le famiglie ricche controllano i voti locali')}
           </text>
           <rect x="20" y="108" width="320" height="62" rx="10" fill="rgba(255,209,102,0.1)" stroke="#ffd166" />
-          <text x="180" y="136" textAnchor="middle" fill="#ffd166" fontSize="12" fontWeight="700">🏺 Ostraka Votes: {shards} {shards >= 6000 ? '→ 10-Yr Exile!' : '(< 6 000 Safe)'}</text>
+          <text x="180" y="136" textAnchor="middle" fill="#ffd166" fontSize="12" fontWeight="700">🏺 {pick(lang, 'Ostraka votes', 'Voti sugli ostraka')}: {shards} {shards >= 6000 ? pick(lang, '→ 10-year exile!', '→ 10 anni di esilio!') : pick(lang, '(< 6 000: safe)', '(< 6 000: salvo)')}</text>
         </svg>
       </div>
       <div className="cl-controls">
@@ -401,9 +401,9 @@ export const SpqrCheckVetoLab: React.FC<Props> = ({ lang }) => {
       <div className="cl-visual">
         <svg viewBox="0 0 360 190" role="img" aria-label={pick(lang, 'SPQR mutual checks and veto', 'Controlli reciproci nella Repubblica romana')}>
           <rect x="20" y="24" width="145" height="62" rx="10" fill="rgba(255,209,102,0.12)" stroke="#ffd166" />
-          <text x="92" y="54" textAnchor="middle" fill="#ffd166" fontSize="12" fontWeight="700">Consul II: {consulA === 'veto' ? '✋ VETO' : '✓ OK'}</text>
+          <text x="92" y="54" textAnchor="middle" fill="#ffd166" fontSize="12" fontWeight="700">{pick(lang, 'Consul II', 'Console II')}: {consulA === 'veto' ? '✋ VETO' : '✓ OK'}</text>
           <rect x="195" y="24" width="145" height="62" rx="10" fill="rgba(56,239,125,0.12)" stroke="#38ef7d" />
-          <text x="267" y="54" textAnchor="middle" fill="#38ef7d" fontSize="12" fontWeight="700">Tribune: {tribune === 'veto' ? '✋ VETO' : '✓ OK'}</text>
+          <text x="267" y="54" textAnchor="middle" fill="#38ef7d" fontSize="12" fontWeight="700">{pick(lang, 'Tribune', 'Tribuno')}: {tribune === 'veto' ? '✋ VETO' : '✓ OK'}</text>
           <rect x="35" y="108" width="290" height="58" rx="10" fill={blocked ? 'rgba(255,107,139,0.14)' : 'rgba(69,216,255,0.14)'} stroke={blocked ? '#ff6b8b' : '#45d8ff'} />
           <text x="180" y="142" textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="800">
             {blocked ? pick(lang, 'DECREE HALTED · NO ONE-MAN TYRANNY!', 'ATTO FERMATO · NESSUN POTERE ASSOLUTO!') : pick(lang, 'Proposal Approved by Consensus ✓', 'Proposta Approvata da Entrambi ✓')}

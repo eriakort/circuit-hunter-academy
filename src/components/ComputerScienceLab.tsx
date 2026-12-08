@@ -239,7 +239,7 @@ export const ComputerScienceLab: React.FC<Props> = ({ missionId, lang }) => {
 
   return <section className="cs-visual-lab" aria-label={t(lang,'Interactive computer science lab','Laboratorio interattivo di informatica')}>
     <header className="csl-heading">
-      <span>COMPUTER SCIENCE LAB · LABORATORIO DI INFORMATICA</span>
+      <span>{t(lang,'COMPUTER SCIENCE LAB','LABORATORIO DI INFORMATICA')}</span>
       <h3>{title}</h3>
       <p>{t(lang,'Experiment with the controls. Predict what will happen, then check the result.','Sperimenta con i controlli. Prima prevedi il risultato, poi verificalo.')}</p>
     </header>
@@ -253,18 +253,18 @@ export const ComputerScienceLab: React.FC<Props> = ({ missionId, lang }) => {
         </Panel>}
         {missionId === 'a2m1' && <Panel title={t(lang,'Switch each bit on or off','Accendi o spegni ogni bit')}>
           <div className="csl-bit-grid">{bits.map((bit,i)=><button type="button" key={i} className={bit?'active':''} onClick={()=>setBits(old=>old.map((v,j)=>i===j?1-v:v))}><small>{2**(7-i)}</small><strong>{bit}</strong><small>{bit?'ON':'OFF'}</small></button>)}</div>
-          <Readout label="Binary / Binario" value={bits.join('')}/><Readout label="Decimal / Decimale" value={binary}/>
+          <Readout label={t(lang,'Binary','Binario')} value={bits.join('')}/><Readout label={t(lang,'Decimal','Decimale')} value={binary}/>
           <p>{t(lang,'Each position is worth twice the position to its right. Add the values where the bit is 1.','Ogni posizione vale il doppio di quella alla sua destra. Somma i valori delle posizioni con bit uguale a 1.')}</p>
         </Panel>}
         {missionId === 'a2m2' && <Panel title={t(lang,'Turn a character into a code point','Trasforma un carattere in un codice')}>
           <label className="csl-input">{t(lang,'Try one character','Prova un carattere')}<input maxLength={2} value={character} onChange={e=>setCharacter(Array.from(e.target.value).slice(0,1).join(''))}/></label>
-          <Readout label="Unicode code point" value={'U+'+charCode.toString(16).toUpperCase().padStart(4,'0')}/>
-          <Readout label="Decimal value / Valore decimale" value={charCode}/>
+          <Readout label={t(lang,'Unicode code point','Punto di codice Unicode')} value={'U+'+charCode.toString(16).toUpperCase().padStart(4,'0')}/>
+          <Readout label={t(lang,'Decimal value','Valore decimale')} value={charCode}/>
           <p>{t(lang,'Unicode assigns a number to characters from many writing systems. ASCII is a smaller, older character set.','Unicode assegna un numero ai caratteri di molti sistemi di scrittura. ASCII è un insieme di caratteri più piccolo e più antico.')}</p>
         </Panel>}
         {missionId === 'a2m3' && <Panel title={t(lang,'Mix red, green and blue light','Mescola la luce rossa, verde e blu')}>
           <div className="csl-colour" style={{background:'rgb('+red+','+green+','+blue+')'}}/>
-          <Range label="Red / Rosso" value={red} min={0} max={255} onChange={setRed}/><Range label="Green / Verde" value={green} min={0} max={255} onChange={setGreen}/><Range label="Blue / Blu" value={blue} min={0} max={255} onChange={setBlue}/>
+          <Range label={t(lang,'Red','Rosso')} value={red} min={0} max={255} onChange={setRed}/><Range label={t(lang,'Green','Verde')} value={green} min={0} max={255} onChange={setGreen}/><Range label={t(lang,'Blue','Blu')} value={blue} min={0} max={255} onChange={setBlue}/>
           <Readout label="RGB" value={red+', '+green+', '+blue}/><Readout label="Hex" value={'#'+[red,green,blue].map(v=>v.toString(16).padStart(2,'0')).join('').toUpperCase()}/>
           <p>{t(lang,'Screens mix light (RGB). Equal high values move towards white; no light is black.','Gli schermi mescolano luce (RGB). Valori alti e uguali si avvicinano al bianco; senza luce si ottiene il nero.')}</p>
         </Panel>}
@@ -308,10 +308,10 @@ export const ComputerScienceLab: React.FC<Props> = ({ missionId, lang }) => {
           <p>{t(lang,'A VPN can protect traffic on some networks, but it does not replace HTTPS, safe behaviour or backups.','Una VPN può proteggere il traffico su alcune reti, ma non sostituisce HTTPS, comportamenti sicuri o backup.')}</p>
         </Panel>}
         {['c9m1','c9m2','c9m3'].includes(missionId) && <Panel title={t(lang,'Change the values and see the formula update','Modifica i valori e osserva la formula aggiornarsi')}>
-          <div className="csl-sheet"><div className="head">A</div><div className="head">B</div><div className="head">C</div><div>Item 1</div><div>{formulaA}</div><div>{formulaA*2}</div><div>Item 2</div><div>{formulaB}</div><div>{formulaB*2}</div><div className="sum">Total</div><div className="sum">{formulaA+formulaB}</div><div className="sum">{(formulaA+formulaB)*2}</div></div>
+          <div className="csl-sheet"><div className="head">A</div><div className="head">B</div><div className="head">C</div><div>{t(lang,'Item 1','Voce 1')}</div><div>{formulaA}</div><div>{formulaA*2}</div><div>{t(lang,'Item 2','Voce 2')}</div><div>{formulaB}</div><div>{formulaB*2}</div><div className="sum">{t(lang,'Total','Totale')}</div><div className="sum">{formulaA+formulaB}</div><div className="sum">{(formulaA+formulaB)*2}</div></div>
           <Range label="B2" value={formulaA} min={0} max={50} onChange={setFormulaA}/><Range label="B3" value={formulaB} min={0} max={50} onChange={setFormulaB}/>
           {missionId==='c9m2'&&<label className="csl-input">{t(lang,'Fill behaviour','Comportamento del riempimento')}<select value={fillMode} onChange={e=>setFillMode(e.target.value as typeof fillMode)}><option value="relative">{t(lang,'Relative reference: A1','Riferimento relativo: A1')}</option><option value="absolute">{t(lang,'Absolute reference: $A$1','Riferimento assoluto: $A$1')}</option></select></label>}
-          <Readout label={missionId==='c9m3'?'=IF(B2>10,"High","Low")':'=SUM(B2:B3)'} value={missionId==='c9m3'?(formulaA>10?'High / Alto':'Low / Basso'):formulaA+formulaB}/>
+          <Readout label={missionId==='c9m3'?t(lang,'=IF(B2>10,"High","Low")','=SE(B2>10;"Alto";"Basso")'):t(lang,'=SUM(B2:B3)','=SOMMA(B2:B3)')} value={missionId==='c9m3'?(formulaA>10?t(lang,'High','Alto'):t(lang,'Low','Basso')):formulaA+formulaB}/>
           <p>{missionId==='c9m2'?(fillMode==='relative'?t(lang,'Relative references change when copied to another cell.','I riferimenti relativi cambiano quando la formula viene copiata in un’altra cella.'):t(lang,'Absolute references stay fixed when a formula is copied.','I riferimenti assoluti restano fissi quando si copia una formula.')):t(lang,'A spreadsheet recalculates formulas when input cells change.','Un foglio di calcolo ricalcola le formule quando cambiano le celle di input.')}</p>
         </Panel>}
         {missionId === 'c7m1' && <Panel title={t(lang,'Choose a cloud service and the safest sharing permission','Scegli un servizio cloud e l’autorizzazione di condivisione più sicura')}>
@@ -391,7 +391,7 @@ export const ComputerScienceLab: React.FC<Props> = ({ missionId, lang }) => {
           <label className="csl-input">{t(lang,'Image and text layout','Disposizione di immagine e testo')}<select aria-label={t(lang,'Image and text layout','Disposizione di immagine e testo')} value={layoutWrap} onChange={e=>setLayoutWrap(e.target.value as typeof layoutWrap)}><option value="square">{t(lang,'Text wraps around image','Testo intorno all’immagine')}</option><option value="inline">{t(lang,'Image in line with text','Immagine in linea con il testo')}</option><option value="behind">{t(lang,'Image behind text','Immagine dietro al testo')}</option></select></label>
           <div className="csl-layout-preview"><div className="csl-layout-image">🌍</div><p className={layoutWrap}>{t(lang,'A page is easier to read when images support the text and do not hide important information.','Una pagina è più facile da leggere quando le immagini aiutano il testo e non nascondono informazioni importanti.')}</p></div>
           <label className="csl-input csl-check"><input type="checkbox" checked={layoutTable} onChange={e=>setLayoutTable(e.target.checked)}/>{t(lang,'Include a small data table','Inserisci una piccola tabella di dati')}</label>
-          {layoutTable && <table className="csl-mini-table"><thead><tr><th>{t(lang,'Planet','Pianeta')}</th><th>{t(lang,'Moons (example)','Lune (esempio)')}</th></tr></thead><tbody><tr><td>Earth / Terra</td><td>1</td></tr><tr><td>Mars / Marte</td><td>2</td></tr></tbody></table>}
+          {layoutTable && <table className="csl-mini-table"><thead><tr><th>{t(lang,'Planet','Pianeta')}</th><th>{t(lang,'Moons (example)','Lune (esempio)')}</th></tr></thead><tbody><tr><td>{t(lang,'Earth','Terra')}</td><td>1</td></tr><tr><td>{t(lang,'Mars','Marte')}</td><td>2</td></tr></tbody></table>}
           <label className="csl-check"><input type="checkbox" checked={layoutLink} onChange={e=>setLayoutLink(e.target.checked)}/>{t(lang,'Add a descriptive hyperlink','Aggiungi un collegamento descrittivo')}</label>
           <label className="csl-check"><input type="checkbox" checked={layoutEquation} onChange={e=>setLayoutEquation(e.target.checked)}/>{t(lang,'Insert an equation','Inserisci un’equazione')}</label>
           <Readout label={t(lang,'Document elements','Elementi del documento')} value={[layoutTable&&t(lang,'table','tabella'),layoutLink&&t(lang,'link','link'),layoutEquation&&t(lang,'equation','equazione')].filter(Boolean).join(' · ')||t(lang,'Text and image only','Solo testo e immagine')}/>

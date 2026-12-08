@@ -330,7 +330,7 @@ export const HIST10_MISSIONS: Mission[] = [
       {
         vis: 'hg10_feudal_pyramid',
         text: [
-          '<p>After Charlemagne died and Viking/Magyar raids struck, safety depended on local castles! Kings traded land (a <b>fief</b> / <i>feudo</i>) to loyal lords (<b>vassals</b>) in exchange for armored knights—forming the [[feudal system|sistema feudale]].</p>',
+          '<p>After Charlemagne died and Viking/Magyar raids struck, safety depended on local castles! Kings traded land (a <b>fief</b>) to loyal lords (<b>vassals</b>) in exchange for armored knights—forming the [[feudal system|sistema feudale]].</p>',
           '<p>Dopo Carlo Magno e le nuove incursioni, la difesa si spostò nei castelli locali! I re concedevano terre (<b>feudo</b>) ai nobili (<b>vassalli</b>) in cambio di cavalieri armati: nacque così la piramide del [[feudal system|sistema feudale]].</p>'
         ]
       },
@@ -441,7 +441,7 @@ export const HIST10_MISSIONS: Mission[] = [
         ['Rome, Paris, Madrid, and Lisbon', 'Roma, Parigi, Madrid e Lisbona'],
         ['Athens, Sparta, Corinth, and Rhodes', 'Atene, Sparta, Corinto e Rodi']
       ], ['Their coats of arms still appear together on the Italian Navy ensign today!', 'I loro quattro stemmi compaiono uniti nella bandiera della Marina Militare!']),
-      q('What were medieval "Guilds" (Arti / Corporazioni) inside an Italian Comune?', 'Che cosa erano le "Arti" (o Corporazioni) nei Comuni italiani?', [
+      q('What were medieval guilds inside an Italian commune?', 'Che cosa erano le "Arti" (o Corporazioni) nei Comuni italiani?', [
         ['Associations of skilled artisans and merchants setting quality rules, prices, and civic seats', 'Associazioni di artigiani e mercanti che regolavano qualità, prezzi e vita politica'],
         ['Painting museums for kings only', 'Musei riservati ai re'],
         ['Vikings sailing on lakes', 'Vichinghi sui laghi'],
@@ -513,7 +513,7 @@ export const HIST10_MISSIONS: Mission[] = [
         ['Napoleon crossed the Alps there', 'Vi passò Napoleone con i cannoni'],
         ['It ended the Roman Republic', 'Pose fine alla Repubblica romana'],
         ['Columbus sailed from Legnano', 'Colombo salpò da Legnano']
-      ], ['"Dall’Alpi a Sicilia dovunque è Legnano" recalls civic unity defending autonomy.', '"Dall’Alpi a Sicilia dovunque è Legnano" è citato nell’Inno di Mameli!']),
+      ], ['"From the Alps to Sicily, Legnano is everywhere" (a line of the Italian national anthem) recalls civic unity defending autonomy.', '"Dall’Alpi a Sicilia dovunque è Legnano" è citato nell’Inno di Mameli!']),
       q('Why was Frederick II called "Stupor Mundi" (Wonder of the World)?', 'Perché Federico II era chiamato "Stupor Mundi" (Meraviglia del Mondo)?', [
         ['For his multilingual court in Sicily uniting science, law, architecture, and early Italian poetry', 'Per la corte multiculturale siciliana tra scienza, leggi, Castel del Monte e poesia'],
         ['Because he banned all books', 'Perché vietò tutti i libri'],

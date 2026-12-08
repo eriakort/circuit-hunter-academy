@@ -288,7 +288,7 @@ export const HydrosphereBudgetLab: React.FC<Props> = ({ lang }) => {
           <text x="185" y="45" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="700">{pick(lang, '97% Salty Ocean · 2% Ice · <1% Liquid Freshwater!', '97% Mare Salato · 2% Ghiacci · <1% Acqua Dolce Liquida!')}</text>
           <rect x="20" y="74" width="320" height="54" rx="10" fill="rgba(255,209,102,0.12)" stroke="#ffd166" />
           <text x="180" y="106" textAnchor="middle" fill="#ffd166" fontSize="12" fontWeight="800">
-            🌊 Gulf Stream {gulfOn ? pick(lang, 'ON → Mild Norway & UK Ports ✓', 'ATTIVA → Coste Europee Miti ✓') : pick(lang, 'OFF → Frozen Icy Winters ❄️', 'SPENTA → Inverni Gelidi ❄️')}
+            🌊 {pick(lang, 'Gulf Stream', 'Corrente del Golfo')} {gulfOn ? pick(lang, 'ON → Mild Norway & UK Ports ✓', 'ATTIVA → Coste Europee Miti ✓') : pick(lang, 'OFF → Frozen Icy Winters ❄️', 'SPENTA → Inverni Gelidi ❄️')}
           </text>
           <text x="180" y="156" textAnchor="middle" fill="#38ef7d" fontSize="11.5" fontWeight="700">
             👕 + 🚿 {pick(lang, `Daily Water Footprint (1 T-shirt + shower): ~${virtualLiters.toLocaleString()} L`, `Impronta Idrica (1 maglietta + doccia): ~${virtualLiters.toLocaleString()} L`)}

@@ -93,7 +93,7 @@ export const HISTORY5_BOOK_QUESTIONS: HistoryBookQuestion[] = [
     'The nuraghi are the typical stone buildings of ancient Sardinia.', 'I nuraghi sono le tipiche costruzioni di pietra dell’antica Sardegna.'),
   b('hist_g5_m8', 'I Camuni, p. 66',
     'The Camuni, known for the rock carvings they left, lived in which Alpine valley?', 'I Camuni, noti per le incisioni rupestri che hanno lasciato, vivevano in quale valle alpina?',
-    [['Val Camonica', 'Val Camonica'], ['Valle d’Aosta', 'Valle d’Aosta'], ['Val Gardena', 'Val Gardena'], ['Val di Fassa', 'Val di Fassa']],
+    [['Val Camonica', 'Val Camonica'], ['Aosta Valley', 'Valle d’Aosta'], ['Val Gardena', 'Val Gardena'], ['Val di Fassa', 'Val di Fassa']],
     'The rock carvings of Val Camonica show scenes from daily life.', 'Le incisioni rupestri della Val Camonica mostrano scene di vita quotidiana.'),
   b('hist_g5_m8', 'I Veneti, p. 67',
     'The ancient Veneti settled in the area of which present-day region?', 'Gli antichi Veneti si stabilirono nella zona di quale regione odierna?',

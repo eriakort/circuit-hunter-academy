@@ -84,7 +84,7 @@ export const UI_S45: Record<string, UiRow> = {
   'kcr9ed.18': ['Ultrapassa a capacidade de carga em Veneza/Florença', 'Supera la capacidad de carga en Venecia/Florencia', 'Dépasse la capacité d’accueil à Venise/Florence', 'Überschreitet die Tragfähigkeit in Venedig/Florenz'],
   'cqw75l.x': ['Aluguéis em alta expulsam os moradores', 'El alza de los alquileres expulsa a los residentes', 'La flambée des loyers chasse les habitants', 'Steigende Mieten vertreiben die Bewohner'],
   'kqbgdg.l': ['SOLUÇÃO DO TURISMO LENTO', 'SOLUCIÓN DEL TURISMO LENTO', 'SOLUTION DU TOURISME LENT', 'LÖSUNG: LANGSAMER TOURISMUS'],
-  '15t3dx7.18': ['Ciclovias, trens e borghi do interior o ano todo', 'Rutas en bici, trenes y borghi del interior todo el año', 'Pistes cyclables, trains et borghi de l’intérieur toute l’année', 'Radwege, Züge und Borghi im Landesinneren das ganze Jahr'],
+  '1d204e1.1a': ['Ciclovias, trens e borghi do interior o ano todo', 'Rutas en bici, trenes y borghi del interior todo el año', 'Pistes cyclables, trains et borghi de l’intérieur toute l’année', 'Radwege, Züge und Borghi im Landesinneren das ganze Jahr'],
   'fa6d2k.14': ['O cuidado com terraços de pedra seca protege as aldeias', 'El cuidado de los bancales de piedra seca protege los pueblos', 'L’entretien des terrasses en pierre sèche protège les villages', 'Die Pflege von Trockenmauer-Terrassen schützt die Dörfer'],
   'sh8hwo.17': ['CULTURA COMO TRABALHO VIVO · NÃO SÓ CARTÕES-POSTAIS', 'CULTURA COMO TRABAJO VIVO · NO SOLO POSTALES', 'LA CULTURE COMME TRAVAIL VIVANT · PAS SEULEMENT DES CARTES POSTALES', 'KULTUR ALS LEBENDIGE ARBEIT · NICHT NUR POSTKARTEN'],
   'kq1273.b': ['Restauração', 'Restauración', 'Restauration', 'Restaurierung'],

@@ -215,7 +215,7 @@ export const CH5_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 24,
     missionId: 'math_q_ch5',
     chapterTitle: ['Special Products & Factoring', 'Prodotti notevoli e scomposizione'],
-    missionTitle: ['Total Common Factor Factoring (Raccoglimento totale)', 'Raccoglimento a fattor comune totale'],
+    missionTitle: ['Total Common Factor Factoring', 'Raccoglimento a fattor comune totale'],
     q: [
       'Factor completely by common factor: 6a²b³ − 9a³b² = ?',
       'Scomponi mediante raccoglimento totale a fattor comune: 6a²b³ − 9a³b² = ?'
@@ -261,7 +261,7 @@ export const CH5_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 24,
     missionId: 'math_q_ch5',
     chapterTitle: ['Special Products & Factoring', 'Prodotti notevoli e scomposizione'],
-    missionTitle: ['Partial Common Factor Factoring (Raccoglimento parziale)', 'Raccoglimento a fattor comune parziale'],
+    missionTitle: ['Partial Common Factor Factoring', 'Raccoglimento a fattor comune parziale'],
     q: [
       'Factor by grouping: ax + ay + bx + by = ?',
       'Scomponi mediante raccoglimento parziale: ax + ay + bx + by = ?'
@@ -353,7 +353,7 @@ export const CH5_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 24,
     missionId: 'math_q_ch5',
     chapterTitle: ['Special Products & Factoring', 'Prodotti notevoli e scomposizione'],
-    missionTitle: ['Special Trinomial (Trinomio notevole / speciale)', 'Trinomio speciale di 2° grado (somma e prodotto)'],
+    missionTitle: ['Special Trinomial', 'Trinomio speciale di 2° grado (somma e prodotto)'],
     q: [
       'To factor the trinomial x² + 7x + 12 into (x + m)(x + n), what two numbers m and n do we need to find?',
       'Per scomporre il trinomio speciale x² + 7x + 12 nella forma (x + m)(x + n), quali due numeri m e n dobbiamo cercare?'
@@ -411,7 +411,7 @@ export const CH5_QUESTIONS: TaggedQuestion[] = [
       ['(x + 2)(x² − 4)', '(x + 2)(x² − 4)']
     ],
     why: [
-      'Formula: A³ + B³ = (A + B)(A² − AB + B²). The second factor is the "false square" (falso quadrato): it has −AB, NOT −2AB! Here A = x and B = 2, so (x + 2)(x² − 2x + 4).',
+      'Formula: A³ + B³ = (A + B)(A² − AB + B²). The second factor is the "false square": it has −AB, NOT −2AB! Here A = x and B = 2, so (x + 2)(x² − 2x + 4).',
       'Formula: A³ + B³ = (A + B)(A² − AB + B²). Il secondo fattore è il "falso quadrato": presenta il prodotto semplice con segno opposto (−AB), NON il doppio prodotto! Quindi (x + 2)(x² − 2x + 4).'
     ]
   },
@@ -451,7 +451,7 @@ export const CH5_QUESTIONS: TaggedQuestion[] = [
       'Quando devi scomporre un polinomio, quale deve essere SEMPRE il primo passaggio da tentare?'
     ],
     a: [
-      ['Check if there is a common factor to factor out totally (raccoglimento a fattor comune totale)', 'Verificare se è possibile eseguire un raccoglimento a fattor comune totale'],
+      ['Check if there is a common factor to factor out totally', 'Verificare se è possibile eseguire un raccoglimento a fattor comune totale'],
       ['Immediately use the quadratic formula', 'Applicare subito la formula risolutiva'],
       ['Count the number of letters', 'Contare quante lettere diverse compaiono'],
       ['Expand all parentheses', 'Svolgere tutti i calcoli']

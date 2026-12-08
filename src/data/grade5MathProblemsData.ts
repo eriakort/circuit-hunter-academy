@@ -110,7 +110,7 @@ export const GRADE5_MATH_PROBLEMS_MISSIONS: Mission[] = [
         '<p>🖍️ Un disegno aiuta a capire un problema. Con il <b>modello a barre</b> rappresenti le quantità con dei segmenti: se Sara ha il triplo delle figurine di Leo e Leo ne ha 15, disegna 1 segmento per Leo e 3 segmenti uguali per Sara.</p>'
       ],
       [
-        '<p>➡️ A <b>block diagram</b> (diagramma a blocchi) shows the order of the operations: each block takes two numbers, does one operation and passes the result on.</p><p>Example: 24 pencils shared into boxes of 6, then each box sold for €2: 24 ÷ 6 = 4 boxes → 4 × 2 = €8.</p>',
+        '<p>➡️ A <b>block diagram</b> shows the order of the operations: each block takes two numbers, does one operation and passes the result on.</p><p>Example: 24 pencils shared into boxes of 6, then each box sold for €2: 24 ÷ 6 = 4 boxes → 4 × 2 = €8.</p>',
         '<p>➡️ Il <b>diagramma a blocchi</b> mostra l’ordine delle operazioni: ogni blocco prende due numeri, esegue un’operazione e passa il risultato al blocco successivo.</p><p>Esempio: 24 matite in scatole da 6, poi ogni scatola venduta a 2 €: 24 : 6 = 4 scatole → 4 × 2 = 8 €.</p>'
       ],
       [
@@ -214,7 +214,7 @@ export const GRADE5_MATH_PROBLEMS_MISSIONS: Mission[] = [
     tech: ['Logic Form · Second Technique: Truth Lens', 'Stile della Logica · Seconda Tecnica: Lente della Verità'],
     lessons: [
       [
-        '<p>💬 A <b>statement</b> (enunciato) is a sentence that is either <b>true</b> or <b>false</b>. “Rome is the capital of Italy” is true. “7 is an even number” is false. “Close the door!” is <b>not</b> a statement: it is neither true nor false.</p>',
+        '<p>💬 A <b>statement</b> is a sentence that is either <b>true</b> or <b>false</b>. “Rome is the capital of Italy” is true. “7 is an even number” is false. “Close the door!” is <b>not</b> a statement: it is neither true nor false.</p>',
         '<p>💬 Un <b>enunciato</b> è una frase di cui si può dire con certezza se è <b>vera</b> o <b>falsa</b>. «Roma è la capitale d’Italia» è vera. «7 è un numero pari» è falsa. «Chiudi la porta!» <b>non</b> è un enunciato: non è né vera né falsa.</p>'
       ],
       [

@@ -43,7 +43,7 @@ export const MATH10_SUBJECT: SubjectInfo = {
   id: 'math10',
   name: ['Mathematics (Level 2)', 'Matematica (Livello 2)'],
   blurb: [
-    '2° Superiore (Grade 10): linear systems, radicals, Cartesian line, quadratic equations & inequalities, Euclid & probability.',
+    'Grade 10: linear systems, radicals, Cartesian line, quadratic equations & inequalities, Euclid & probability.',
     '2° Superiore: sistemi lineari, radicali, retta nel piano cartesiano, equazioni e disequazioni di 2° grado, Euclide e probabilità.'
   ],
   meta: [
@@ -57,7 +57,7 @@ export const MATH11_SUBJECT: SubjectInfo = {
   id: 'math11',
   name: ['Mathematics (Level 3)', 'Matematica (Livello 3)'],
   blurb: [
-    '3°/4° Superiore (Grade 11): functions, moduli & irrational algebra, conic sections, exponentials, logarithms & trigonometry.',
+    'Grade 11: functions, moduli & irrational algebra, conic sections, exponentials, logarithms & trigonometry.',
     '3°/4° Superiore: funzioni, moduli e irrazionali, coniche (parabola, circonferenza, ellisse, iperbole), esponenziali, logaritmi e trigonometria.'
   ],
   meta: [

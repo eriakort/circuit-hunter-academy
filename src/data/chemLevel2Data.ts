@@ -2,7 +2,7 @@ import type { ArcInfo, Mission, UnitInfo } from '../types';
 import { makeChemMission, q } from './chemCommon';
 
 export const CHEM_LEVEL2_UNIT: UnitInfo = {
-  title: ['Level 2 · 2° Superiore (Bonding, Reactions & Solutions)', 'Livello 2 · 2° Superiore (Legami, Reazioni e Soluzioni)'],
+  title: ['Level 2 · Grade 10 (Bonding, Reactions & Solutions)', 'Livello 2 · 2° Superiore (Legami, Reazioni e Soluzioni)'],
   ch: 'L2.1–L2.3',
   subject: 'chem10'
 };
@@ -382,14 +382,14 @@ export const CHEM_LEVEL2_MISSIONS: Mission[] = [
       {
         vis: 'chemNomenclature',
         text: [
-          '<p><b>Binary compounds</b> contain two elements: <b>Metal + O → basic oxide</b> (CaO calcium oxide; FeO ferrous oxide / iron(II) oxide, Fe₂O₃ ferric oxide / iron(III) oxide). <b>Nonmetal + O → acidic oxide (anidride in Italian traditional naming)</b>, e.g., CO₂ carbon dioxide / anidride carbonica, SO₃ sulfur trioxide / anidride solforica.</p>',
+          '<p><b>Binary compounds</b> contain two elements: <b>Metal + O → basic oxide</b> (CaO calcium oxide; FeO ferrous oxide / iron(II) oxide, Fe₂O₃ ferric oxide / iron(III) oxide). <b>Nonmetal + O → acidic oxide</b>, e.g., CO₂ carbon dioxide, SO₃ sulfur trioxide.</p>',
           '<p>I <b>composti binari</b> hanno due elementi: <b>Metallo + O → ossido basico</b> (CaO ossido di calcio; FeO ossido ferroso / di ferro(II), Fe₂O₃ ossido ferrico / di ferro(III)). <b>Non metallo + O → ossido acido (anidride)</b>, es. CO₂ diossido di carbonio / anidride carbonica, SO₃ triossido di zolfo / anidride solforica.</p>'
         ]
       },
       {
         vis: 'chemCrissCross',
         text: [
-          '<p><b>Criss-cross shortcut:</b> to write formulas fast (like Fe³⁺ + O²⁻ → Fe₂O₃), swap the two charge numbers down into subscripts! Meanwhile, <b>binary salts</b> end in <b>-ide / -uro</b> (NaCl = chloride / cloruro) and <b>idracidi</b> end in <b>-idrico</b> in Italian.</p>',
+          '<p><b>Criss-cross shortcut:</b> to write formulas fast (like Fe³⁺ + O²⁻ → Fe₂O₃), swap the two charge numbers down into subscripts! Meanwhile, <b>binary salts</b> end in <b>-ide</b> (NaCl = sodium chloride), and binary acids (hydracids) are named <b>hydro-...-ic acid</b> (HCl = hydrochloric acid).</p>',
           '<p><b>Trucco dell’incrocio:</b> per scrivere le formule al volo (Fe³⁺ + O²⁻ → Fe₂O₃), scambia le cariche in basso! I <b>sali binari</b> finiscono in <b>-uro</b> (NaCl cloruro di sodio), mentre gli <b>idracidi</b> in acqua finiscono in <b>-idrico</b> (HCl acido cloridrico).</p>'
         ]
       }
@@ -407,11 +407,11 @@ export const CHEM_LEVEL2_MISSIONS: Mission[] = [
       ],
       items: [
         { n: ['MgO (Magnesium oxide)', 'MgO (Ossido di magnesio)'], i: 'shield', c: 0, why: ['Magnesium (metal) combined with oxygen forms a basic oxide.', 'Magnesio (metallo) legato all’ossigeno forma un ossido basico.'] },
-        { n: ['SO₂ (Sulfur dioxide / Anidride solforosa)', 'SO₂ (Anidride solforosa)'], i: 'cloud', c: 0, why: ['Sulfur (nonmetal) combined with oxygen forms an acidic oxide (anidride).', 'Zolfo (non metallo) legato all’ossigeno forma un’anidride.'] },
+        { n: ['SO₂ (Sulfur dioxide)', 'SO₂ (Anidride solforosa)'], i: 'cloud', c: 0, why: ['Sulfur (nonmetal) combined with oxygen forms an acidic oxide.', 'Zolfo (non metallo) legato all’ossigeno forma un’anidride.'] },
         { n: ['CaCl₂ (Calcium chloride)', 'CaCl₂ (Cloruro di calcio)'], i: 'key', c: 1, why: ['Calcium (metal) + Chlorine (nonmetal), oxygen-free binary salt.', 'Calcio (metallo) + Cloro (non metallo): sale binario senza ossigeno.'] },
         { n: ['N₂O₅ (Dinitrogen pentoxide / Anidride nitrica)', 'N₂O₅ (Anidride nitrica)'], i: 'bolt', c: 0, why: ['Nitrogen (nonmetal) combined with oxygen forms an acidic oxide.', 'Azoto (non metallo) combinato con ossigeno: anidride nitrica.'] },
         { n: ['NaH (Sodium hydride)', 'NaH (Idruro di sodio)'], i: 'layers', c: 1, why: ['Metal + Hydrogen (−1) forms an ionic binary hydride.', 'Metallo + Idrogeno (−1): idruro ionico binario senza ossigeno.'] },
-        { n: ['CuS (Copper(II) sulfide / Solfuro rameico)', 'CuS (Solfuro rameico)'], i: 'compass', c: 1, why: ['Copper (metal) + Sulfur (nonmetal) forms a binary sulfide salt.', 'Rame (metallo) + Zolfo (non metallo): sale binario (-uro).'] }
+        { n: ['CuS (Copper(II) sulfide)', 'CuS (Solfuro rameico)'], i: 'compass', c: 1, why: ['Copper (metal) + Sulfur (nonmetal) forms a binary sulfide salt.', 'Rame (metallo) + Zolfo (non metallo): sale binario (-uro).'] }
       ]
     },
     taunt: [
@@ -437,10 +437,10 @@ export const CHEM_LEVEL2_MISSIONS: Mission[] = [
         'Which IUPAC and traditional names both correctly identify FeCl₃?',
         'Quali nomi IUPAC e tradizionale identificano correttamente il sale FeCl₃?',
         [
-          ['Iron(III) chloride / Ferric chloride (Tricloruro di ferro / Cloruro ferrico)', 'Tricloruro di ferro (IUPAC) / Cloruro ferrico (trad.)'],
-          ['Iron(II) chloride / Ferrous chloride (Dicloruro di ferro / Cloruro ferroso)', 'Dicloruro di ferro / Cloruro ferroso'],
-          ['Iron chlorate / Clorato di ferro', 'Clorato di ferro / Triossoclorato di ferro'],
-          ['Ferric oxide / Ossido ferrico', 'Ossido ferrico / Triossido di diferro']
+          ['Iron(III) chloride / Ferric chloride', 'Tricloruro di ferro (IUPAC) / Cloruro ferrico (trad.)'],
+          ['Iron(II) chloride / Ferrous chloride', 'Dicloruro di ferro / Cloruro ferroso'],
+          ['Iron chlorate', 'Clorato di ferro / Triossoclorato di ferro'],
+          ['Ferric oxide / Iron(III) oxide', 'Ossido ferrico / Triossido di diferro']
         ],
         [
           'With 3 Cl⁻ ions (−1 each), Fe has oxidation state +3 (higher of +2/+3 → -ic / -ico).',
@@ -495,21 +495,21 @@ export const CHEM_LEVEL2_MISSIONS: Mission[] = [
       {
         vis: 'chemNomenclature',
         text: [
-          '<p>Add water to a binary oxide and ternary compounds appear, {name}! <b>Basic oxide + H₂O → Hydroxide</b> (a base containing OH⁻ ions): CaO + H₂O → <b>Ca(OH)₂</b> (calcium hydroxide / idrossido di calcio). Count the metal’s oxidation state directly from the number of OH⁻ groups: Fe(OH)₂ is iron(II) hydroxide, Fe(OH)₃ is iron(III) hydroxide.</p>',
+          '<p>Add water to a binary oxide and ternary compounds appear, {name}! <b>Basic oxide + H₂O → Hydroxide</b> (a base containing OH⁻ ions): CaO + H₂O → <b>Ca(OH)₂</b> (calcium hydroxide). Count the metal’s oxidation state directly from the number of OH⁻ groups: Fe(OH)₂ is iron(II) hydroxide, Fe(OH)₃ is iron(III) hydroxide.</p>',
           '<p>Aggiungendo acqua agli ossidi si formano i composti ternari, {name}! <b>Ossido basico + H₂O → Idrossido</b> (con gruppi OH⁻): CaO + H₂O → <b>Ca(OH)₂</b> (idrossido di calcio). Il numero di gruppi OH⁻ rivela subito il N.O. del metallo: Fe(OH)₂ è idrossido ferroso, Fe(OH)₃ è idrossido ferrico.</p>'
         ]
       },
       {
         vis: 'chemNomenclature',
         text: [
-          '<p><b>Acidic oxide + H₂O → Oxyacid (HₐXOᵦ)</b>. When the central nonmetal has two common oxidation states (N +3/+5, S +4/+6), use <b>-ous / -oso</b> for the lower (HNO₂ nitrous acid / acido nitroso, H₂SO₃ sulfurous acid) and <b>-ic / -ico</b> for the higher (HNO₃ nitric acid / acido nitrico, H₂SO₄ sulfuric acid). Halogens with four states (+1, +3, +5, +7) use <b>hypo-...-ous (ipo-...-oso)</b>, <b>-ous (-oso)</b>, <b>-ic (-ico)</b>, and <b>per-...-ic (per-...-ico)</b> (HClO → HClO₄).</p>',
+          '<p><b>Acidic oxide + H₂O → Oxyacid (HₐXOᵦ)</b>. When the central nonmetal has two common oxidation states (N +3/+5, S +4/+6), use <b>-ous</b> for the lower (HNO₂ nitrous acid, H₂SO₃ sulfurous acid) and <b>-ic</b> for the higher (HNO₃ nitric acid, H₂SO₄ sulfuric acid). Halogens with four states (+1, +3, +5, +7) use <b>hypo-...-ous</b>, <b>-ous</b>, <b>-ic</b>, and <b>per-...-ic</b> (HClO → HClO₄).</p>',
           '<p><b>Anidride + H₂O → Ossiacido (HₐXOᵦ)</b>. Con due numeri di ossidazione (es. N +3/+5, S +4/+6) si usa <b>-oso</b> per il minore (HNO₂ acido nitroso, H₂SO₃ solforoso) e <b>-ico</b> per il maggiore (HNO₃ acido nitrico, H₂SO₄ solforico). Con quattro N.O. (+1, +3, +5, +7 come il cloro) si usano in ordine: <b>ipo-...-oso</b>, <b>-oso</b>, <b>-ico</b> e <b>per-...-ico</b> (HClO → HClO₄).</p>'
         ]
       },
       {
         vis: 'chemSaltFamily',
         text: [
-          '<p>Replace acidic H⁺ ions of an oxyacid with a metal to make a <b>ternary salt</b>! Easy suffix rhyme: <b>-oso becomes -ito</b> (HNO₂ → NaNO₂ nitrite / nitrito) and <b>-ico becomes -ato</b> (H₂SO₄ → CaSO₄ sulfate / solfato).</p>',
+          '<p>Replace acidic H⁺ ions of an oxyacid with a metal to make a <b>ternary salt</b>! Easy suffix rule: <b>-ous acid becomes -ite</b> (HNO₂ → NaNO₂ nitrite) and <b>-ic acid becomes -ate</b> (H₂SO₄ → CaSO₄ sulfate).</p>',
           '<p>Sostituendo l’H di un ossiacido con un metallo nasce un <b>sale ternario</b>! Filastrocca facile: dall’acido <b>-oso nasce -ito</b> (HNO₂ → NaNO₂ nitrito) e dall’acido <b>-ico nasce -ato</b> (H₂SO₄ → CaSO₄ solfato)!</p>'
         ]
       }
@@ -537,10 +537,10 @@ export const CHEM_LEVEL2_MISSIONS: Mission[] = [
         'How is Ca(NO₂)₂ correctly named in traditional / Stock nomenclature?',
         'Qual è il nome corretto del sale ternario Ca(NO₂)₂?',
         [
-          ['Calcium nitrite (Nitrito di calcio)', 'Nitrito di calcio'],
-          ['Calcium nitrate (Nitrato di calcio)', 'Nitrato di calcio'],
-          ['Calcium nitride (Nitruro di calcio)', 'Nitruro di calcio'],
-          ['Calcium hydroxide (Idrossido di calcio)', 'Idrossido di calcio']
+          ['Calcium nitrite', 'Nitrito di calcio'],
+          ['Calcium nitrate', 'Nitrato di calcio'],
+          ['Calcium nitride', 'Nitruro di calcio'],
+          ['Calcium hydroxide', 'Idrossido di calcio']
         ],
         [
           'NO₂⁻ comes from nitrous acid HNO₂ (N = +3, -oso), so -oso becomes -ito → nitrite.',

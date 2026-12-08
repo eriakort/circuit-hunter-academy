@@ -124,7 +124,7 @@ export const GRADE5_MATH_MEASURE_MISSIONS: Mission[] = [
     tech: ['Measure Form · Fifth Technique: Square Step', 'Stile della Misura · Quinta Tecnica: Passo Quadrato'],
     lessons: [
       { vis: 'g5m-area-table', text: [
-        '<p>🟩 <b>Area</b> (superficie) is the size of the space inside a flat shape. Its unit is the <b>square metre (m²)</b>: a square with sides of 1 m. Multiples: dam², hm², km²; submultiples: dm², cm², mm².</p>',
+        '<p>🟩 <b>Area</b> is the size of the space inside a flat shape. Its unit is the <b>square metre (m²)</b>: a square with sides of 1 m. Multiples: dam², hm², km²; submultiples: dm², cm², mm².</p>',
         '<p>🟩 L’<b>area</b> è l’estensione della superficie racchiusa da una figura piana. La sua unità è il <b>metro quadrato (m²)</b>: un quadrato con il lato di 1 m. Multipli: dam², hm², km²; sottomultipli: dm², cm², mm².</p>'
       ] },
       [
@@ -236,7 +236,7 @@ export const GRADE5_MATH_MEASURE_MISSIONS: Mission[] = [
         '<p>💶 L’<b>euro (€)</b> è l’unità di valore usata in Italia e in molti Paesi europei. 1 € = 100 centesimi (c), quindi gli euro funzionano come i decimali: 3,45 € = 3 euro e 45 centesimi. Le monete vanno da 1 centesimo a 2 €; le banconote da 5 € a 500 €, anche se la banconota da 500 € non viene più emessa.</p>'
       ] },
       [
-        '<p>🏪 In buying and selling:</p><ul><li><b>cost</b> (spesa): what the shopkeeper pays to buy goods;</li><li><b>revenue</b> (ricavo): what she receives when she sells them;</li><li><b>profit</b> (guadagno) = revenue − cost, when revenue &gt; cost;</li><li><b>loss</b> (perdita) = cost − revenue, when revenue &lt; cost.</li></ul>',
+        '<p>🏪 In buying and selling:</p><ul><li><b>cost</b>: what the shopkeeper pays to buy goods;</li><li><b>revenue</b>: what she receives when she sells them;</li><li><b>profit</b> = revenue − cost, when revenue &gt; cost;</li><li><b>loss</b> = cost − revenue, when revenue &lt; cost.</li></ul>',
         '<p>🏪 Nella compravendita:</p><ul><li><b>spesa</b>: ciò che il commerciante paga per comprare la merce;</li><li><b>ricavo</b>: ciò che incassa quando la vende;</li><li><b>guadagno</b> = ricavo − spesa, quando il ricavo è maggiore della spesa;</li><li><b>perdita</b> = spesa − ricavo, quando il ricavo è minore della spesa.</li></ul>'
       ],
       [

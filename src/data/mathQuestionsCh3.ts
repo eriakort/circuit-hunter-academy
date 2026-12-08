@@ -169,7 +169,7 @@ export const CH3_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 23,
     missionId: 'math_q_ch3',
     chapterTitle: ['Sets, Logic & Relations', 'Insiemi, logica e relazioni'],
-    missionTitle: ['Disjoint Sets (Insiemi disgiunti)', 'Insiemi disgiunti'],
+    missionTitle: ['Disjoint Sets', 'Insiemi disgiunti'],
     q: [
       'Two sets A and B are called "disjoint" when:',
       'Due insiemi A e B si dicono "disgiunti" quando:'
@@ -445,7 +445,7 @@ export const CH3_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 23,
     missionId: 'math_q_ch3',
     chapterTitle: ['Sets, Logic & Relations', 'Insiemi, logica e relazioni'],
-    missionTitle: ['Order Relation (Relazione d’ordine)', 'Relazione d’ordine'],
+    missionTitle: ['Order Relation', 'Relazione d’ordine'],
     q: [
       'An order relation (like ≤ on numbers) differs from an equivalence relation because instead of being symmetric, it is:',
       'Una relazione d’ordine (come ≤ sui numeri) si differenzia da una di equivalenza perché invece di essere simmetrica è:'

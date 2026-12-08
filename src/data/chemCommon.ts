@@ -43,7 +43,7 @@ export const CHEM_SUBJECT: SubjectInfo = {
   id: 'chem',
   name: ['Chemistry (Level 1)', 'Chimica (Livello 1)'],
   blurb: [
-    '1° Superiore (Grade 9): matter & mixtures, fundamental laws, the mole, gas laws, atomic models & the Periodic Table.',
+    'Grade 9: matter & mixtures, fundamental laws, the mole, gas laws, atomic models & the Periodic Table.',
     '1° Superiore: materia e miscugli, leggi ponderali, la mole, leggi dei gas, modelli atomici e Tavola Periodica.'
   ],
   meta: [
@@ -57,7 +57,7 @@ export const CHEM10_SUBJECT: SubjectInfo = {
   id: 'chem10',
   name: ['Chemistry (Level 2)', 'Chimica (Livello 2)'],
   blurb: [
-    '2° Superiore (Grade 10): chemical bonds, VSEPR geometry, IUPAC & traditional nomenclature, balancing, stoichiometry & solutions.',
+    'Grade 10: chemical bonds, VSEPR geometry, IUPAC & traditional nomenclature, balancing, stoichiometry & solutions.',
     '2° Superiore: legami chimici, geometria VSEPR, nomenclatura IUPAC e tradizionale, bilanciamento, stechiometria e soluzioni.'
   ],
   meta: [
@@ -71,7 +71,7 @@ export const CHEM11_SUBJECT: SubjectInfo = {
   id: 'chem11',
   name: ['Chemistry (Level 3)', 'Chimica (Livello 3)'],
   blurb: [
-    '3°/4° Superiore (Grade 11): thermochemistry, kinetics, equilibrium (Keq & Le Châtelier), acids & bases (pH, titrations), redox & organic intro.',
+    'Grade 11: thermochemistry, kinetics, equilibrium (Keq & Le Châtelier), acids & bases (pH, titrations), redox & organic intro.',
     '3°/4° Superiore: termochimica, cinetica, equilibrio (Keq e Le Châtelier), acidi e basi (pH, titolazioni), redox e chimica organica.'
   ],
   meta: [

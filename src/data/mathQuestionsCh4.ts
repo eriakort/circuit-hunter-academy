@@ -56,7 +56,7 @@ export const CH4_QUESTIONS: TaggedQuestion[] = [
     chapterTitle: ['Algebraic Expressions', 'Espressioni algebriche'],
     missionTitle: ['Degree of a Monomial', 'Grado di un monomio'],
     q: [
-      'What is the overall degree (grado complessivo) of the monomial 5x³y²z?',
+      'What is the overall degree of the monomial 5x³y²z?',
       'Qual è il grado complessivo del monomio 5x³y²z?'
     ],
     a: [
@@ -77,9 +77,9 @@ export const CH4_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 24,
     missionId: 'math_q_ch4',
     chapterTitle: ['Algebraic Expressions', 'Espressioni algebriche'],
-    missionTitle: ['The Zero Monomial (Monomio nullo)', 'Monomio nullo e grado'],
+    missionTitle: ['The Zero Monomial', 'Monomio nullo e grado'],
     q: [
-      'What is the degree of the zero monomial (monomio nullo: 0)?',
+      'What is the degree of the zero monomial (0)?',
       'Qual è il grado del monomio nullo (il numero 0)?'
     ],
     a: [
@@ -100,9 +100,9 @@ export const CH4_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 24,
     missionId: 'math_q_ch4',
     chapterTitle: ['Algebraic Expressions', 'Espressioni algebriche'],
-    missionTitle: ['Like Terms (Monomi simili)', 'Monomi simili'],
+    missionTitle: ['Like Terms', 'Monomi simili'],
     q: [
-      'Which pair consists of "like monomials" (monomi simili)?',
+      'Which pair consists of "like monomials"?',
       'Quale coppia è formata da "monomi simili"?'
     ],
     a: [
@@ -353,7 +353,7 @@ export const CH4_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 24,
     missionId: 'math_q_ch4',
     chapterTitle: ['Algebraic Expressions', 'Espressioni algebriche'],
-    missionTitle: ['Homogeneous Polynomial (Polinomio omogeneo)', 'Polinomio omogeneo'],
+    missionTitle: ['Homogeneous Polynomial', 'Polinomio omogeneo'],
     q: [
       'When is a polynomial called "homogeneous"?',
       'Quando un polinomio si dice "omogeneo"?'
@@ -376,7 +376,7 @@ export const CH4_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 24,
     missionId: 'math_q_ch4',
     chapterTitle: ['Algebraic Expressions', 'Espressioni algebriche'],
-    missionTitle: ['Complete Polynomial (Polinomio completo)', 'Polinomio completo'],
+    missionTitle: ['Complete Polynomial', 'Polinomio completo'],
     q: [
       'With respect to a variable x, when is a polynomial called "complete"?',
       'Rispetto alla lettera x, quando un polinomio si dice "completo"?'

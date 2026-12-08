@@ -26,16 +26,16 @@ export const CHEM_FORMULA_CARDS: FormulaCard[] = [
     topicId: 'chem-laws',
     category: 'chem-laws',
     title: ['Law of Conservation of Mass (Lavoisier)', 'Legge di Conservazione della Massa (Lavoisier)'],
-    formula: 'Σ m(reactants) = Σ m(products)',
+    formula: ['Σ m(reactants) = Σ m(products)', 'Σ m(reagenti) = Σ m(prodotti)'],
     rules: [
       {
         name: ['Closed System Rule', 'Sistema Chiuso'],
-        math: 'm_total(before) = m_total(after)',
+        math: ['m_total(before) = m_total(after)', 'm_totale(prima) = m_totale(dopo)'],
         desc: ['In any chemical reaction inside a closed container, total mass remains strictly constant.', 'In ogni reazione chimica in sistema chiuso la massa totale dei reagenti è uguale a quella dei prodotti.']
       },
       {
         name: ['Proust Definite Proportions', 'Proporzioni Definite (Proust)'],
-        math: 'm(A) / m(B) = const',
+        math: ['m(A) / m(B) = const', 'm(A) / m(B) = costante'],
         desc: ['Elements in a pure compound always combine in a fixed, definite mass ratio.', 'In un composto puro gli elementi si combinano sempre secondo un rapporto di massa costante.']
       }
     ],
@@ -113,16 +113,16 @@ export const CHEM_FORMULA_CARDS: FormulaCard[] = [
     topicId: 'chem-atom',
     category: 'chem-atom',
     title: ['Atomic Number (Z), Mass Number (A) & Orbitals', 'Numero Atomico (Z), Numero di Massa (A) e Orbitali'],
-    formula: 'A = Z + N  |  max e⁻(shell n) = 2n²',
+    formula: ['A = Z + N  |  max e⁻(shell n) = 2n²', 'A = Z + N  |  max e⁻(livello n) = 2n²'],
     rules: [
       {
         name: ['Protons & Neutrons', 'Protoni e Neutroni'],
-        math: 'Z = protons,  N = A − Z',
+        math: ['Z = protons,  N = A − Z', 'Z = protoni,  N = A − Z'],
         desc: ['Z defines the chemical element; isotopes share Z but differ in neutron count N.', 'Z identifica l’elemento chimico; gli isotopi hanno stesso Z ma diverso numero di neutroni N.']
       },
       {
         name: ['Electronegativity & Radius', 'Elettronegatività e Raggio Atomico'],
-        math: 'EN ↑ across period, ↓ down group',
+        math: ['EN ↑ across period, ↓ down group', 'EN ↑ lungo il periodo, ↓ scendendo nel gruppo'],
         desc: ['Fluorine (F) has the highest electronegativity; atomic radius grows down a group.', 'Il fluoro (F) ha l’elettronegatività massima; il raggio atomico cresce scendendo lungo un gruppo.']
       }
     ],
@@ -142,16 +142,16 @@ export const CHEM_FORMULA_CARDS: FormulaCard[] = [
     topicId: 'chem-bonding',
     category: 'chem-bonding',
     title: ['Electronegativity Difference (Δχ) & VSEPR Angles', 'Differenza di Elettronegatività (Δχ) e Angoli VSEPR'],
-    formula: 'Δχ = |χ_A − χ_B|  |  SN = bond pairs + lone pairs',
+    formula: ['Δχ = |χ_A − χ_B|  |  SN = bond pairs + lone pairs', 'Δχ = |χ_A − χ_B|  |  NS = coppie di legame + coppie solitarie'],
     rules: [
       {
         name: ['Bond Classification Thresholds', 'Classificazione del Legame Chimico'],
-        math: 'Δχ < 0.4 nonpolar | 0.4–1.7 polar | > 1.7 ionic',
+        math: ['Δχ < 0.4 nonpolar | 0.4–1.7 polar | > 1.7 ionic', 'Δχ < 0,4 apolare | 0,4–1,7 polare | > 1,7 ionico'],
         desc: ['Compare the Pauling electronegativity difference between bonded atoms to classify bond character.', 'Confronta la differenza di elettronegatività di Pauling tra i due atomi per distinguere legame puro, polare o ionico.']
       },
       {
         name: ['VSEPR Shapes & Angles', 'Geometrie VSEPR e Angoli di Legame'],
-        math: 'Linear 180° · Trig. Planar 120° · Tetrahedral 109.5°',
+        math: ['Linear 180° · Trig. Planar 120° · Tetrahedral 109.5°', 'Lineare 180° · Trigonale planare 120° · Tetraedrica 109,5°'],
         desc: ['Lone pairs repel more strongly than bond pairs, compressing angles (NH₃ ~107°, H₂O ~104.5°).', 'Le coppie solitarie respingono più delle coppie di legame, riducendo l’angolo (NH₃ ~107°, H₂O ~104,5°).']
       }
     ],
@@ -171,7 +171,7 @@ export const CHEM_FORMULA_CARDS: FormulaCard[] = [
     topicId: 'chem-stoich',
     category: 'chem-stoich',
     title: ['Stoichiometry, Limiting Reagent & Percent Yield', 'Stechiometria, Reagente Limitante e Resa Percentuale'],
-    formula: 'n_B = n_A × (coeff_B / coeff_A)  |  %Y = (actual / theoretical) × 100',
+    formula: ['n_B = n_A × (coeff_B / coeff_A)  |  %Y = (actual / theoretical) × 100', 'n_B = n_A × (coeff_B / coeff_A)  |  %R = (resa reale / resa teorica) × 100'],
     rules: [
       {
         name: ['Mole-to-Mole Bridge', 'Ponte Stechiometrico tra Moli'],
@@ -200,7 +200,7 @@ export const CHEM_FORMULA_CARDS: FormulaCard[] = [
     topicId: 'chem-solutions',
     category: 'chem-solutions',
     title: ['Molarity (M), Dilution & Mass Concentration', 'Molarità (M), Diluizione e Concentrazione Percentuale'],
-    formula: 'M = n_solute / V_solution(L)  |  M₁·V₁ = M₂·V₂',
+    formula: ['M = n_solute / V_solution(L)  |  M₁·V₁ = M₂·V₂', 'M = n_soluto / V_soluzione(L)  |  M₁·V₁ = M₂·V₂'],
     rules: [
       {
         name: ['Molarity Definition', 'Definizione di Molarità'],
@@ -209,7 +209,7 @@ export const CHEM_FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Dilution Conservation', 'Conservazione delle Moli nella Diluizione'],
-        math: 'n_before = n_after → M₁V₁ = M₂V₂',
+        math: ['n_before = n_after → M₁V₁ = M₂V₂', 'n_prima = n_dopo → M₁V₁ = M₂V₂'],
         desc: ['Adding pure solvent increases total volume without changing the moles of dissolved solute.', 'Aggiungendo solvente aumenta il volume totale della soluzione ma restano invariate le moli di soluto.']
       }
     ],
@@ -233,12 +233,12 @@ export const CHEM_FORMULA_CARDS: FormulaCard[] = [
     rules: [
       {
         name: ['Spontaneity Sign', 'Criterio di Spontaneità'],
-        math: 'ΔG < 0 spontaneous | ΔG = 0 equilibrium',
+        math: ['ΔG < 0 spontaneous | ΔG = 0 equilibrium', 'ΔG < 0 spontanea | ΔG = 0 equilibrio'],
         desc: ['Exothermic (ΔH < 0) processes with rising disorder (ΔS > 0) are spontaneous at all temperatures.', 'Un processo esotermico (ΔH < 0) con aumento di entropia (ΔS > 0) è spontaneo a qualsiasi temperatura.']
       },
       {
         name: ['Equilibrium Law & Catalyst Rule', 'Legge di Azione di Massa e Catalizzatore'],
-        math: 'Only T changes K_eq (pure solids/liquids omitted)',
+        math: ['Only T changes K_eq (pure solids/liquids omitted)', 'Solo T cambia K_eq (solidi e liquidi puri esclusi)'],
         desc: ['Concentrations or pressure shift Q back toward K_eq without altering K_eq; catalysts speed up both directions equally.', 'Concentrazione e pressione spostano la reazione senza cambiare K_eq; il catalizzatore non sposta l’equilibrio.']
       }
     ],
@@ -258,7 +258,7 @@ export const CHEM_FORMULA_CARDS: FormulaCard[] = [
     topicId: 'chem-acids-redox',
     category: 'chem-acids-redox',
     title: ['pH Scale, Water Autoionization (K_w) & Titration', 'Scala del pH, K_w e Titolazione Acido-Base'],
-    formula: 'pH = −log₁₀[H₃O⁺]  |  pH + pOH = 14  |  MₐVₐ = M_bV_b',
+    formula: ['pH = −log₁₀[H₃O⁺]  |  pH + pOH = 14  |  MₐVₐ = M_bV_b', 'pH = −log₁₀[H₃O⁺]  |  pH + pOH = 14  |  MₐVₐ = M_bV_b'],
     rules: [
       {
         name: ['Water Ionic Product at 25 °C', 'Prodotto Ionico dell’Acqua a 25 °C'],
@@ -287,16 +287,16 @@ export const CHEM_FORMULA_CARDS: FormulaCard[] = [
     topicId: 'chem-organic',
     category: 'chem-organic',
     title: ['Hydrocarbon Formulas & Carbon Hybridization', 'Formule degli Idrocarburi e Ibridazione del Carbonio'],
-    formula: 'Alkanes CₙH₂ₙ₊₂ · Alkenes CₙH₂ₙ · Alkynes CₙH₂ₙ₋₂',
+    formula: ['Alkanes CₙH₂ₙ₊₂ · Alkenes CₙH₂ₙ · Alkynes CₙH₂ₙ₋₂', 'Alcani CₙH₂ₙ₊₂ · Alcheni CₙH₂ₙ · Alchini CₙH₂ₙ₋₂'],
     rules: [
       {
         name: ['Carbon Hybridization & Geometry', 'Ibridazione del Carbonio e Geometria'],
-        math: 'sp³ (4 single, 109.5°) · sp² (C=C, 120°) · sp (C≡C, 180°)',
+        math: ['sp³ (4 single, 109.5°) · sp² (C=C, 120°) · sp (C≡C, 180°)', 'sp³ (4 legami singoli, 109,5°) · sp² (C=C, 120°) · sp (C≡C, 180°)'],
         desc: ['Carbon always forms 4 covalent bonds in neutral organic molecules (tetravalence).', 'Il carbonio è tetravalente e forma sempre 4 legami covalenti nei composti organici neutri.']
       },
       {
         name: ['Core Functional Groups', 'Gruppi Funzionali Fondamentali'],
-        math: '−OH alcohol · −CHO aldehyde · −COOH carboxylic acid',
+        math: ['−OH alcohol · −CHO aldehyde · −COOH carboxylic acid', '−OH alcol · −CHO aldeide · −COOH acido carbossilico'],
         desc: ['Functional groups dictate organic reactivity, hydrogen bonding ability, and IUPAC suffix (-ol, -al, -one, -oic acid).', 'Il gruppo funzionale determina reattività, polarità e suffisso IUPAC (-olo, -ale, -one, acido -oico).']
       }
     ],

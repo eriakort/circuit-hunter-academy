@@ -54,7 +54,7 @@ export const CH6_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 25,
     missionId: 'math_q_ch6',
     chapterTitle: ['Linear Equations & Inequalities', 'Equazioni e disequazioni lineari'],
-    missionTitle: ['Transport Rule (Regola del trasporto)', 'Regola del trasporto'],
+    missionTitle: ['Transport Rule', 'Regola del trasporto'],
     q: [
       'When moving a term from one side of an equation to the other (transport rule), what MUST you do?',
       'Quando sposti un termine da un membro all’altro di un’equazione (regola del trasporto), cosa DEVI fare?'
@@ -148,7 +148,7 @@ export const CH6_QUESTIONS: TaggedQuestion[] = [
     chapterTitle: ['Linear Equations & Inequalities', 'Equazioni e disequazioni lineari'],
     missionTitle: ['Normal Form ax = b: Determined Case', 'Forma normale ax = b: equazione determinata'],
     q: [
-      'When is a first-degree equation in normal form ax = b called "determined" (determinata)?',
+      'When is a first-degree equation in normal form ax = b called "determined"?',
       'Quando un’equazione di primo grado in forma normale ax = b si dice "determinata"?'
     ],
     a: [
@@ -169,7 +169,7 @@ export const CH6_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 25,
     missionId: 'math_q_ch6',
     chapterTitle: ['Linear Equations & Inequalities', 'Equazioni e disequazioni lineari'],
-    missionTitle: ['Indeterminate Equation (Equazione indeterminata)', 'Equazione indeterminata (0x = 0)'],
+    missionTitle: ['Indeterminate Equation', 'Equazione indeterminata (0x = 0)'],
     q: [
       'What type of equation is 0x = 0, and how many solutions does it have?',
       'Di che tipo è l’equazione 0x = 0, e quante soluzioni possiede?'
@@ -192,7 +192,7 @@ export const CH6_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 25,
     missionId: 'math_q_ch6',
     chapterTitle: ['Linear Equations & Inequalities', 'Equazioni e disequazioni lineari'],
-    missionTitle: ['Impossible Equation (Equazione impossibile)', 'Equazione impossibile (0x = b con b ≠ 0)'],
+    missionTitle: ['Impossible Equation', 'Equazione impossibile (0x = b con b ≠ 0)'],
     q: [
       'What type of equation is 0x = 5, and what is its solution set S?',
       'Di che tipo è l’equazione 0x = 5, e qual è il suo insieme delle soluzioni S?'
@@ -355,7 +355,7 @@ export const CH6_QUESTIONS: TaggedQuestion[] = [
     chapterTitle: ['Linear Equations & Inequalities', 'Equazioni e disequazioni lineari'],
     missionTitle: ['Definition of an Inequality', 'Definizione di disequazione'],
     q: [
-      'What is an inequality (disequazione)?',
+      'What is an inequality?',
       'Che cos’è una disequazione?'
     ],
     a: [
@@ -388,7 +388,7 @@ export const CH6_QUESTIONS: TaggedQuestion[] = [
       ['Square the inequality', 'Elevare al quadrato la disequazione']
     ],
     why: [
-      'CRITICAL PRINCIPLE! Consider 2 < 5: multiply both by −1 -> −2 and −5. Sulla retta numerica, −2 is to the RIGHT of −5, so −2 > −5! The direction flipped! If you forget to flip the sign, your solution is completely inverted!',
+      'CRITICAL PRINCIPLE! Consider 2 < 5: multiply both by −1 -> −2 and −5. On the number line, −2 is to the RIGHT of −5, so −2 > −5! The direction flipped! If you forget to flip the sign, your solution is completely inverted!',
       'REGOLA FONDAMENTALE! Considera 2 < 5. Moltiplicando per −1 abbiamo −2 e −5. Sulla retta numerica, −2 si trova a DESTRA di −5, quindi −2 > −5! Il verso si è invertito!'
     ]
   },
@@ -424,7 +424,7 @@ export const CH6_QUESTIONS: TaggedQuestion[] = [
     chapterTitle: ['Linear Equations & Inequalities', 'Equazioni e disequazioni lineari'],
     missionTitle: ['Graphic Representation on the Number Line', 'Rappresentazione grafica: pallino pieno vs vuoto'],
     q: [
-      'When graphing the solution of an inequality on the number line, what is the meaning of a filled dot (pallino pieno) versus an empty dot (pallino vuoto)?',
+      'When graphing the solution of an inequality on the number line, what is the meaning of a filled dot versus an empty dot?',
       'Nella rappresentazione grafica sulla retta dei numeri, qual è la differenza tra pallino pieno e pallino vuoto (o cerchietto)?'
     ],
     a: [
@@ -491,7 +491,7 @@ export const CH6_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 26,
     missionId: 'math_q_ch6',
     chapterTitle: ['Linear Equations & Inequalities', 'Equazioni e disequazioni lineari'],
-    missionTitle: ['Always Satisfied Inequality (Sempre verificata)', 'Disequazione sempre verificata'],
+    missionTitle: ['Always Satisfied Inequality', 'Disequazione sempre verificata'],
     q: [
       'What are the solutions to the inequality 0x > −5?',
       'Quali sono le soluzioni della disequazione 0x > −5?'
@@ -514,7 +514,7 @@ export const CH6_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 26,
     missionId: 'math_q_ch6',
     chapterTitle: ['Linear Equations & Inequalities', 'Equazioni e disequazioni lineari'],
-    missionTitle: ['Impossible Inequality (Disequazione impossibile)', 'Disequazione impossibile'],
+    missionTitle: ['Impossible Inequality', 'Disequazione impossibile'],
     q: [
       'What are the solutions to the inequality 0x > 3?',
       'Quali sono le soluzioni della disequazione 0x > 3?'

@@ -2,7 +2,7 @@ import type { ArcInfo, Mission, UnitInfo } from '../types';
 import { makeChemMission, q } from './chemCommon';
 
 export const CHEM_LEVEL3_UNIT: UnitInfo = {
-  title: ['Level 3 · 3°/4° Superiore (Equilibrium, pH & Organic)', 'Livello 3 · 3°/4° Superiore (Equilibrio, pH e Organica)'],
+  title: ['Level 3 · Grade 11 (Equilibrium, pH & Organic)', 'Livello 3 · 3°/4° Superiore (Equilibrio, pH e Organica)'],
   ch: 'L3.1–L3.3',
   subject: 'chem11'
 };

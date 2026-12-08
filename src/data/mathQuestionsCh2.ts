@@ -353,7 +353,7 @@ export const CH2_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 22,
     missionId: 'math_q_ch2',
     chapterTitle: ['Rational & Real Numbers', 'Numeri razionali e numeri reali'],
-    missionTitle: ['Continuous Proportion (Proporzione Continua)', 'Proporzione continua e medio proporzionale'],
+    missionTitle: ['Continuous Proportion', 'Proporzione continua e medio proporzionale'],
     q: [
       'In the continuous proportion 4 : x = x : 9 (with x > 0), what is the mean proportional x?',
       'Nella proporzione continua 4 : x = x : 9 (con x > 0), quanto vale il medio proporzionale x?'
@@ -376,7 +376,7 @@ export const CH2_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 22,
     missionId: 'math_q_ch2',
     chapterTitle: ['Rational & Real Numbers', 'Numeri razionali e numeri reali'],
-    missionTitle: ['Percentage Calculation (Calcolo percentuale)', 'Calcolo percentuale'],
+    missionTitle: ['Percentage Calculation', 'Calcolo percentuale'],
     q: [
       'A video game originally costing 60 € is discounted by 25%. What is the final discounted price?',
       'Un videogioco che costava originariamente 60 € viene scontato del 25%. Qual è il prezzo finale scontato?'
@@ -422,7 +422,7 @@ export const CH2_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 22,
     missionId: 'math_q_ch2',
     chapterTitle: ['Rational & Real Numbers', 'Numeri razionali e numeri reali'],
-    missionTitle: ['Consecutive Percentage Variations (Variazioni percentuali consecutive)', 'Variazioni percentuali successive'],
+    missionTitle: ['Consecutive Percentage Variations', 'Variazioni percentuali successive'],
     q: [
       'A price first increases by 10% and then immediately decreases by 10%. Does the price return to the starting value?',
       'Un prezzo aumenta del 10% e poi scende subito dopo del 10%. Il prezzo finale torna al valore di partenza?'
@@ -445,7 +445,7 @@ export const CH2_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 22,
     missionId: 'math_q_ch2',
     chapterTitle: ['Rational & Real Numbers', 'Numeri razionali e numeri reali'],
-    missionTitle: ['Scientific Notation (Notazione scientifica)', 'Notazione scientifica'],
+    missionTitle: ['Scientific Notation', 'Notazione scientifica'],
     q: [
       'What is the number 0.000 45 in scientific notation?',
       'Come si scrive il numero 0,000 45 in notazione scientifica?'
@@ -468,7 +468,7 @@ export const CH2_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 22,
     missionId: 'math_q_ch2',
     chapterTitle: ['Rational & Real Numbers', 'Numeri razionali e numeri reali'],
-    missionTitle: ['Order of Magnitude (Ordine di grandezza)', 'Ordine di grandezza'],
+    missionTitle: ['Order of Magnitude', 'Ordine di grandezza'],
     q: [
       'What is the order of magnitude of 7.2 · 10⁵?',
       'Qual è l’ordine di grandezza del numero 7,2 · 10⁵?'
@@ -514,7 +514,7 @@ export const CH2_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 22,
     missionId: 'math_q_ch2',
     chapterTitle: ['Rational & Real Numbers', 'Numeri razionali e numeri reali'],
-    missionTitle: ['Compound Fractions (Frazioni a castello)', 'Frazioni a castello'],
+    missionTitle: ['Compound Fractions', 'Frazioni a castello'],
     q: [
       'Simplify the compound fraction: (1/2 + 1/3) / (1/2 − 1/3) = ?',
       'Semplifica la frazione a castello: (1/2 + 1/3) / (1/2 − 1/3) = ?'

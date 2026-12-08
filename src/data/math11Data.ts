@@ -2,7 +2,7 @@ import type { ArcInfo, Mission, UnitInfo } from '../types';
 import { makeMathAdvMission, q } from './mathAdvCommon';
 
 export const MATH11_UNIT: UnitInfo = {
-  title: ['Level 3 · 3°/4° Superiore (Functions, Conics, Log & Trig)', 'Livello 3 · 3°/4° Superiore (Funzioni, Coniche, Logaritmi e Trigonometria)'],
+  title: ['Level 3 · Grade 11 (Functions, Conics, Log & Trig)', 'Livello 3 · 3°/4° Superiore (Funzioni, Coniche, Logaritmi e Trigonometria)'],
   ch: 'L3.1–L3.3',
   subject: 'math11'
 };

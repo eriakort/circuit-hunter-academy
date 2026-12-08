@@ -1988,7 +1988,7 @@ export const MISSIONS: Mission[] = [
         ],
         "why": [
           "fps = frames per second.",
-          "fps = fotogrammi al secondo (frames per second)."
+          "fps = fotogrammi al secondo."
         ]
       }
     ]
@@ -7030,7 +7030,7 @@ export const MISSIONS: Mission[] = [
       },
       {
         "q": [
-          "In \"foto.jpg\", what is \"jpg\"?",
+          "In \"photo.jpg\", what is \"jpg\"?",
           "In \"foto.jpg\", che cos'è \"jpg\"?"
         ],
         "a": [
@@ -18278,7 +18278,7 @@ export const MISSIONS: Mission[] = [
         "who": "s",
         "vis": "phRuler",
         "text": [
-          "<p>No measurement is perfect, {name}. Every instrument has a [[sensitivity|sensibilità]] — the smallest difference it can read (a ruler's smallest division) — and a maximum it can reach, its range (<i>portata</i>).</p><p>So we never report a bare number. We report a value plus an [[uncertainty|incertezza]]: 15.0 ± 0.1 cm. The true value lies inside that band.</p>",
+          "<p>No measurement is perfect, {name}. Every instrument has a [[sensitivity|sensibilità]] — the smallest difference it can read (a ruler's smallest division) — and a maximum it can reach, its range.</p><p>So we never report a bare number. We report a value plus an [[uncertainty|incertezza]]: 15.0 ± 0.1 cm. The true value lies inside that band.</p>",
           "<p>Nessuna misura è perfetta, {name}. Ogni strumento ha una [[sensitivity|sensibilità]] — la più piccola differenza che può leggere (la divisione più piccola di un righello) — e un massimo che può raggiungere, la sua <i>portata</i>.</p><p>Perciò non riportiamo mai un numero nudo. Riportiamo un valore più un'[[uncertainty|incertezza]]: 15,0 ± 0,1 cm. Il valore vero sta dentro quella banda.</p>"
         ]
       },
@@ -26097,7 +26097,7 @@ export const MISSIONS: Mission[] = [
             "steps": [
               ["1. Draw the half-line with an arrow to the right and mark the origin O.", "1. Disegna la semiretta con freccia a destra e segna l’origine O."],
               ["2. Mark points at equal distance: 0, then 1, 2, 3, 4, 5.", "2. Segna i punti a distanza uguale: 0, poi 1, 2, 3, 4, 5."],
-              ["3. Evidenzia 0, 1, 3, 5.", "3. Highlight 0, 1, 3, 5."],
+              ["3. Highlight 0, 1, 3, 5.", "3. Evidenzia 0, 1, 3, 5."],
               ["4. Reading left to right gives the order: 0 < 1 < 3 < 5.", "4. Leggendo da sinistra a destra ottieni l’ordine: 0 < 1 < 3 < 5."]
             ],
             "answer": ["0, 1, 3, 5. On the half-line numbers always increase to the right.", "0, 1, 3, 5. Sulla semiretta i numeri crescono sempre verso destra."]
@@ -26117,17 +26117,17 @@ export const MISSIONS: Mission[] = [
         ]}
       ],
       "independentPractice": [
-        {"id": "ip-nat-1", "title": ["Try on your own", "Prova da solo"], "instructions": ["Senza suggerimenti.", "Without hints."], "questions": [
+        {"id": "ip-nat-1", "title": ["Try on your own", "Prova da solo"], "instructions": ["Without hints.", "Senza suggerimenti."], "questions": [
           {"q": ["Order from smallest to largest: 5, 0, 2, 8.", "Ordina dal più piccolo al più grande: 5, 0, 2, 8."], "a": [["0, 2, 5, 8", "0, 2, 5, 8"], ["5, 2, 0, 8", "5, 2, 0, 8"], ["8, 5, 2, 0", "8, 5, 2, 0"], ["0, 5, 2, 8", "0, 5, 2, 8"]], "why": ["On the half-line we read left to right: 0 < 2 < 5 < 8.", "Sulla semiretta si legge da sinistra a destra: 0 < 2 < 5 < 8."]}
         ]}
       ],
       "knowledgeCheck": [
-        {"q": ["Does 0 have a predecessor in ℕ?", "Lo 0 ha un precedente in ℕ?"], "a": [["No", "No"], ["Sì", "Yes"], ["Solo a volte", "Only sometimes"], ["Yes, it is -1", "Sì, è -1"]], "why": ["Zero is the first natural number: it has no predecessor.", "Lo zero è il primo numero naturale: non ha precedente."]}
+        {"q": ["Does 0 have a predecessor in ℕ?", "Lo 0 ha un precedente in ℕ?"], "a": [["No", "No"], ["Yes", "Sì"], ["Only sometimes", "Solo a volte"], ["Yes, it is -1", "Sì, è -1"]], "why": ["Zero is the first natural number: it has no predecessor.", "Lo zero è il primo numero naturale: non ha precedente."]}
       ],
       "summary": [
         ["ℕ = {0, 1, 2, 3, …}. It is ordered and discrete. It is represented on a half-line. 0 has no predecessor; every number has a successor.", "ℕ = {0, 1, 2, 3, …}. È ordinato e discreto. Si rappresenta su una semiretta. Lo 0 non ha precedente; ogni numero ha un successivo."]
       ],
-            "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["Successor of 9?", "Successivo di 9?"], "a": [["10","10"],["8","8"],["11","11"],["0","0"]], "why": ["+1.", "+1."]}, {"q": ["Does 0 have predecessor?", "0 ha precedente?"], "a": [["No","No"],["Sì","Yes"],["A volte","Sometimes"],["-1","-1"]], "why": ["Primo.", "First."]}]},
+            "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["Successor of 9?", "Successivo di 9?"], "a": [["10","10"],["8","8"],["11","11"],["0","0"]], "why": ["+1.", "+1."]}, {"q": ["Does 0 have predecessor?", "0 ha precedente?"], "a": [["No","No"],["Yes","Sì"],["Sometimes","A volte"],["-1","-1"]], "why": ["First.", "Primo."]}]},
 "techniqueUnlock": {
         "id": "step-by-step-slash",
         "name": ["Number Form · First Technique: Step-by-Step Slash", "Stile dei Numeri · Prima Tecnica: Fendente Passo-Passo"],
@@ -26174,7 +26174,7 @@ export const MISSIONS: Mission[] = [
         "a": [
           ["No", "No"],
           ["Yes", "Sì"],
-          ["Solo in alcune definizioni", "Only in some definitions"],
+          ["Only in some definitions", "Solo in alcune definizioni"],
           ["Always", "Sempre"]
         ],
         "why": [
@@ -26229,10 +26229,10 @@ export const MISSIONS: Mission[] = [
         }
       ],
       "guidedPractice": [{"id": "gp-ops", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Calculate.", "Calcola."], "questions": [{"q": ["What is 12 ÷ 3 + 5?", "Quanto fa 12 ÷ 3 + 5?"], "a": [["9", "9"], ["4", "4"], ["20", "20"], ["1", "1"]], "why": ["Division first: 4 + 5 = 9.", "Prima la divisione: 4 + 5 = 9."]}]}],
-      "independentPractice": [{"id": "ip-ops", "title": ["Try on your own", "Prova da solo"], "instructions": ["Senza suggerimenti.", "Without hints."], "questions": [{"q": ["What is 5 + 3 × 2?", "Quanto fa 5 + 3 × 2?"], "a": [["11", "11"], ["16", "16"], ["10", "10"], ["8", "8"]], "why": ["3 × 2 = 6, poi 5 + 6 = 11.", "3 × 2 = 6, then 5 + 6 = 11."]}]}],
-      "knowledgeCheck": [{"q": ["What is done first in 8 − 2 × 3?", "Cosa si fa prima in 8 − 2 × 3?"], "a": [["Moltiplicazione", "Multiplication"], ["Sottrazione", "Subtraction"], ["Indifferente", "Either"], ["Addizione", "Addition"]], "why": ["La moltiplicazione ha la priorità.", "Multiplication has priority."]}],
+      "independentPractice": [{"id": "ip-ops", "title": ["Try on your own", "Prova da solo"], "instructions": ["Without hints.", "Senza suggerimenti."], "questions": [{"q": ["What is 5 + 3 × 2?", "Quanto fa 5 + 3 × 2?"], "a": [["11", "11"], ["16", "16"], ["10", "10"], ["8", "8"]], "why": ["3 × 2 = 6, then 5 + 6 = 11.", "3 × 2 = 6, poi 5 + 6 = 11."]}]}],
+      "knowledgeCheck": [{"q": ["What is done first in 8 − 2 × 3?", "Cosa si fa prima in 8 − 2 × 3?"], "a": [["Multiplication", "Moltiplicazione"], ["Subtraction", "Sottrazione"], ["Either", "Indifferente"], ["Addition", "Addizione"]], "why": ["Multiplication has priority.", "La moltiplicazione ha la priorità."]}],
       "summary": [["In expressions: powers → × and ÷ → + and −. Left to right when operations have the same priority.", "Nelle espressioni: potenze → × e ÷ → + e −. Da sinistra a destra quando le operazioni hanno la stessa priorità."]],
-            "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["6 + 2 × 3?", "6 + 2 × 3?"], "a": [["12","12"],["24","24"],["11","11"],["8","8"]], "why": ["× first.", "× first."]}]},
+            "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["6 + 2 × 3?", "6 + 2 × 3?"], "a": [["12","12"],["24","24"],["11","11"],["8","8"]], "why": ["× first.", "Prima la ×."]}]},
 "techniqueUnlock": {"id": "order-slash", "name": ["Number Form · Second Technique: Order Slash", "Stile dei Numeri · Seconda Tecnica: Fendente dell’Ordine"], "description": ["Cut through any expression by respecting the correct priority.", "Taglia qualsiasi espressione rispettando la priorità corretta."], "xpReward": 25}
     },
 "demon": ["Order-Chaos Imp", "Folletto del Caos dell'Ordine"],
@@ -26278,11 +26278,11 @@ export const MISSIONS: Mission[] = [
           "id": "distributive",
           "title": ["Distributive property", "Proprietà distributiva"],
           "explanation": ["Multiplication distributes over addition: a × (b + c) = a × b + a × c. It’s like handing out sweets to two groups.", "La moltiplicazione si distribuisce sull’addizione: a × (b + c) = a × b + a × c. È come distribuire le caramelle a due gruppi."],
-          "example": ["7 × 12 = 7 × (10 + 2) = 70 + 14 = 84. Più facile a mente!", "7 × 12 = 7 × (10 + 2) = 70 + 14 = 84. Easier mentally!"],
+          "example": ["7 × 12 = 7 × (10 + 2) = 70 + 14 = 84. Easier mentally!", "7 × 12 = 7 × (10 + 2) = 70 + 14 = 84. Più facile a mente!"],
           "workedExample": {
             "scenario": ["Calculate 6 × 15 using the distributive property.", "Calcola 6 × 15 usando la proprietà distributiva."],
             "steps": [
-              ["1. Scrivi 15 = 10 + 5.", "1. Write 15 = 10 + 5."],
+              ["1. Write 15 = 10 + 5.", "1. Scrivi 15 = 10 + 5."],
               ["2. 6 × (10 + 5) = 6 × 10 + 6 × 5.", "2. 6 × (10 + 5) = 6 × 10 + 6 × 5."],
               ["3. 60 + 30 = 90.", "3. 60 + 30 = 90."]
             ],
@@ -26293,11 +26293,11 @@ export const MISSIONS: Mission[] = [
           ]
         }
       ],
-      "guidedPractice": [{"id": "gp-props", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Identify the property.", "Riconosci la proprietà."], "questions": [{"q": ["Which property is 4 + 9 = 9 + 4?", "Quale proprietà è 4 + 9 = 9 + 4?"], "a": [["Commutativa", "Commutative"], ["Associativa", "Associative"], ["Distributiva", "Distributive"], ["Nessuna", "None"]], "why": ["We change the order of the addends.", "Si cambia l’ordine degli addendi."]}]}],
-      "knowledgeCheck": [{"q": ["a × (b + c) è uguale a…", "a × (b + c) equals…"], "a": [["a × b + a × c", "a × b + a × c"], ["a + b × c", "a + b × c"], ["a × b × c", "a × b × c"], ["(a × b) + c", "(a × b) + c"]], "why": ["This is the distributive property.", "Questa è la proprietà distributiva."]}],
+      "guidedPractice": [{"id": "gp-props", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Identify the property.", "Riconosci la proprietà."], "questions": [{"q": ["Which property is 4 + 9 = 9 + 4?", "Quale proprietà è 4 + 9 = 9 + 4?"], "a": [["Commutative", "Commutativa"], ["Associative", "Associativa"], ["Distributive", "Distributiva"], ["None", "Nessuna"]], "why": ["We change the order of the addends.", "Si cambia l’ordine degli addendi."]}]}],
+      "knowledgeCheck": [{"q": ["a × (b + c) equals…", "a × (b + c) è uguale a…"], "a": [["a × b + a × c", "a × b + a × c"], ["a + b × c", "a + b × c"], ["a × b × c", "a × b × c"], ["(a × b) + c", "(a × b) + c"]], "why": ["This is the distributive property.", "Questa è la proprietà distributiva."]}],
       "summary": [["The properties let us rearrange calculations without changing the result. The distributive property is very useful for mental calculation.", "Le proprietà ci permettono di riorganizzare i calcoli senza cambiare il risultato. La distributiva è molto utile per il calcolo mentale."]],
-            "independentPractice": [{"id":"ip3","title":["Try alone", "Prova da solo"],"instructions":["Applica.","Apply."],"questions":[{"q":["8×13 con distributiva?","8×13 distributive?"],"a":[["104","104"],["96","96"],["112","112"],["100","100"]],"why":["80+24.","80+24."]}]}],
-      "masteryAssessment": {"title": ["Verifica", "Check"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["5+7=7+5 is…", "5+7=7+5 è…"], "a": [["Commutativa","Commutative"],["Associativa","Associative"],["Distributiva","Distributive"],["Nessuna","None"]], "why": ["Ordine.","Order."]}]},
+            "independentPractice": [{"id":"ip3","title":["Try alone", "Prova da solo"],"instructions":["Apply.","Applica."],"questions":[{"q":["8×13 distributive?","8×13 con distributiva?"],"a":[["104","104"],["96","96"],["112","112"],["100","100"]],"why":["80+24.","80+24."]}]}],
+      "masteryAssessment": {"title": ["Check", "Verifica"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["5+7=7+5 is…", "5+7=7+5 è…"], "a": [["Commutative","Commutativa"],["Associative","Associativa"],["Distributive","Distributiva"],["None","Nessuna"]], "why": ["Order.","Ordine."]}]},
 "techniqueUnlock": {"id": "property-slash", "name": ["Number Form · Third Technique: Property Slash", "Stile dei Numeri · Terza Tecnica: Fendente delle Proprietà"], "description": ["Rewrite the calculation using the properties to make it easier.", "Riscrivi il calcolo usando le proprietà per renderlo più facile."], "xpReward": 25}
     },
 "demon": ["Property Imp", "Folletto delle Proprietà"],
@@ -26350,7 +26350,7 @@ export const MISSIONS: Mission[] = [
             "steps": [
               ["1. Draw a rectangle and divide it into 4 equal parts.", "1. Disegna un rettangolo e dividilo in 4 parti uguali."],
               ["2. Colour 3 of those parts.", "2. Colora 3 di quelle parti."],
-              ["3. Hai rappresentato 3/4.", "3. You have represented 3/4."],
+              ["3. You have represented 3/4.", "3. Hai rappresentato 3/4."],
               ["4. Since it is a fraction of two integers, it belongs to ℚ.", "4. Poiché è una frazione di due interi, appartiene a ℚ."]
             ],
             "answer": ["3/4 is rational because it is written as a fraction of two integers.", "3/4 è razionale perché si scrive come frazione di due interi."]
@@ -26363,8 +26363,8 @@ export const MISSIONS: Mission[] = [
       "guidedPractice": [{"id": "gp-rat", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Choose the answer.", "Scegli la risposta."], "questions": [{"q": ["Which of these is rational?", "Quale di questi è razionale?"], "a": [["2/5", "2/5"], ["√3", "√3"], ["π", "π"], ["√7", "√7"]], "why": ["2/5 is a fraction of two integers.", "2/5 è una frazione di due interi."]}]}],
       "knowledgeCheck": [{"q": ["The symbol for rational numbers is…", "Il simbolo dei numeri razionali è…"], "a": [["ℚ", "ℚ"], ["ℕ", "ℕ"], ["ℤ", "ℤ"], ["ℝ", "ℝ"]], "why": ["ℚ stands for rational numbers (quotient).", "ℚ indica i numeri razionali (quoziente)."]}],
       "summary": [["Rational numbers (ℚ) are all numbers that can be written as a fraction a/b with b ≠ 0. They are easy to visualise as parts of a whole.", "I numeri razionali (ℚ) sono tutti i numeri che si possono scrivere come frazione a/b con b ≠ 0. Si visualizzano bene come parti di un intero."]],
-            "independentPractice": [{"id":"ip21","title":["Try alone", "Prova da solo"],"instructions":["Scegli.","Choose."],"questions":[{"q":["Razionale?","Rational?"],"a":[["3/7","3/7"],["√5","√5"],["π","π"],["√8","√8"]],"why":["Fraction.", "Frazione."]}]}],
-      "masteryAssessment": {"title": ["Verifica", "Check"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Simbolo razionali?","Rationals symbol?"], "a": [["ℚ","ℚ"],["ℕ","ℕ"],["ℤ","ℤ"],["ℝ","ℝ"]], "why": ["ℚ.","ℚ."]}]},
+            "independentPractice": [{"id":"ip21","title":["Try alone", "Prova da solo"],"instructions":["Choose.","Scegli."],"questions":[{"q":["Rational?","Razionale?"],"a":[["3/7","3/7"],["√5","√5"],["π","π"],["√8","√8"]],"why":["Fraction.", "Frazione."]}]}],
+      "masteryAssessment": {"title": ["Check", "Verifica"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Rationals symbol?","Simbolo razionali?"], "a": [["ℚ","ℚ"],["ℕ","ℕ"],["ℤ","ℤ"],["ℝ","ℝ"]], "why": ["ℚ.","ℚ."]}]},
 "techniqueUnlock": {"id": "fraction-slash", "name": ["Number Form · Fourth Technique: Fraction Slash", "Stile dei Numeri · Quarta Tecnica: Fendente della Frazione"], "description": ["Rewrite any rational number as a clean fraction and visualise it.", "Riscrivi qualsiasi numero razionale come frazione pulita e visualizzala."], "xpReward": 25}
     },
 "demon": ["Fraction Imp", "Folletto delle Frazioni"],
@@ -26410,7 +26410,7 @@ export const MISSIONS: Mission[] = [
             "scenario": ["Given A = {natural numbers less than 4}, list the elements and say if 3 ∈ A.", "Dato A = {numeri naturali minori di 4}, elenca gli elementi e di’ se 3 ∈ A."],
             "steps": [
               ["1. Natural numbers less than 4 are 0, 1, 2, 3.", "1. I numeri naturali minori di 4 sono 0, 1, 2, 3."],
-              ["2. Quindi A = {0, 1, 2, 3}.", "2. So A = {0, 1, 2, 3}."],
+              ["2. So A = {0, 1, 2, 3}.", "2. Quindi A = {0, 1, 2, 3}."],
               ["3. 3 is in the list, so 3 ∈ A.", "3. 3 è nell’elenco, quindi 3 ∈ A."]
             ],
             "answer": ["A = {0, 1, 2, 3} and 3 ∈ A.", "A = {0, 1, 2, 3} e 3 ∈ A."]
@@ -26420,11 +26420,11 @@ export const MISSIONS: Mission[] = [
           ]
         }
       ],
-      "guidedPractice": [{"id": "gp-set", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Decidi.", "Decide."], "questions": [{"q": ["4 appartiene a {2, 4, 6}?", "Does 4 belong to {2, 4, 6}?"], "a": [["Sì", "Yes"], ["No", "No"], ["Only if even", "Solo se è pari"], ["Only if odd", "Solo se è dispari"]], "why": ["4 is listed in the set.", "4 è elencato nell’insieme."]}]}],
-      "knowledgeCheck": [{"q": ["The symbol for “belongs to” is…", "Il simbolo “appartiene a” è…"], "a": [["∈", "∈"], ["∉", "∉"], ["⊂", "⊂"], ["∪", "∪"]], "why": ["∈ indica l’appartenenza.", "∈ indicates membership."]}],
+      "guidedPractice": [{"id": "gp-set", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Decide.", "Decidi."], "questions": [{"q": ["Does 4 belong to {2, 4, 6}?", "4 appartiene a {2, 4, 6}?"], "a": [["Yes", "Sì"], ["No", "No"], ["Only if even", "Solo se è pari"], ["Only if odd", "Solo se è dispari"]], "why": ["4 is listed in the set.", "4 è elencato nell’insieme."]}]}],
+      "knowledgeCheck": [{"q": ["The symbol for “belongs to” is…", "Il simbolo “appartiene a” è…"], "a": [["∈", "∈"], ["∉", "∉"], ["⊂", "⊂"], ["∪", "∪"]], "why": ["∈ indicates membership.", "∈ indica l’appartenenza."]}],
       "summary": [["A set is a collection of distinct elements. It can be described by listing or by a property. We use ∈ and ∉ to say if an element is inside or outside.", "Un insieme è una collezione di elementi distinti. Si può descrivere per elencazione o per proprietà. Usiamo ∈ e ∉ per dire se un elemento sta dentro o fuori."]],
-            "independentPractice": [{"id":"ip31","title":["Try alone", "Prova da solo"],"instructions":["Decidi.","Decide."],"questions":[{"q":["5 ∈ {1,3,5}?","5 ∈ {1,3,5}?"],"a":[["Sì","Yes"],["No","No"],["Solo dispari","Only odd"],["Solo primo","Only prime"]],"why":["Elencato.","Listed."]}]}],
-      "masteryAssessment": {"title": ["Verifica", "Check"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Simbolo appartenenza?","Membership symbol?"], "a": [["∈","∈"],["∉","∉"],["⊂","⊂"],["∪","∪"]], "why": ["∈.","∈."]}]},
+            "independentPractice": [{"id":"ip31","title":["Try alone", "Prova da solo"],"instructions":["Decide.","Decidi."],"questions":[{"q":["5 ∈ {1,3,5}?","5 ∈ {1,3,5}?"],"a":[["Yes","Sì"],["No","No"],["Only odd","Solo dispari"],["Only prime","Solo primo"]],"why":["Listed.","Elencato."]}]}],
+      "masteryAssessment": {"title": ["Check", "Verifica"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Membership symbol?","Simbolo appartenenza?"], "a": [["∈","∈"],["∉","∉"],["⊂","⊂"],["∪","∪"]], "why": ["∈.","∈."]}]},
 "techniqueUnlock": {"id": "set-slash", "name": ["Logic Form · First Technique: Set Slash", "Stile della Logica · Prima Tecnica: Fendente dell’Insieme"], "description": ["Clearly list or describe the elements and cut through the problem.", "Elenca o descrivi chiaramente gli elementi e taglia il problema."], "xpReward": 25}
     },
 "demon": ["Empty-Set Imp", "Folletto dell'Insieme Vuoto"],
@@ -26479,10 +26479,10 @@ export const MISSIONS: Mission[] = [
         }
       ],
       "guidedPractice": [{"id": "gp-fracops", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Calculate.", "Calcola."], "questions": [{"q": ["What is 1/2 × 3/4?", "Quanto fa 1/2 × 3/4?"], "a": [["3/8", "3/8"], ["4/6", "4/6"], ["3/6", "3/6"], ["2/3", "2/3"]], "why": ["1×3 / 2×4 = 3/8.", "1×3 / 2×4 = 3/8."]}]}],
-      "knowledgeCheck": [{"q": ["To divide by a fraction we…", "Per dividere per una frazione si…"], "a": [["Multiply by its reciprocal", "Moltiplica per il suo reciproco"], ["Add the denominators", "Somma i denominatori"], ["Subtract the numerators", "Sottrai i numeratori"], ["Niente di speciale", "Nothing special"]], "why": ["Dividing by a/b is the same as multiplying by b/a.", "Dividere per a/b equivale a moltiplicare per b/a."]}],
+      "knowledgeCheck": [{"q": ["To divide by a fraction we…", "Per dividere per una frazione si…"], "a": [["Multiply by its reciprocal", "Moltiplica per il suo reciproco"], ["Add the denominators", "Somma i denominatori"], ["Subtract the numerators", "Sottrai i numeratori"], ["Nothing special", "Niente di speciale"]], "why": ["Dividing by a/b is the same as multiplying by b/a.", "Dividere per a/b equivale a moltiplicare per b/a."]}],
       "summary": [["Fraction multiplication: multiply across. Division: multiply by the reciprocal.", "Moltiplicazione di frazioni: moltiplica in croce. Divisione: moltiplica per il reciproco."]],
             "independentPractice": [{"id":"ip22","title":["Try alone", "Prova da solo"],"instructions":["Calculate.", "Calcola."],"questions":[{"q":["2/3 × 3/4?","2/3 × 3/4?"],"a":[["1/2","1/2"],["6/12","6/12"],["5/7","5/7"],["2/4","2/4"]],"why":["6/12=1/2.","6/12=1/2."]}]}],
-      "masteryAssessment": {"title": ["Verifica", "Check"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["1/2 ÷ 1/4?","1/2 ÷ 1/4?"], "a": [["2","2"],["1/8","1/8"],["1/2","1/2"],["4","4"]], "why": ["×4.","×4."]}]},
+      "masteryAssessment": {"title": ["Check", "Verifica"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["1/2 ÷ 1/4?","1/2 ÷ 1/4?"], "a": [["2","2"],["1/8","1/8"],["1/2","1/2"],["4","4"]], "why": ["×4.","×4."]}]},
 "techniqueUnlock": {"id": "reciprocal-slash", "name": ["Number Form · Fifth Technique: Reciprocal Slash", "Stile dei Numeri · Quinta Tecnica: Fendente del Reciproco"], "description": ["Turn any division of fractions into a multiplication by the reciprocal.", "Trasforma qualsiasi divisione di frazioni in una moltiplicazione per il reciproco."], "xpReward": 25}
     },
 "demon": ["Denominator Imp", "Folletto del Denominatore"],
@@ -26516,18 +26516,18 @@ export const MISSIONS: Mission[] = [
           "workedExample": {
             "scenario": ["Decide whether 0.25 and √2 are rational.", "Stabilisci se 0,25 e √2 sono razionali."],
             "steps": [
-              ["1. 0,25 = 25/100 = 1/4 → razionale.", "1. 0.25 = 25/100 = 1/4 → rational."],
+              ["1. 0.25 = 25/100 = 1/4 → rational.", "1. 0,25 = 25/100 = 1/4 → razionale."],
               ["2. √2 cannot be written as a fraction of integers → irrational (but real).", "2. √2 non si può scrivere come frazione di interi → irrazionale (ma reale)."]
             ],
             "answer": ["0.25 is rational; √2 is irrational.", "0,25 è razionale; √2 è irrazionale."]
           }
         }
       ],
-      "guidedPractice": [{"id": "gp-real", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Scegli.", "Choose."], "questions": [{"q": ["Which number is irrational?", "Quale numero è irrazionale?"], "a": [["√2", "√2"], ["1/3", "1/3"], ["0,25", "0.25"], ["-7", "-7"]], "why": ["√2 cannot be written as a fraction.", "√2 non si può scrivere come frazione."]}]}],
-      "knowledgeCheck": [{"q": ["Every rational number is also…", "Ogni numero razionale è anche…"], "a": [["Reale", "Real"], ["Irrazionale", "Irrational"], ["Naturale", "Natural"], ["Immaginario", "Imaginary"]], "why": ["ℚ ⊂ ℝ.", "ℚ ⊂ ℝ."]}],
+      "guidedPractice": [{"id": "gp-real", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Choose.", "Scegli."], "questions": [{"q": ["Which number is irrational?", "Quale numero è irrazionale?"], "a": [["√2", "√2"], ["1/3", "1/3"], ["0.25", "0,25"], ["-7", "-7"]], "why": ["√2 cannot be written as a fraction.", "√2 non si può scrivere come frazione."]}]}],
+      "knowledgeCheck": [{"q": ["Every rational number is also…", "Ogni numero razionale è anche…"], "a": [["Real", "Reale"], ["Irrational", "Irrazionale"], ["Natural", "Naturale"], ["Imaginary", "Immaginario"]], "why": ["ℚ ⊂ ℝ.", "ℚ ⊂ ℝ."]}],
       "summary": [["Real numbers fill the entire line. Rationals are those that can be written as a fraction; the others are irrational.", "I numeri reali riempiono tutta la retta. I razionali sono quelli che si scrivono come frazione; gli altri sono irrazionali."]],
-            "independentPractice": [{"id":"ip23","title":["Try alone", "Prova da solo"],"instructions":["Scegli.","Choose."],"questions":[{"q":["Irrazionale?","Irrational?"],"a":[["√3","√3"],["0,75","0.75"],["2/5","2/5"],["-4","-4"]],"why":["√3.","√3."]}]}],
-      "masteryAssessment": {"title": ["Verifica", "Check"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Is π real?", "π è reale?"], "a": [["Sì","Yes"],["No","No"],["A volte","Sometimes"],["Immaginario","Imaginary"]], "why": ["Sì.","Yes."]}]},
+            "independentPractice": [{"id":"ip23","title":["Try alone", "Prova da solo"],"instructions":["Choose.","Scegli."],"questions":[{"q":["Irrational?","Irrazionale?"],"a":[["√3","√3"],["0.75","0,75"],["2/5","2/5"],["-4","-4"]],"why":["√3.","√3."]}]}],
+      "masteryAssessment": {"title": ["Check", "Verifica"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Is π real?", "π è reale?"], "a": [["Yes","Sì"],["No","No"],["Sometimes","A volte"],["Imaginary","Immaginario"]], "why": ["Yes.","Sì."]}]},
 "techniqueUnlock": {"id": "number-line-slash", "name": ["Number Form · Sixth Technique: Number-Line Slash", "Stile dei Numeri · Sesta Tecnica: Fendente della Retta"], "description": ["Place any real number on the line and compare it.", "Posiziona qualsiasi numero reale sulla retta e confrontalo."], "xpReward": 25}
     },
 "demon": ["Irrational Imp", "Folletto dell'Irrazionale"],
@@ -26569,7 +26569,7 @@ export const MISSIONS: Mission[] = [
         }
       ],
       "guidedPractice": [{"id": "gp-setops", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Calculate.", "Calcola."], "questions": [{"q": ["What is {a,b} ∩ {b,c}?", "Quanto fa {a,b} ∩ {b,c}?"], "a": [["{b}", "{b}"], ["{a,b,c}", "{a,b,c}"], ["{a,c}", "{a,c}"], ["∅", "∅"]], "why": ["Only b is in both.", "Solo b sta in entrambi."]}]}],
-      "knowledgeCheck": [{"q": ["A ∪ B is…", "A ∪ B è…"], "a": [["The set of elements in A or B", "L’insieme degli elementi in A o in B"], ["The set of elements in both", "L’insieme degli elementi in entrambi"], ["Sempre vuoto", "Always empty"], ["The same as A ∩ B", "Uguale a A ∩ B"]], "why": ["Union takes everything from either set.", "L’unione prende tutto da entrambi gli insiemi."]}],
+      "knowledgeCheck": [{"q": ["A ∪ B is…", "A ∪ B è…"], "a": [["The set of elements in A or B", "L’insieme degli elementi in A o in B"], ["The set of elements in both", "L’insieme degli elementi in entrambi"], ["Always empty", "Sempre vuoto"], ["The same as A ∩ B", "Uguale a A ∩ B"]], "why": ["Union takes everything from either set.", "L’unione prende tutto da entrambi gli insiemi."]}],
       "summary": [["Union = everything, intersection = only the common part, difference = remove. They are easy to see with Venn diagrams.", "Unione = tutto, intersezione = solo il comune, differenza = togli. Si visualizzano bene con i diagrammi di Venn."]],
       "techniqueUnlock": {"id": "union-slash", "name": ["Logic Form · Second Technique: Union Slash", "Stile della Logica · Seconda Tecnica: Fendente dell’Unione"], "description": ["Combine or filter sets with union and intersection.", "Combina o filtra insiemi con unione e intersezione."], "xpReward": 25}
     },
@@ -26763,7 +26763,7 @@ export const MISSIONS: Mission[] = [
             "answer": ["9 and 5", "9 e 5"]
           },
           "misconceptions": [
-            {"belief": ["2³ significa 2 × 3.", "2³ means 2 × 3."], "correction": ["No. The exponent tells how many times to multiply the base, not a product with the exponent.", "No. L’esponente indica quante volte moltiplicare la base, non un prodotto con l’esponente."]}
+            {"belief": ["2³ means 2 × 3.", "2³ significa 2 × 3."], "correction": ["No. The exponent tells how many times to multiply the base, not a product with the exponent.", "No. L’esponente indica quante volte moltiplicare la base, non un prodotto con l’esponente."]}
           ]
         }
       ],
@@ -26771,7 +26771,7 @@ export const MISSIONS: Mission[] = [
       "knowledgeCheck": [{"q": ["Which of these is prime?", "Quale di questi è primo?"], "a": [["7", "7"], ["9", "9"], ["1", "1"], ["15", "15"]], "why": ["7 has only two divisors: 1 and 7.", "7 ha solo due divisori: 1 e 7."]}],
       "summary": [["A power is repeated multiplication. A prime number has exactly two distinct divisors: 1 and itself.", "Una potenza è una moltiplicazione ripetuta. Un numero primo ha esattamente due divisori distinti: 1 e se stesso."]],
             "independentPractice": [{"id":"ip4","title":["Try alone", "Prova da solo"],"instructions":["Calculate.", "Calcola."],"questions":[{"q":["5²?","5²?"],"a":[["25","25"],["10","10"],["7","7"],["15","15"]],"why":["5×5.","5×5."]}]}],
-      "masteryAssessment": {"title": ["Verifica", "Check"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["3²?","3²?"], "a": [["9","9"],["6","6"],["5","5"],["8","8"]], "why": ["9.","9."]}]},
+      "masteryAssessment": {"title": ["Check", "Verifica"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["3²?","3²?"], "a": [["9","9"],["6","6"],["5","5"],["8","8"]], "why": ["9.","9."]}]},
 "techniqueUnlock": {"id": "power-slash", "name": ["Number Form · Fourth Technique: Power Slash", "Stile dei Numeri · Quarta Tecnica: Fendente della Potenza"], "description": ["Break calculations into powers and recognise primes at a glance.", "Scomponi i calcoli in potenze e riconosci i primi a colpo d’occhio."], "xpReward": 25}
     },
 "demon": ["Composite Imp", "Folletto del Composto"],
@@ -26799,26 +26799,26 @@ export const MISSIONS: Mission[] = [
       "concepts": [
         {
           "id": "mixed-calc",
-          "title": ["Calcoli misti", "Mixed calculations"],
+          "title": ["Mixed calculations", "Calcoli misti"],
           "explanation": ["When an expression contains powers, multiplications and additions, always follow the priority: powers first, then × and ÷, finally + and −.", "Quando in un’espressione compaiono potenze, moltiplicazioni e addizioni, segui sempre la priorità: prima potenze, poi × e ÷, infine + e −."],
           "example": ["2³ + 4 × 3 = 8 + 12 = 20.", "2³ + 4 × 3 = 8 + 12 = 20."],
           "workedExample": {
             "scenario": ["Calculate 3² + 2 × 4 − 1.", "Calcola 3² + 2 × 4 − 1."],
             "steps": [
               ["1. Power: 3² = 9.", "1. Potenza: 3² = 9."],
-              ["2. Moltiplicazione: 2 × 4 = 8.", "2. Multiplication: 2 × 4 = 8."],
-              ["3. Ora: 9 + 8 − 1 = 16.", "3. Now: 9 + 8 − 1 = 16."]
+              ["2. Multiplication: 2 × 4 = 8.", "2. Moltiplicazione: 2 × 4 = 8."],
+              ["3. Now: 9 + 8 − 1 = 16.", "3. Ora: 9 + 8 − 1 = 16."]
             ],
             "answer": ["16", "16"]
           }
         }
       ],
-      "guidedPractice": [{"id": "gp-rev1", "title": ["Ripasso guidato", "Guided review"], "instructions": ["Calculate carefully.", "Calcola con attenzione."], "questions": [{"q": ["What is 2² × 3 + 1?", "Quanto fa 2² × 3 + 1?"], "a": [["13", "13"], ["10", "10"], ["7", "7"], ["16", "16"]], "why": ["4 × 3 + 1 = 13.", "4 × 3 + 1 = 13."]}]}],
-      "knowledgeCheck": [{"q": ["What comes first in 6 + 2³?", "Cosa viene prima in 6 + 2³?"], "a": [["The power", "La potenza"], ["L’addizione", "The addition"], ["Indifferente", "Either"], ["The subtraction", "La sottrazione"]], "why": ["Powers are done before addition.", "Le potenze si fanno prima dell’addizione."]}],
+      "guidedPractice": [{"id": "gp-rev1", "title": ["Guided review", "Ripasso guidato"], "instructions": ["Calculate carefully.", "Calcola con attenzione."], "questions": [{"q": ["What is 2² × 3 + 1?", "Quanto fa 2² × 3 + 1?"], "a": [["13", "13"], ["10", "10"], ["7", "7"], ["16", "16"]], "why": ["4 × 3 + 1 = 13.", "4 × 3 + 1 = 13."]}]}],
+      "knowledgeCheck": [{"q": ["What comes first in 6 + 2³?", "Cosa viene prima in 6 + 2³?"], "a": [["The power", "La potenza"], ["The addition", "L’addizione"], ["Either", "Indifferente"], ["The subtraction", "La sottrazione"]], "why": ["Powers are done before addition.", "Le potenze si fanno prima dell’addizione."]}],
       "summary": [["Chapter 1: ℕ, operations, properties, powers and primes. Always use the correct order and the properties to simplify.", "Capitolo 1: ℕ, operazioni, proprietà, potenze e primi. Usa sempre l’ordine corretto e le proprietà per semplificare."]],
             "independentPractice": [{"id":"ip5","title":["Try alone", "Prova da solo"],"instructions":["Calculate.", "Calcola."],"questions":[{"q":["2³ + 3×2?","2³ + 3×2?"],"a":[["14","14"],["16","16"],["10","10"],["20","20"]],"why":["8+6.","8+6."]}]}],
-      "masteryAssessment": {"title": ["Verifica Cap.1", "Ch.1 check"], "instructions": ["80%.", "80%."], "passingScore": 80, "questions": [{"q": ["4² − 2×3?","4² − 2×3?"], "a": [["10","10"],["16","16"],["4","4"],["14","14"]], "why": ["16-6.","16-6."]}]},
-"techniqueUnlock": {"id": "review-slash", "name": ["Number Form · Fifth Technique: Review Slash", "Stile dei Numeri · Quinta Tecnica: Fendente del Ripasso"], "description": ["Combina tutte le tecniche del Capitolo 1 in una sequenza pulita.", "Combine all Chapter 1 techniques into one clean sequence."], "xpReward": 30}
+      "masteryAssessment": {"title": ["Ch.1 check", "Verifica Cap.1"], "instructions": ["80%.", "80%."], "passingScore": 80, "questions": [{"q": ["4² − 2×3?","4² − 2×3?"], "a": [["10","10"],["16","16"],["4","4"],["14","14"]], "why": ["16-6.","16-6."]}]},
+"techniqueUnlock": {"id": "review-slash", "name": ["Number Form · Fifth Technique: Review Slash", "Stile dei Numeri · Quinta Tecnica: Fendente del Ripasso"], "description": ["Combine all Chapter 1 techniques into one clean sequence.", "Combina tutte le tecniche del Capitolo 1 in una sequenza pulita."], "xpReward": 30}
     },
 "demon": ["Review Imp", "Folletto del Ripasso"],
     "tech": ["Number Form · Fifth Technique: Review Slash", "Stile dei Numeri · Quinta Tecnica: Fendente del Ripasso"],
@@ -26845,25 +26845,25 @@ export const MISSIONS: Mission[] = [
       "concepts": [
         {
           "id": "compare-visual",
-          "title": ["Confronto di razionali", "Comparing rationals"],
+          "title": ["Comparing rationals", "Confronto di razionali"],
           "explanation": ["To compare two fractions you can give them the same denominator or convert them to decimals and place them on the number line. The number further to the right is larger.", "Per confrontare due frazioni puoi ridurle allo stesso denominatore oppure convertirle in decimali e metterle sulla retta numerica. Il numero più a destra è il più grande."],
           "example": ["1/2 = 0.5 and 1/3 ≈ 0.333. On the line 0.333 is left of 0.5, so 1/3 < 1/2.", "1/2 = 0,5 e 1/3 ≈ 0,333. Sulla retta 0,333 sta a sinistra di 0,5, quindi 1/3 < 1/2."],
           "workedExample": {
             "scenario": ["Which is larger between 3/4 and 2/3?", "Qual è più grande tra 3/4 e 2/3?"],
             "steps": [
-              ["1. 3/4 = 0,75.", "1. 3/4 = 0.75."],
-              ["2. 2/3 ≈ 0,667.", "2. 2/3 ≈ 0.667."],
+              ["1. 3/4 = 0.75.", "1. 3/4 = 0,75."],
+              ["2. 2/3 ≈ 0.667.", "2. 2/3 ≈ 0,667."],
               ["3. 0.75 > 0.667, so 3/4 is larger.", "3. 0,75 > 0,667, quindi 3/4 è più grande."]
             ],
             "answer": ["3/4", "3/4"]
           }
         }
       ],
-      "guidedPractice": [{"id": "gp-comp", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Choose the larger one.", "Scegli il più grande."], "questions": [{"q": ["Which is larger: 3/4 or 2/3?", "Qual è più grande: 3/4 o 2/3?"], "a": [["3/4", "3/4"], ["2/3", "2/3"], ["They are equal", "Sono uguali"], ["Non si può dire", "Cannot tell"]], "why": ["0,75 > 0,667.", "0.75 > 0.667."]}]}],
-      "knowledgeCheck": [{"q": ["On the number line numbers increase…", "Sulla retta numerica i numeri crescono…"], "a": [["Verso destra", "To the right"], ["Verso sinistra", "To the left"], ["Verso l’alto", "Upwards"], ["A caso", "Randomly"]], "why": ["The line is ordered from left to right.", "La retta è ordinata da sinistra a destra."]}],
+      "guidedPractice": [{"id": "gp-comp", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Choose the larger one.", "Scegli il più grande."], "questions": [{"q": ["Which is larger: 3/4 or 2/3?", "Qual è più grande: 3/4 o 2/3?"], "a": [["3/4", "3/4"], ["2/3", "2/3"], ["They are equal", "Sono uguali"], ["Cannot tell", "Non si può dire"]], "why": ["0.75 > 0.667.", "0,75 > 0,667."]}]}],
+      "knowledgeCheck": [{"q": ["On the number line numbers increase…", "Sulla retta numerica i numeri crescono…"], "a": [["To the right", "Verso destra"], ["To the left", "Verso sinistra"], ["Upwards", "Verso l’alto"], ["Randomly", "A caso"]], "why": ["The line is ordered from left to right.", "La retta è ordinata da sinistra a destra."]}],
       "summary": [["To compare rationals: same denominator or decimals. On the line the larger number is further right.", "Per confrontare razionali: stesso denominatore o decimali. Sulla retta il più grande sta più a destra."]],
-            "independentPractice": [{"id":"ip24","title":["Try alone", "Prova da solo"],"instructions":["Confronta.","Compare."],"questions":[{"q":["Smaller: 1/4 or 1/5?", "Più piccolo: 1/4 o 1/5?"],"a":[["1/5","1/5"],["1/4","1/4"],["Uguali","Equal"],["Dipende","Depends"]],"why":["0.2<0.25.","0.2<0.25."]}]}],
-      "masteryAssessment": {"title": ["Verifica", "Check"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Larger: 2/3 or 3/5?", "Più grande: 2/3 o 3/5?"], "a": [["2/3","2/3"],["3/5","3/5"],["Uguali","Equal"],["?","?"]], "why": ["0.667>0.6.","0.667>0.6."]}]},
+            "independentPractice": [{"id":"ip24","title":["Try alone", "Prova da solo"],"instructions":["Compare.","Confronta."],"questions":[{"q":["Smaller: 1/4 or 1/5?", "Più piccolo: 1/4 o 1/5?"],"a":[["1/5","1/5"],["1/4","1/4"],["Equal","Uguali"],["Depends","Dipende"]],"why":["0.2<0.25.","0,2<0,25."]}]}],
+      "masteryAssessment": {"title": ["Check", "Verifica"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Larger: 2/3 or 3/5?", "Più grande: 2/3 o 3/5?"], "a": [["2/3","2/3"],["3/5","3/5"],["Equal","Uguali"],["?","?"]], "why": ["0.667>0.6.","0,667>0,6."]}]},
 "techniqueUnlock": {"id": "compare-slash", "name": ["Number Form · Seventh Technique: Compare Slash", "Stile dei Numeri · Settima Tecnica: Fendente del Confronto"], "description": ["Place and compare two rationals on the line in one go.", "Posiziona e confronta due razionali sulla retta in un colpo solo."], "xpReward": 25}
     },
 "demon": ["Order Imp", "Folletto dell'Ordine"],
@@ -26891,24 +26891,24 @@ export const MISSIONS: Mission[] = [
       "concepts": [
         {
           "id": "percent-visual",
-          "title": ["Percentuali", "Percentages"],
+          "title": ["Percentages", "Percentuali"],
           "explanation": ["Percent means “out of 100”. 25% = 25/100 = 0.25. To find 20% of a number multiply by 0.20 (or by 20 and divide by 100).", "Percento significa “su 100”. 25% = 25/100 = 0,25. Per trovare il 20% di un numero moltiplica per 0,20 (o per 20 e dividi per 100)."],
           "example": ["10% of 80 = 0.1 × 80 = 8. Imagine 80 sweets and take 1 out of 10.", "10% di 80 = 0,1 × 80 = 8. Immagina 80 caramelle e prendi 1 su 10."],
           "workedExample": {
             "scenario": ["Calculate 25% of 60.", "Calcola il 25% di 60."],
             "steps": [
-              ["1. 25% = 0,25.", "1. 25% = 0.25."],
-              ["2. 0,25 × 60 = 15.", "2. 0.25 × 60 = 15."]
+              ["1. 25% = 0.25.", "1. 25% = 0,25."],
+              ["2. 0.25 × 60 = 15.", "2. 0,25 × 60 = 15."]
             ],
             "answer": ["15", "15"]
           }
         }
       ],
-      "guidedPractice": [{"id": "gp-perc", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Calculate.", "Calcola."], "questions": [{"q": ["What is 10% of 80?", "Quanto è il 10% di 80?"], "a": [["8", "8"], ["10", "10"], ["18", "18"], ["0,8", "0.8"]], "why": ["0,1 × 80 = 8.", "0.1 × 80 = 8."]}]}],
+      "guidedPractice": [{"id": "gp-perc", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Calculate.", "Calcola."], "questions": [{"q": ["What is 10% of 80?", "Quanto è il 10% di 80?"], "a": [["8", "8"], ["10", "10"], ["18", "18"], ["0.8", "0,8"]], "why": ["0.1 × 80 = 8.", "0,1 × 80 = 8."]}]}],
       "knowledgeCheck": [{"q": ["50% is equal to…", "50% è uguale a…"], "a": [["1/2", "1/2"], ["1/5", "1/5"], ["2/5", "2/5"], ["1/50", "1/50"]], "why": ["50/100 = 1/2.", "50/100 = 1/2."]}],
       "summary": [["Percentages are fractions out of 100. Convert to a decimal and multiply to find a percentage of a quantity.", "Le percentuali sono frazioni su 100. Converti in decimale e moltiplica per trovare una percentuale di una quantità."]],
-            "independentPractice": [{"id":"ip25","title":["Try alone", "Prova da solo"],"instructions":["Calculate.", "Calcola."],"questions":[{"q":["20% of 50?", "20% di 50?"],"a":[["10","10"],["20","20"],["5","5"],["25","25"]],"why":["0.2×50.","0.2×50."]}]}],
-      "masteryAssessment": {"title": ["Verifica", "Check"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["25% of 80?", "25% di 80?"], "a": [["20","20"],["25","25"],["16","16"],["40","40"]], "why": ["0.25×80.","0.25×80."]}]},
+            "independentPractice": [{"id":"ip25","title":["Try alone", "Prova da solo"],"instructions":["Calculate.", "Calcola."],"questions":[{"q":["20% of 50?", "20% di 50?"],"a":[["10","10"],["20","20"],["5","5"],["25","25"]],"why":["0.2×50.","0,2×50."]}]}],
+      "masteryAssessment": {"title": ["Check", "Verifica"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["25% of 80?", "25% di 80?"], "a": [["20","20"],["25","25"],["16","16"],["40","40"]], "why": ["0.25×80.","0,25×80."]}]},
 "techniqueUnlock": {"id": "percent-slash", "name": ["Number Form · Eighth Technique: Percent Slash", "Stile dei Numeri · Ottava Tecnica: Fendente della Percentuale"], "description": ["Turn any percentage into a decimal and cut through the calculation.", "Trasforma qualsiasi percentuale in decimale e taglia il calcolo."], "xpReward": 25}
     },
 "demon": ["Percent Imp", "Folletto della Percentuale"],
@@ -26949,11 +26949,11 @@ export const MISSIONS: Mission[] = [
           }
         }
       ],
-      "guidedPractice": [{"id": "gp-sub", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Decidi.", "Decide."], "questions": [{"q": ["Is {1} a subset of {1,2,3}?", "{1} è sottoinsieme di {1,2,3}?"], "a": [["Sì", "Yes"], ["No", "No"], ["Only if 1 is prime", "Solo se 1 è primo"], ["Only the empty set", "Solo l’insieme vuoto"]], "why": ["Every element of {1} is in {1,2,3}.", "Ogni elemento di {1} sta in {1,2,3}."]}]}],
+      "guidedPractice": [{"id": "gp-sub", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Decide.", "Decidi."], "questions": [{"q": ["Is {1} a subset of {1,2,3}?", "{1} è sottoinsieme di {1,2,3}?"], "a": [["Yes", "Sì"], ["No", "No"], ["Only if 1 is prime", "Solo se 1 è primo"], ["Only the empty set", "Solo l’insieme vuoto"]], "why": ["Every element of {1} is in {1,2,3}.", "Ogni elemento di {1} sta in {1,2,3}."]}]}],
       "knowledgeCheck": [{"q": ["How many subsets does a set with 2 elements have?", "Quanti sottoinsiemi ha un insieme con 2 elementi?"], "a": [["4", "4"], ["2", "2"], ["3", "3"], ["8", "8"]], "why": ["2² = 4.", "2² = 4."]}],
       "summary": [["A ⊆ B if all elements of A are in B. A set with n elements has 2ⁿ subsets.", "A ⊆ B se tutti gli elementi di A stanno in B. Un insieme con n elementi ha 2ⁿ sottoinsiemi."]],
-            "independentPractice": [{"id":"ip33","title":["Try alone", "Prova da solo"],"instructions":["Conta.","Count."],"questions":[{"q":["Subsets of {a,b}?", "Sottoinsiemi di {a,b}?"],"a":[["4","4"],["2","2"],["3","3"],["8","8"]],"why":["2²=4.","2²=4."]}]}],
-      "masteryAssessment": {"title": ["Verifica", "Check"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Subsets of 3 elements?", "Sottoinsiemi di 3 elementi?"], "a": [["8","8"],["6","6"],["3","3"],["9","9"]], "why": ["2³=8.","2³=8."]}]},
+            "independentPractice": [{"id":"ip33","title":["Try alone", "Prova da solo"],"instructions":["Count.","Conta."],"questions":[{"q":["Subsets of {a,b}?", "Sottoinsiemi di {a,b}?"],"a":[["4","4"],["2","2"],["3","3"],["8","8"]],"why":["2²=4.","2²=4."]}]}],
+      "masteryAssessment": {"title": ["Check", "Verifica"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Subsets of 3 elements?", "Sottoinsiemi di 3 elementi?"], "a": [["8","8"],["6","6"],["3","3"],["9","9"]], "why": ["2³=8.","2³=8."]}]},
 "techniqueUnlock": {"id": "subset-slash", "name": ["Logic Form · Third Technique: Subset Slash", "Stile della Logica · Terza Tecnica: Fendente del Sottoinsieme"], "description": ["Decide subset relations and count the power set.", "Decidi le relazioni di sottoinsieme e conta l’insieme delle parti."], "xpReward": 25}
     },
 "demon": ["Subset Imp", "Folletto del Sottoinsieme"],
@@ -26981,7 +26981,7 @@ export const MISSIONS: Mission[] = [
       "concepts": [
         {
           "id": "venn-visual",
-          "title": ["Diagrammi di Venn", "Venn diagrams"],
+          "title": ["Venn diagrams", "Diagrammi di Venn"],
           "explanation": ["Two overlapping circles. The overlapping part is the intersection. Everything covered by at least one circle is the union. The part of one circle outside the overlap is the difference.", "Due cerchi che si sovrappongono. La parte sovrapposta è l’intersezione. Tutto ciò che è coperto da almeno un cerchio è l’unione. La parte di un cerchio fuori dalla sovrapposizione è la differenza."],
           "example": ["If A and B overlap, the central zone is A ∩ B. The part of A outside the centre is A − B.", "Se A e B si sovrappongono, la zona centrale è A ∩ B. La zona di A fuori dal centro è A − B."],
           "workedExample": {
@@ -26995,12 +26995,12 @@ export const MISSIONS: Mission[] = [
           }
         }
       ],
-      "guidedPractice": [{"id": "gp-venn", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Interpreta.", "Interpret."], "questions": [{"q": ["The overlapping region represents…", "La regione sovrapposta rappresenta…"], "a": [["The intersection", "L’intersezione"], ["The union", "L’unione"], ["The empty set", "L’insieme vuoto"], ["The power set", "L’insieme delle parti"]], "why": ["The overlap contains the common elements.", "La sovrapposizione contiene gli elementi comuni."]}]}],
-      "knowledgeCheck": [{"q": ["Which region shows elements in A but not in B?", "Quale regione mostra gli elementi in A ma non in B?"], "a": [["The part of A outside the overlap", "La parte di A fuori dalla sovrapposizione"], ["The overlap", "La sovrapposizione"], ["The part of B outside the overlap", "La parte di B fuori dalla sovrapposizione"], ["Fuori da entrambi i cerchi", "Outside both circles"]], "why": ["That region is A − B.", "Quella regione è A − B."]}],
+      "guidedPractice": [{"id": "gp-venn", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Interpret.", "Interpreta."], "questions": [{"q": ["The overlapping region represents…", "La regione sovrapposta rappresenta…"], "a": [["The intersection", "L’intersezione"], ["The union", "L’unione"], ["The empty set", "L’insieme vuoto"], ["The power set", "L’insieme delle parti"]], "why": ["The overlap contains the common elements.", "La sovrapposizione contiene gli elementi comuni."]}]}],
+      "knowledgeCheck": [{"q": ["Which region shows elements in A but not in B?", "Quale regione mostra gli elementi in A ma non in B?"], "a": [["The part of A outside the overlap", "La parte di A fuori dalla sovrapposizione"], ["The overlap", "La sovrapposizione"], ["The part of B outside the overlap", "La parte di B fuori dalla sovrapposizione"], ["Outside both circles", "Fuori da entrambi i cerchi"]], "why": ["That region is A − B.", "Quella regione è A − B."]}],
       "summary": [["Venn diagrams make union, intersection and difference visible. The overlap is the intersection.", "I diagrammi di Venn rendono visibili unione, intersezione e differenza. La sovrapposizione è l’intersezione."]],
-            "independentPractice": [{"id":"ip34","title":["Try alone", "Prova da solo"],"instructions":["Interpreta.","Interpret."],"questions":[{"q":["Part of A outside overlap?", "Parte di A fuori sovrapposizione?"],"a":[["A−B","A−B"],["A∩B","A∩B"],["A∪B","A∪B"],["B−A","B−A"]],"why":["Differenza.","Difference."]}]}],
-      "masteryAssessment": {"title": ["Verifica", "Check"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Sovrapposizione = ?","Overlap = ?"], "a": [["Intersection", "Intersezione"],["Union", "Unione"],["Differenza","Difference"],["Vuoto","Empty"]], "why": ["∩.","∩."]}]},
-"techniqueUnlock": {"id": "venn-slash", "name": ["Stile della Logica · Quarta Tecnica: Fendente di Venn", "Logic Form · Fourth Technique: Venn Slash"], "description": ["Visualise any two-set problem with a clean diagram.", "Visualizza qualsiasi problema a due insiemi con un diagramma pulito."], "xpReward": 25}
+            "independentPractice": [{"id":"ip34","title":["Try alone", "Prova da solo"],"instructions":["Interpret.","Interpreta."],"questions":[{"q":["Part of A outside overlap?", "Parte di A fuori sovrapposizione?"],"a":[["A−B","A−B"],["A∩B","A∩B"],["A∪B","A∪B"],["B−A","B−A"]],"why":["Difference.","Differenza."]}]}],
+      "masteryAssessment": {"title": ["Check", "Verifica"], "instructions": ["75%.", "75%."], "passingScore": 75, "questions": [{"q": ["Overlap = ?","Sovrapposizione = ?"], "a": [["Intersection", "Intersezione"],["Union", "Unione"],["Difference","Differenza"],["Empty","Vuoto"]], "why": ["∩.","∩."]}]},
+"techniqueUnlock": {"id": "venn-slash", "name": ["Logic Form · Fourth Technique: Venn Slash", "Stile della Logica · Quarta Tecnica: Fendente di Venn"], "description": ["Visualise any two-set problem with a clean diagram.", "Visualizza qualsiasi problema a due insiemi con un diagramma pulito."], "xpReward": 25}
     },
 "demon": ["Overlap Imp", "Folletto della Sovrapposizione"],
     "tech": ["Logic Form · Fourth Technique: Venn Slash", "Stile della Logica · Quarta Tecnica: Fendente di Venn"],
@@ -27021,18 +27021,18 @@ export const MISSIONS: Mission[] = [
       "version": 1,
       "prerequisites": [["Know natural numbers.", "Conoscere i numeri naturali."]],
       "objectives": [{"id": "integers", "description": ["Recognise integers and place them on the line.", "Riconoscere i numeri interi e posizionarli sulla retta."]}],
-      "concepts": [{"id": "integers-visual", "title": ["Integers", "Numeri interi"], "explanation": ["Integers are … −3, −2, −1, 0, 1, 2, 3 … The set is called ℤ. They are represented on a full line, not only a half-line.", "I numeri interi sono … −3, −2, −1, 0, 1, 2, 3 … L’insieme si chiama ℤ. Si rappresentano su una retta completa, non solo una semiretta."], "example": ["−2 is left of 0. The predecessor of −3 is −4.", "−2 sta a sinistra dello 0. Il precedente di −3 è −4."], "workedExample": {"scenario": ["Place −2, 0, 3 on the line.", "Posiziona −2, 0, 3 sulla retta."], "steps": [["1. Draw the line with arrow to the right.", "1. Disegna la retta con freccia a destra."], ["2. Mark 0 in the centre.", "2. Segna lo 0 al centro."], ["3. −2 a sinistra, 3 a destra.", "3. −2 on the left, 3 on the right."]], "answer": ["−2 < 0 < 3.", "−2 < 0 < 3."]}, "misconceptions": [{"belief": ["Negative numbers are larger than positive ones.", "I numeri negativi sono più grandi dei positivi."], "correction": ["No. On the line negatives are left of 0, so they are smaller.", "No. Sulla retta i negativi stanno a sinistra dello 0, quindi sono più piccoli."]}]}],
-      "guidedPractice": [{"id": "gp-int", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Scegli.", "Choose."], "questions": [{"q": ["Which is larger: −5 or −2?", "Qual è più grande: −5 o −2?"], "a": [["−2", "−2"], ["−5", "−5"], ["Uguali", "Equal"], ["Dipende", "Depends"]], "why": ["−2 sta più a destra.", "−2 is further right."]}]}],
-      "independentPractice": [{"id": "ip-int", "title": ["Try alone", "Prova da solo"], "instructions": ["Ordina.", "Order."], "questions": [{"q": ["Ordina: 1, −3, 0, −1.", "Order: 1, −3, 0, −1."], "a": [["−3, −1, 0, 1", "−3, −1, 0, 1"], ["1, 0, −1, −3", "1, 0, −1, −3"], ["0, −1, 1, −3", "0, −1, 1, −3"], ["−1, −3, 0, 1", "−1, −3, 0, 1"]], "why": ["Left to right on the line.", "Da sinistra a destra sulla retta."]}]}],
+      "concepts": [{"id": "integers-visual", "title": ["Integers", "Numeri interi"], "explanation": ["Integers are … −3, −2, −1, 0, 1, 2, 3 … The set is called ℤ. They are represented on a full line, not only a half-line.", "I numeri interi sono … −3, −2, −1, 0, 1, 2, 3 … L’insieme si chiama ℤ. Si rappresentano su una retta completa, non solo una semiretta."], "example": ["−2 is left of 0. The predecessor of −3 is −4.", "−2 sta a sinistra dello 0. Il precedente di −3 è −4."], "workedExample": {"scenario": ["Place −2, 0, 3 on the line.", "Posiziona −2, 0, 3 sulla retta."], "steps": [["1. Draw the line with arrow to the right.", "1. Disegna la retta con freccia a destra."], ["2. Mark 0 in the centre.", "2. Segna lo 0 al centro."], ["3. −2 on the left, 3 on the right.", "3. −2 a sinistra, 3 a destra."]], "answer": ["−2 < 0 < 3.", "−2 < 0 < 3."]}, "misconceptions": [{"belief": ["Negative numbers are larger than positive ones.", "I numeri negativi sono più grandi dei positivi."], "correction": ["No. On the line negatives are left of 0, so they are smaller.", "No. Sulla retta i negativi stanno a sinistra dello 0, quindi sono più piccoli."]}]}],
+      "guidedPractice": [{"id": "gp-int", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Choose.", "Scegli."], "questions": [{"q": ["Which is larger: −5 or −2?", "Qual è più grande: −5 o −2?"], "a": [["−2", "−2"], ["−5", "−5"], ["Equal", "Uguali"], ["Depends", "Dipende"]], "why": ["−2 is further right.", "−2 sta più a destra."]}]}],
+      "independentPractice": [{"id": "ip-int", "title": ["Try alone", "Prova da solo"], "instructions": ["Order.", "Ordina."], "questions": [{"q": ["Order: 1, −3, 0, −1.", "Ordina: 1, −3, 0, −1."], "a": [["−3, −1, 0, 1", "−3, −1, 0, 1"], ["1, 0, −1, −3", "1, 0, −1, −3"], ["0, −1, 1, −3", "0, −1, 1, −3"], ["−1, −3, 0, 1", "−1, −3, 0, 1"]], "why": ["Left to right on the line.", "Da sinistra a destra sulla retta."]}]}],
       "knowledgeCheck": [{"q": ["The symbol for integers is…", "Il simbolo degli interi è…"], "a": [["ℤ", "ℤ"], ["ℕ", "ℕ"], ["ℚ", "ℚ"], ["ℝ", "ℝ"]], "why": ["ℤ.", "ℤ."]}],
       "summary": [["ℤ = {…, −2, −1, 0, 1, 2, …}. It is represented on the full line. Negatives are left of 0.", "ℤ = {…, −2, −1, 0, 1, 2, …}. Si rappresenta sulla retta completa. I negativi stanno a sinistra dello 0."]],
-      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["Which is smaller: −4 or −1?", "Qual è più piccolo: −4 o −1?"], "a": [["−4", "−4"], ["−1", "−1"], ["Uguali", "Equal"], ["Dipende", "Depends"]], "why": ["−4 sta più a sinistra.", "−4 is further left."]}]},
+      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["Which is smaller: −4 or −1?", "Qual è più piccolo: −4 o −1?"], "a": [["−4", "−4"], ["−1", "−1"], ["Equal", "Uguali"], ["Depends", "Dipende"]], "why": ["−4 is further left.", "−4 sta più a sinistra."]}]},
       "techniqueUnlock": {"id": "integer-slash", "name": ["Number Form · Sixth Technique: Integer Slash", "Stile dei Numeri · Sesta Tecnica: Fendente dell’Intero"], "description": ["Place any integer on the line and compare it.", "Posiziona qualsiasi intero sulla retta e confrontalo."], "xpReward": 25}
     },
     "demon": ["Negative Imp", "Folletto del Negativo"],
     "tech": ["Number Form · Sixth Technique: Integer Slash", "Stile dei Numeri · Sesta Tecnica: Fendente dell’Intero"],
     "scenes": [{"vis": "math-integers-line", "who": "s", "text": ["<p>Integers also include the negatives. The set is called ℤ.</p>", "<p>I numeri interi comprendono anche i negativi. L’insieme si chiama ℤ.</p>"]}, {"who": "y", "text": ["<p>On the line numbers increase from left to right. −5 < −2 < 0 < 3.</p>", "<p>Sulla retta i numeri crescono da sinistra a destra. −5 < −2 < 0 < 3.</p>"]}],
-    "quiz": [{"q": ["Which is larger: −3 or 1?", "Qual è più grande: −3 o 1?"], "a": [["1", "1"], ["−3", "−3"], ["Uguali", "Equal"], ["Dipende", "Depends"]], "why": ["1 is right of −3.", "1 sta a destra di −3."]}]
+    "quiz": [{"q": ["Which is larger: −3 or 1?", "Qual è più grande: −3 o 1?"], "a": [["1", "1"], ["−3", "−3"], ["Equal", "Uguali"], ["Depends", "Dipende"]], "why": ["1 is right of −3.", "1 sta a destra di −3."]}]
   },
   {
     "id": "m2m6",
@@ -27048,18 +27048,18 @@ export const MISSIONS: Mission[] = [
       "version": 1,
       "prerequisites": [["Know fractions and percentages.", "Conoscere le frazioni e le percentuali."]],
       "objectives": [{"id": "proportions", "description": ["Recognise a proportion and use the fundamental property.", "Riconoscere una proporzione e usare la proprietà fondamentale."]}],
-      "concepts": [{"id": "prop-concept", "title": ["Proporzioni", "Proportions"], "explanation": ["A proportion is an equality of two ratios: a:b = c:d. The fundamental property says the product of the means equals the product of the extremes: a×d = b×c.", "Una proporzione è un’uguaglianza di due rapporti: a:b = c:d. La proprietà fondamentale dice che il prodotto dei medi è uguale al prodotto degli estremi: a×d = b×c."], "example": ["2:4 = 3:6 because 2×6 = 4×3 = 12.", "2:4 = 3:6 perché 2×6 = 4×3 = 12."], "workedExample": {"scenario": ["Check whether 3:5 = 6:10 is a proportion.", "Verifica se 3:5 = 6:10 è una proporzione."], "steps": [["1. Product of extremes: 3 × 10 = 30.", "1. Prodotto degli estremi: 3 × 10 = 30."], ["2. Prodotto dei medi: 5 × 6 = 30.", "2. Product of means: 5 × 6 = 30."], ["3. They are equal, so it is a proportion.", "3. Sono uguali, quindi è una proporzione."]], "answer": ["Sì, 3:5 = 6:10.", "Yes, 3:5 = 6:10."]}}],
-      "guidedPractice": [{"id": "gp-prop", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Verifica.", "Check."], "questions": [{"q": ["Is 2:3 = 4:6 a proportion?", "2:3 = 4:6 è una proporzione?"], "a": [["Sì", "Yes"], ["No", "No"], ["Only if even", "Solo se pari"], ["Dipende", "Depends"]], "why": ["2×6 = 3×4 = 12.", "2×6 = 3×4 = 12."]}]}],
+      "concepts": [{"id": "prop-concept", "title": ["Proportions", "Proporzioni"], "explanation": ["A proportion is an equality of two ratios: a:b = c:d. The fundamental property says the product of the means equals the product of the extremes: a×d = b×c.", "Una proporzione è un’uguaglianza di due rapporti: a:b = c:d. La proprietà fondamentale dice che il prodotto dei medi è uguale al prodotto degli estremi: a×d = b×c."], "example": ["2:4 = 3:6 because 2×6 = 4×3 = 12.", "2:4 = 3:6 perché 2×6 = 4×3 = 12."], "workedExample": {"scenario": ["Check whether 3:5 = 6:10 is a proportion.", "Verifica se 3:5 = 6:10 è una proporzione."], "steps": [["1. Product of extremes: 3 × 10 = 30.", "1. Prodotto degli estremi: 3 × 10 = 30."], ["2. Product of means: 5 × 6 = 30.", "2. Prodotto dei medi: 5 × 6 = 30."], ["3. They are equal, so it is a proportion.", "3. Sono uguali, quindi è una proporzione."]], "answer": ["Yes, 3:5 = 6:10.", "Sì, 3:5 = 6:10."]}}],
+      "guidedPractice": [{"id": "gp-prop", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Check.", "Verifica."], "questions": [{"q": ["Is 2:3 = 4:6 a proportion?", "2:3 = 4:6 è una proporzione?"], "a": [["Yes", "Sì"], ["No", "No"], ["Only if even", "Solo se pari"], ["Depends", "Dipende"]], "why": ["2×6 = 3×4 = 12.", "2×6 = 3×4 = 12."]}]}],
       "independentPractice": [{"id": "ip-prop", "title": ["Try alone", "Prova da solo"], "instructions": ["Find the missing term.", "Trova il termine mancante."], "questions": [{"q": ["3:x = 6:8. What is x?", "3:x = 6:8. Quanto vale x?"], "a": [["4", "4"], ["2", "2"], ["5", "5"], ["6", "6"]], "why": ["3×8 = x×6 → 24 = 6x → x = 4.", "3×8 = x×6 → 24 = 6x → x = 4."]}]}],
       "knowledgeCheck": [{"q": ["In a:b = c:d the means are…", "In a:b = c:d i medi sono…"], "a": [["b and c", "b e c"], ["a and d", "a e d"], ["a and b", "a e b"], ["c and d", "c e d"]], "why": ["The means are the two middle terms.", "I medi sono i due termini centrali."]}],
       "summary": [["A proportion is an equality of ratios. Fundamental property: product of means = product of extremes.", "Una proporzione è un’uguaglianza di rapporti. La proprietà fondamentale: prodotto dei medi = prodotto degli estremi."]],
-      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["4:6 = 2:3?", "4:6 = 2:3?"], "a": [["Sì", "Yes"], ["No", "No"], ["Only if integers", "Solo se interi"], ["Dipende", "Depends"]], "why": ["4×3 = 6×2 = 12.", "4×3 = 6×2 = 12."]}]},
+      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["4:6 = 2:3?", "4:6 = 2:3?"], "a": [["Yes", "Sì"], ["No", "No"], ["Only if integers", "Solo se interi"], ["Depends", "Dipende"]], "why": ["4×3 = 6×2 = 12.", "4×3 = 6×2 = 12."]}]},
       "techniqueUnlock": {"id": "proportion-slash", "name": ["Number Form · Ninth Technique: Proportion Slash", "Stile dei Numeri · Nona Tecnica: Fendente della Proporzione"], "description": ["Check or complete any proportion with the fundamental property.", "Verifica o completa qualsiasi proporzione con la proprietà fondamentale."], "xpReward": 25}
     },
     "demon": ["Ratio Imp", "Folletto del Rapporto"],
     "tech": ["Number Form · Ninth Technique: Proportion Slash", "Stile dei Numeri · Nona Tecnica: Fendente della Proporzione"],
     "scenes": [{"vis": "math-proportions", "who": "s", "text": ["<p>A proportion is an equality of two ratios: a:b = c:d.</p>", "<p>Una proporzione è un’uguaglianza tra due rapporti: a:b = c:d.</p>"]}, {"who": "y", "text": ["<p>The fundamental property says that a × d = b × c.</p>", "<p>La proprietà fondamentale dice che a × d = b × c.</p>"]}],
-    "quiz": [{"q": ["Is 2:4 = 5:10 a proportion?", "2:4 = 5:10 è una proporzione?"], "a": [["Sì", "Yes"], ["No", "No"], ["Solo a volte", "Only sometimes"], ["Mai", "Never"]], "why": ["2×10 = 4×5 = 20.", "2×10 = 4×5 = 20."]}]
+    "quiz": [{"q": ["Is 2:4 = 5:10 a proportion?", "2:4 = 5:10 è una proporzione?"], "a": [["Yes", "Sì"], ["No", "No"], ["Only sometimes", "Solo a volte"], ["Never", "Mai"]], "why": ["2×10 = 4×5 = 20.", "2×10 = 4×5 = 20."]}]
   },
   {
     "id": "m3m5",
@@ -27076,17 +27076,17 @@ export const MISSIONS: Mission[] = [
       "prerequisites": [["Know sets and Venn diagrams.", "Conoscere gli insiemi e i diagrammi di Venn."]],
       "objectives": [{"id": "logic", "description": ["Recognise true or false propositions and use the connectives not, and, or.", "Riconoscere proposizioni vere o false e usare i connettivi non, e, o."]}],
       "concepts": [{"id": "logic-concept", "title": ["Propositions and connectives", "Proposizioni e connettivi"], "explanation": ["A proposition is a sentence that is true or false. Negation ¬p flips the value. p ∧ q (and) is true only if both are true. p ∨ q (or) is true if at least one is true.", "Una proposizione è una frase che è vera o falsa. La negazione ¬p inverte il valore. p ∧ q (e) è vera solo se entrambe sono vere. p ∨ q (o) è vera se almeno una è vera."], "example": ["“2 is even” is true. “2 is odd” is false. “2 is even and 3 is prime” is true.", "“2 è pari” è vera. “2 è dispari” è falsa. “2 è pari e 3 è primo” è vera."], "workedExample": {"scenario": ["p: “5 > 3” (true), q: “5 is even” (false). What are p ∧ q and p ∨ q?", "p: “5 > 3” (vera), q: “5 è pari” (falsa). Quanto valgono p ∧ q e p ∨ q?"], "steps": [["1. p ∧ q is true only if both are true → false.", "1. p ∧ q è vera solo se entrambe sono vere → falsa."], ["2. p ∨ q is true if at least one is true → true.", "2. p ∨ q è vera se almeno una è vera → vera."]], "answer": ["p ∧ q false, p ∨ q true.", "p ∧ q falsa, p ∨ q vera."]}}],
-      "guidedPractice": [{"id": "gp-logic", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Valuta.", "Evaluate."], "questions": [{"q": ["If p is true and q is false, p ∧ q is…", "Se p è vera e q è falsa, p ∧ q è…"], "a": [["False", "Falsa"], ["True", "Vera"], ["Dipende", "Depends"], ["Né vera né falsa", "Neither"]], "why": ["L’and richiede entrambe vere.", "And requires both true."]}]}],
-      "independentPractice": [{"id": "ip-logic", "title": ["Try alone", "Prova da solo"], "instructions": ["Valuta.", "Evaluate."], "questions": [{"q": ["If p is false, ¬p is…", "Se p è falsa, ¬p è…"], "a": [["True", "Vera"], ["False", "Falsa"], ["Uguale a p", "Same as p"], ["Dipende", "Depends"]], "why": ["La negazione inverte.", "Negation flips."]}]}],
-      "knowledgeCheck": [{"q": ["p ∨ q is true when…", "p ∨ q è vera quando…"], "a": [["At least one is true", "Almeno una è vera"], ["Both are true", "Entrambe sono vere"], ["Entrambe sono false", "Both are false"], ["None is true", "Nessuna è vera"]], "why": ["Or is true if at least one proposition is true.", "L’or è vero se almeno una proposizione è vera."]}],
+      "guidedPractice": [{"id": "gp-logic", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Evaluate.", "Valuta."], "questions": [{"q": ["If p is true and q is false, p ∧ q is…", "Se p è vera e q è falsa, p ∧ q è…"], "a": [["False", "Falsa"], ["True", "Vera"], ["Depends", "Dipende"], ["Neither", "Né vera né falsa"]], "why": ["And requires both true.", "L’and richiede entrambe vere."]}]}],
+      "independentPractice": [{"id": "ip-logic", "title": ["Try alone", "Prova da solo"], "instructions": ["Evaluate.", "Valuta."], "questions": [{"q": ["If p is false, ¬p is…", "Se p è falsa, ¬p è…"], "a": [["True", "Vera"], ["False", "Falsa"], ["Same as p", "Uguale a p"], ["Depends", "Dipende"]], "why": ["Negation flips.", "La negazione inverte."]}]}],
+      "knowledgeCheck": [{"q": ["p ∨ q is true when…", "p ∨ q è vera quando…"], "a": [["At least one is true", "Almeno una è vera"], ["Both are true", "Entrambe sono vere"], ["Both are false", "Entrambe sono false"], ["None is true", "Nessuna è vera"]], "why": ["Or is true if at least one proposition is true.", "L’or è vero se almeno una proposizione è vera."]}],
       "summary": [["A proposition is true or false. ¬ flips, ∧ requires both true, ∨ requires at least one true.", "Una proposizione è vera o falsa. ¬ inverte, ∧ richiede entrambe vere, ∨ richiede almeno una vera."]],
-      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["If p and q are both true, p ∧ q is…", "Se p e q sono entrambe vere, p ∧ q è…"], "a": [["True", "Vera"], ["False", "Falsa"], ["Dipende", "Depends"], ["Né vera né falsa", "Neither"]], "why": ["Entrambe vere → and vera.", "Both true → and true."]}]},
-      "techniqueUnlock": {"id": "logic-slash", "name": ["Stile della Logica · Quinta Tecnica: Fendente Logico", "Logic Form · Fifth Technique: Logic Slash"], "description": ["Evaluate any compound proposition with not, and, or.", "Valuta qualsiasi proposizione composta con non, e, o."], "xpReward": 25}
+      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["If p and q are both true, p ∧ q is…", "Se p e q sono entrambe vere, p ∧ q è…"], "a": [["True", "Vera"], ["False", "Falsa"], ["Depends", "Dipende"], ["Neither", "Né vera né falsa"]], "why": ["Both true → and true.", "Entrambe vere → and vera."]}]},
+      "techniqueUnlock": {"id": "logic-slash", "name": ["Logic Form · Fifth Technique: Logic Slash", "Stile della Logica · Quinta Tecnica: Fendente Logico"], "description": ["Evaluate any compound proposition with not, and, or.", "Valuta qualsiasi proposizione composta con non, e, o."], "xpReward": 25}
     },
     "demon": ["Logic Imp", "Folletto della Logica"],
-    "tech": ["Stile della Logica · Quinta Tecnica: Fendente Logico", "Logic Form · Fifth Technique: Logic Slash"],
+    "tech": ["Logic Form · Fifth Technique: Logic Slash", "Stile della Logica · Quinta Tecnica: Fendente Logico"],
     "scenes": [{"vis": "math-logic-gates", "who": "s", "text": ["<p>A proposition is a sentence that can only be true or false.</p>", "<p>Una proposizione è una frase che può essere solo vera o falsa.</p>"]}, {"who": "y", "text": ["<p>“And” (∧) is true only if both parts are true. “Or” (∨) is true if at least one is true.</p>", "<p>“E” (∧) è vero solo se entrambe le parti sono vere. “O” (∨) è vero se almeno una è vera.</p>"]}],
-    "quiz": [{"q": ["The negation of a true proposition is…", "La negazione di una proposizione vera è…"], "a": [["False", "Falsa"], ["True", "Vera"], ["The same", "Uguale"], ["Dipende", "Depends"]], "why": ["Negation flips the truth value.", "La negazione inverte il valore di verità."]}]
+    "quiz": [{"q": ["The negation of a true proposition is…", "La negazione di una proposizione vera è…"], "a": [["False", "Falsa"], ["True", "Vera"], ["The same", "Uguale"], ["Depends", "Dipende"]], "why": ["Negation flips the truth value.", "La negazione inverte il valore di verità."]}]
   },
   {
     "id": "m1m7",
@@ -27096,16 +27096,16 @@ export const MISSIONS: Mission[] = [
     "hue": 75,
     "horns": 2,
     "eyes": 2,
-    "title": ["MCD and mcm", "MCD e mcm"],
+    "title": ["GCD and LCM", "MCD e mcm"],
     "topic": ["Greatest common divisor and least common multiple", "Massimo comune divisore e minimo comune multiplo"],
     "learning": {
       "version": 1,
       "prerequisites": [["Know multiples, divisors and primes.", "Conoscere multipli, divisori e numeri primi."]],
       "objectives": [{"id": "mcd-mcm", "description": ["Calculate GCD and LCM of two numbers.", "Calcolare MCD e mcm di due numeri."]}],
-      "concepts": [{"id": "mcd-concept", "title": ["GCD and LCM", "MCD e mcm"], "explanation": ["The GCD is the largest common divisor. The LCM is the smallest common multiple. They can be found with prime factorisation.", "Il MCD è il più grande divisore comune. Il mcm è il più piccolo multiplo comune. Si possono trovare con la scomposizione in fattori primi."], "example": ["12 = 2²×3, 18 = 2×3². MCD = 2×3 = 6. mcm = 2²×3² = 36.", "12 = 2²×3, 18 = 2×3². GCD = 2×3 = 6. LCM = 2²×3² = 36."], "workedExample": {"scenario": ["Calculate GCD and LCM of 8 and 12.", "Calcola MCD e mcm di 8 e 12."], "steps": [["1. 8 = 2³, 12 = 2²×3.", "1. 8 = 2³, 12 = 2²×3."], ["2. MCD = 2² = 4.", "2. GCD = 2² = 4."], ["3. mcm = 2³×3 = 24.", "3. LCM = 2³×3 = 24."]], "answer": ["MCD = 4, mcm = 24.", "GCD = 4, LCM = 24."]}}],
+      "concepts": [{"id": "mcd-concept", "title": ["GCD and LCM", "MCD e mcm"], "explanation": ["The GCD is the largest common divisor. The LCM is the smallest common multiple. They can be found with prime factorisation.", "Il MCD è il più grande divisore comune. Il mcm è il più piccolo multiplo comune. Si possono trovare con la scomposizione in fattori primi."], "example": ["12 = 2²×3, 18 = 2×3². GCD = 2×3 = 6. LCM = 2²×3² = 36.", "12 = 2²×3, 18 = 2×3². MCD = 2×3 = 6. mcm = 2²×3² = 36."], "workedExample": {"scenario": ["Calculate GCD and LCM of 8 and 12.", "Calcola MCD e mcm di 8 e 12."], "steps": [["1. 8 = 2³, 12 = 2²×3.", "1. 8 = 2³, 12 = 2²×3."], ["2. GCD = 2² = 4.", "2. MCD = 2² = 4."], ["3. LCM = 2³×3 = 24.", "3. mcm = 2³×3 = 24."]], "answer": ["GCD = 4, LCM = 24.", "MCD = 4, mcm = 24."]}}],
       "guidedPractice": [{"id": "gp-mcd", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Calculate.", "Calcola."], "questions": [{"q": ["GCD of 6 and 9?", "MCD di 6 e 9?"], "a": [["3", "3"], ["6", "6"], ["9", "9"], ["18", "18"]], "why": ["3 is the largest common divisor.", "3 è il più grande divisore comune."]}]}],
       "independentPractice": [{"id": "ip-mcd", "title": ["Try alone", "Prova da solo"], "instructions": ["Calculate.", "Calcola."], "questions": [{"q": ["LCM of 4 and 6?", "mcm di 4 e 6?"], "a": [["12", "12"], ["24", "24"], ["6", "6"], ["4", "4"]], "why": ["12 is the smallest common multiple.", "12 è il più piccolo multiplo comune."]}]}],
-      "knowledgeCheck": [{"q": ["The GCD of two distinct primes is…", "Il MCD di due numeri primi distinti è…"], "a": [["1", "1"], ["Il loro prodotto", "Their product"], ["The smaller one", "Il più piccolo"], ["0", "0"]], "why": ["They have no common divisors except 1.", "Non hanno divisori comuni tranne 1."]}],
+      "knowledgeCheck": [{"q": ["The GCD of two distinct primes is…", "Il MCD di due numeri primi distinti è…"], "a": [["1", "1"], ["Their product", "Il loro prodotto"], ["The smaller one", "Il più piccolo"], ["0", "0"]], "why": ["They have no common divisors except 1.", "Non hanno divisori comuni tranne 1."]}],
       "summary": [["GCD = largest common divisor. LCM = smallest common multiple. Found with prime factorisation.", "MCD = più grande divisore comune. mcm = più piccolo multiplo comune. Si trovano con la scomposizione in primi."]],
       "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["GCD of 15 and 25?", "MCD di 15 e 25?"], "a": [["5", "5"], ["15", "15"], ["25", "25"], ["75", "75"]], "why": ["5.", "5."]}]},
       "techniqueUnlock": {"id": "mcd-slash", "name": ["Number Form · Seventh Technique: GCD Slash", "Stile dei Numeri · Settima Tecnica: Fendente MCD"], "description": ["Factorise into primes and find GCD and LCM on the fly.", "Scomponi in primi e trova MCD e mcm al volo."], "xpReward": 25}
@@ -27129,12 +27129,12 @@ export const MISSIONS: Mission[] = [
       "version": 1,
       "prerequisites": [["Know multiples and divisors.", "Conoscere multipli e divisori."]],
       "objectives": [{"id": "div-rules", "description": ["Use the divisibility rules for 2, 3, 5, 9 and 10.", "Usare le regole di divisibilità per 2, 3, 5, 9 e 10."]}],
-      "concepts": [{"id": "div-rules-concept", "title": ["Regole di divisibilità", "Divisibility rules"], "explanation": ["A number is divisible by 2 if even, by 5 if it ends in 0 or 5, by 10 if it ends in 0, by 3 (and 9) if the sum of its digits is divisible by 3 (or 9).", "Un numero è divisibile per 2 se è pari, per 5 se finisce per 0 o 5, per 10 se finisce per 0, per 3 (e 9) se la somma delle cifre è divisibile per 3 (o 9)."], "example": ["123: 1+2+3=6, divisible by 3. 45 ends in 5, divisible by 5.", "123: 1+2+3=6, divisibile per 3. 45 finisce per 5, divisibile per 5."], "workedExample": {"scenario": ["Is 246 divisible by 2 and by 3?", "246 è divisibile per 2 e per 3?"], "steps": [["1. Ends in 6 → even → divisible by 2.", "1. Finisce per 6 → pari → divisibile per 2."], ["2. 2+4+6=12, 12÷3=4 → divisible by 3.", "2. 2+4+6=12, 12÷3=4 → divisibile per 3."]], "answer": ["Yes for both.", "Sì per entrambi."]}}],
-      "guidedPractice": [{"id": "gp-div", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Decidi.", "Decide."], "questions": [{"q": ["Is 315 divisible by 5?", "315 è divisibile per 5?"], "a": [["Sì", "Yes"], ["No", "No"], ["Only by 3", "Solo per 3"], ["Only by 2", "Solo per 2"]], "why": ["Finisce per 5.", "Ends in 5."]}]}],
-      "independentPractice": [{"id": "ip-div", "title": ["Try alone", "Prova da solo"], "instructions": ["Verifica.", "Check."], "questions": [{"q": ["Is 144 divisible by 9?", "144 è divisibile per 9?"], "a": [["Sì", "Yes"], ["No", "No"], ["Only by 3", "Solo per 3"], ["Only by 2", "Solo per 2"]], "why": ["1+4+4=9, divisible by 9.", "1+4+4=9, divisibile per 9."]}]}],
-      "knowledgeCheck": [{"q": ["A number is divisible by 10 if…", "Un numero è divisibile per 10 se…"], "a": [["Finisce per 0", "It ends in 0"], ["It is even", "È pari"], ["Digit sum is 10", "La somma delle cifre è 10"], ["Finisce per 5", "It ends in 5"]], "why": ["Deve finire per 0.", "It must end in 0."]}],
+      "concepts": [{"id": "div-rules-concept", "title": ["Divisibility rules", "Regole di divisibilità"], "explanation": ["A number is divisible by 2 if even, by 5 if it ends in 0 or 5, by 10 if it ends in 0, by 3 (and 9) if the sum of its digits is divisible by 3 (or 9).", "Un numero è divisibile per 2 se è pari, per 5 se finisce per 0 o 5, per 10 se finisce per 0, per 3 (e 9) se la somma delle cifre è divisibile per 3 (o 9)."], "example": ["123: 1+2+3=6, divisible by 3. 45 ends in 5, divisible by 5.", "123: 1+2+3=6, divisibile per 3. 45 finisce per 5, divisibile per 5."], "workedExample": {"scenario": ["Is 246 divisible by 2 and by 3?", "246 è divisibile per 2 e per 3?"], "steps": [["1. Ends in 6 → even → divisible by 2.", "1. Finisce per 6 → pari → divisibile per 2."], ["2. 2+4+6=12, 12÷3=4 → divisible by 3.", "2. 2+4+6=12, 12÷3=4 → divisibile per 3."]], "answer": ["Yes for both.", "Sì per entrambi."]}}],
+      "guidedPractice": [{"id": "gp-div", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Decide.", "Decidi."], "questions": [{"q": ["Is 315 divisible by 5?", "315 è divisibile per 5?"], "a": [["Yes", "Sì"], ["No", "No"], ["Only by 3", "Solo per 3"], ["Only by 2", "Solo per 2"]], "why": ["Ends in 5.", "Finisce per 5."]}]}],
+      "independentPractice": [{"id": "ip-div", "title": ["Try alone", "Prova da solo"], "instructions": ["Check.", "Verifica."], "questions": [{"q": ["Is 144 divisible by 9?", "144 è divisibile per 9?"], "a": [["Yes", "Sì"], ["No", "No"], ["Only by 3", "Solo per 3"], ["Only by 2", "Solo per 2"]], "why": ["1+4+4=9, divisible by 9.", "1+4+4=9, divisibile per 9."]}]}],
+      "knowledgeCheck": [{"q": ["A number is divisible by 10 if…", "Un numero è divisibile per 10 se…"], "a": [["It ends in 0", "Finisce per 0"], ["It is even", "È pari"], ["Digit sum is 10", "La somma delle cifre è 10"], ["It ends in 5", "Finisce per 5"]], "why": ["It must end in 0.", "Deve finire per 0."]}],
       "summary": [["Quick rules: 2 (even), 5 (0 or 5), 10 (0), 3 and 9 (digit sum).", "Regole rapide: 2 (pari), 5 (0 o 5), 10 (0), 3 e 9 (somma delle cifre)."]],
-      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["Is 126 divisible by 3?", "126 è divisibile per 3?"], "a": [["Sì", "Yes"], ["No", "No"], ["Only by 2", "Solo per 2"], ["Only by 9", "Solo per 9"]], "why": ["1+2+6=9, divisible by 3.", "1+2+6=9, divisibile per 3."]}]},
+      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["Is 126 divisible by 3?", "126 è divisibile per 3?"], "a": [["Yes", "Sì"], ["No", "No"], ["Only by 2", "Solo per 2"], ["Only by 9", "Solo per 9"]], "why": ["1+2+6=9, divisible by 3.", "1+2+6=9, divisibile per 3."]}]},
       "techniqueUnlock": {"id": "div-slash", "name": ["Number Form · Eighth Technique: Divisibility Slash", "Stile dei Numeri · Ottava Tecnica: Fendente della Divisibilità"], "description": ["Check divisibility at a glance with the rules.", "Controlla la divisibilità a colpo d’occhio con le regole."], "xpReward": 25}
     },
     "demon": ["Digit Imp", "Folletto della Cifra"],
@@ -27156,10 +27156,10 @@ export const MISSIONS: Mission[] = [
       "version": 1,
       "prerequisites": [["Know powers and fractions.", "Conoscere le potenze e le frazioni."]],
       "objectives": [{"id": "neg-exp", "description": ["Calculate powers with negative exponents.", "Calcolare potenze con esponente negativo."]}],
-      "concepts": [{"id": "neg-exp-concept", "title": ["Negative exponent", "Esponente negativo"], "explanation": ["a⁻ⁿ = 1 / aⁿ (with a ≠ 0). A negative exponent means the reciprocal of the positive power.", "a⁻ⁿ = 1 / aⁿ (con a ≠ 0). L’esponente negativo indica il reciproco della potenza positiva."], "example": ["2⁻³ = 1 / 2³ = 1/8. 10⁻² = 1/100 = 0,01.", "2⁻³ = 1 / 2³ = 1/8. 10⁻² = 1/100 = 0.01."], "workedExample": {"scenario": ["Calculate 5⁻².", "Calcola 5⁻²."], "steps": [["1. 5⁻² = 1 / 5².", "1. 5⁻² = 1 / 5²."], ["2. 5² = 25.", "2. 5² = 25."], ["3. 1/25.", "3. 1/25."]], "answer": ["1/25", "1/25"]}}],
+      "concepts": [{"id": "neg-exp-concept", "title": ["Negative exponent", "Esponente negativo"], "explanation": ["a⁻ⁿ = 1 / aⁿ (with a ≠ 0). A negative exponent means the reciprocal of the positive power.", "a⁻ⁿ = 1 / aⁿ (con a ≠ 0). L’esponente negativo indica il reciproco della potenza positiva."], "example": ["2⁻³ = 1 / 2³ = 1/8. 10⁻² = 1/100 = 0.01.", "2⁻³ = 1 / 2³ = 1/8. 10⁻² = 1/100 = 0,01."], "workedExample": {"scenario": ["Calculate 5⁻².", "Calcola 5⁻²."], "steps": [["1. 5⁻² = 1 / 5².", "1. 5⁻² = 1 / 5²."], ["2. 5² = 25.", "2. 5² = 25."], ["3. 1/25.", "3. 1/25."]], "answer": ["1/25", "1/25"]}}],
       "guidedPractice": [{"id": "gp-neg", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Calculate.", "Calcola."], "questions": [{"q": ["What is 3⁻¹?", "Quanto fa 3⁻¹?"], "a": [["1/3", "1/3"], ["-3", "-3"], ["3", "3"], ["0", "0"]], "why": ["1/3¹ = 1/3.", "1/3¹ = 1/3."]}]}],
-      "independentPractice": [{"id": "ip-neg", "title": ["Try alone", "Prova da solo"], "instructions": ["Calculate.", "Calcola."], "questions": [{"q": ["What is 10⁻³?", "Quanto fa 10⁻³?"], "a": [["0,001", "0.001"], ["-1000", "-1000"], ["1000", "1000"], ["0,1", "0.1"]], "why": ["1/1000 = 0,001.", "1/1000 = 0.001."]}]}],
-      "knowledgeCheck": [{"q": ["a⁻ⁿ è uguale a…", "a⁻ⁿ equals…"], "a": [["1/aⁿ", "1/aⁿ"], ["-aⁿ", "-aⁿ"], ["aⁿ", "aⁿ"], ["0", "0"]], "why": ["It is the reciprocal of the positive power.", "È il reciproco della potenza positiva."]}],
+      "independentPractice": [{"id": "ip-neg", "title": ["Try alone", "Prova da solo"], "instructions": ["Calculate.", "Calcola."], "questions": [{"q": ["What is 10⁻³?", "Quanto fa 10⁻³?"], "a": [["0.001", "0,001"], ["-1000", "-1000"], ["1000", "1000"], ["0.1", "0,1"]], "why": ["1/1000 = 0.001.", "1/1000 = 0,001."]}]}],
+      "knowledgeCheck": [{"q": ["a⁻ⁿ equals…", "a⁻ⁿ è uguale a…"], "a": [["1/aⁿ", "1/aⁿ"], ["-aⁿ", "-aⁿ"], ["aⁿ", "aⁿ"], ["0", "0"]], "why": ["It is the reciprocal of the positive power.", "È il reciproco della potenza positiva."]}],
       "summary": [["A negative exponent means the reciprocal: a⁻ⁿ = 1/aⁿ.", "Un esponente negativo indica il reciproco: a⁻ⁿ = 1/aⁿ."]],
       "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["2⁻² = ?", "2⁻² = ?"], "a": [["1/4", "1/4"], ["-4", "-4"], ["4", "4"], ["1/2", "1/2"]], "why": ["1/4.", "1/4."]}]},
       "techniqueUnlock": {"id": "neg-exp-slash", "name": ["Number Form · Tenth Technique: Exponent Slash", "Stile dei Numeri · Decima Tecnica: Fendente dell’Esponente"], "description": ["Turn any negative exponent into a fraction.", "Trasforma qualsiasi esponente negativo in una frazione."], "xpReward": 25}
@@ -27183,18 +27183,18 @@ export const MISSIONS: Mission[] = [
       "version": 1,
       "prerequisites": [["Know decimals.", "Conoscere i decimali."]],
       "objectives": [{"id": "approx", "description": ["Round numbers and estimate the result of a calculation.", "Arrotondare numeri e stimare il risultato di un calcolo."]}],
-      "concepts": [{"id": "approx-concept", "title": ["Arrotondamento", "Rounding"], "explanation": ["To round we look at the next digit: 0-4 leave it, 5-9 increase by 1. Estimating means replacing numbers with nearby easier values.", "Per arrotondare si guarda la cifra successiva: se è 0-4 si lascia, se è 5-9 si aumenta di 1. Stimare significa sostituire i numeri con valori vicini più facili."], "example": ["3.47 rounded to tenths is 3.5. 48 × 21 ≈ 50 × 20 = 1000.", "3,47 arrotondato ai decimi è 3,5. 48 × 21 ≈ 50 × 20 = 1000."], "workedExample": {"scenario": ["Round 6.38 to units and estimate 19 × 31.", "Arrotonda 6,38 alle unità e stima 19 × 31."], "steps": [["1. 6.38 → tenths digit is 3 < 5 → 6.", "1. 6,38 → la cifra dei decimi è 3 < 5 → 6."], ["2. 19 ≈ 20, 31 ≈ 30 → 20 × 30 = 600.", "2. 19 ≈ 20, 31 ≈ 30 → 20 × 30 = 600."]], "answer": ["6 and about 600.", "6 e circa 600."]}}],
-      "guidedPractice": [{"id": "gp-approx", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Arrotonda.", "Round."], "questions": [{"q": ["2,64 arrotondato ai decimi?", "2.64 rounded to tenths?"], "a": [["2,6", "2.6"], ["2,7", "2.7"], ["2,60", "2.60"], ["3", "3"]], "why": ["4 < 5, quindi resta 2,6.", "4 < 5, so it stays 2.6."]}]}],
-      "independentPractice": [{"id": "ip-approx", "title": ["Try alone", "Prova da solo"], "instructions": ["Stima.", "Estimate."], "questions": [{"q": ["Stima 48 + 53.", "Estimate 48 + 53."], "a": [["100", "100"], ["90", "90"], ["110", "110"], ["80", "80"]], "why": ["50 + 50 = 100.", "50 + 50 = 100."]}]}],
+      "concepts": [{"id": "approx-concept", "title": ["Rounding", "Arrotondamento"], "explanation": ["To round we look at the next digit: 0-4 leave it, 5-9 increase by 1. Estimating means replacing numbers with nearby easier values.", "Per arrotondare si guarda la cifra successiva: se è 0-4 si lascia, se è 5-9 si aumenta di 1. Stimare significa sostituire i numeri con valori vicini più facili."], "example": ["3.47 rounded to tenths is 3.5. 48 × 21 ≈ 50 × 20 = 1000.", "3,47 arrotondato ai decimi è 3,5. 48 × 21 ≈ 50 × 20 = 1000."], "workedExample": {"scenario": ["Round 6.38 to units and estimate 19 × 31.", "Arrotonda 6,38 alle unità e stima 19 × 31."], "steps": [["1. 6.38 → tenths digit is 3 < 5 → 6.", "1. 6,38 → la cifra dei decimi è 3 < 5 → 6."], ["2. 19 ≈ 20, 31 ≈ 30 → 20 × 30 = 600.", "2. 19 ≈ 20, 31 ≈ 30 → 20 × 30 = 600."]], "answer": ["6 and about 600.", "6 e circa 600."]}}],
+      "guidedPractice": [{"id": "gp-approx", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Round.", "Arrotonda."], "questions": [{"q": ["2.64 rounded to tenths?", "2,64 arrotondato ai decimi?"], "a": [["2.6", "2,6"], ["2.7", "2,7"], ["2.60", "2,60"], ["3", "3"]], "why": ["4 < 5, so it stays 2.6.", "4 < 5, quindi resta 2,6."]}]}],
+      "independentPractice": [{"id": "ip-approx", "title": ["Try alone", "Prova da solo"], "instructions": ["Estimate.", "Stima."], "questions": [{"q": ["Estimate 48 + 53.", "Stima 48 + 53."], "a": [["100", "100"], ["90", "90"], ["110", "110"], ["80", "80"]], "why": ["50 + 50 = 100.", "50 + 50 = 100."]}]}],
       "knowledgeCheck": [{"q": ["To round we look at…", "Per arrotondare si guarda…"], "a": [["The next digit", "La cifra successiva"], ["Only the first digit", "Solo la prima cifra"], ["The number of digits", "Il numero di cifre"], ["Nothing", "Niente"]], "why": ["We look at the immediately following digit.", "Si guarda la cifra immediatamente successiva."]}],
       "summary": [["Rounding: 0-4 leave, 5-9 increase. Estimating: replace with nearby easy numbers.", "Arrotondare: 0-4 lascia, 5-9 aumenta. Stimare: sostituisci con numeri vicini facili."]],
-      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["7,85 arrotondato alle unità?", "7.85 rounded to units?"], "a": [["8", "8"], ["7", "7"], ["7,9", "7.9"], ["7,8", "7.8"]], "why": ["8 ≥ 5 → 8.", "8 ≥ 5 → 8."]}]},
+      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["7.85 rounded to units?", "7,85 arrotondato alle unità?"], "a": [["8", "8"], ["7", "7"], ["7.9", "7,9"], ["7.8", "7,8"]], "why": ["8 ≥ 5 → 8.", "8 ≥ 5 → 8."]}]},
       "techniqueUnlock": {"id": "approx-slash", "name": ["Number Form · Eleventh Technique: Estimate Slash", "Stile dei Numeri · Undicesima Tecnica: Fendente della Stima"], "description": ["Round and estimate any calculation in seconds.", "Arrotonda e stima qualsiasi calcolo in pochi secondi."], "xpReward": 25}
     },
     "demon": ["Rounding Imp", "Folletto dell’Arrotondamento"],
     "tech": ["Number Form · Eleventh Technique: Estimate Slash", "Stile dei Numeri · Undicesima Tecnica: Fendente della Stima"],
     "scenes": [{"vis": "math-rounding-line", "who": "s", "text": ["<p>Rounding means replacing a number with a nearby simpler one.</p>", "<p>Arrotondare significa sostituire un numero con uno vicino più semplice.</p>"]}, {"who": "y", "text": ["<p>If the next digit is 5 or more, we increase by 1. Otherwise we leave it.</p>", "<p>Se la cifra successiva è 5 o più, aumentiamo di 1. Altrimenti lasciamo com’è.</p>"]}],
-    "quiz": [{"q": ["3.2 rounded to units is…", "3,2 arrotondato alle unità è…"], "a": [["3", "3"], ["4", "4"], ["3,0", "3.0"], ["2", "2"]], "why": ["2 < 5.", "2 < 5."]}]
+    "quiz": [{"q": ["3.2 rounded to units is…", "3,2 arrotondato alle unità è…"], "a": [["3", "3"], ["4", "4"], ["3.0", "3,0"], ["2", "2"]], "why": ["2 < 5.", "2 < 5."]}]
   },
   {
     "id": "m3m6",
@@ -27210,12 +27210,12 @@ export const MISSIONS: Mission[] = [
       "version": 1,
       "prerequisites": [["Know sets.", "Conoscere gli insiemi."]],
       "objectives": [{"id": "relations", "description": ["Recognise a relation between two sets and represent it.", "Riconoscere una relazione tra due insiemi e rappresentarla."]}],
-      "concepts": [{"id": "rel-concept", "title": ["Relazioni", "Relations"], "explanation": ["A relation between two sets A and B is a way of linking some elements of A with some elements of B. It can be drawn with arrows.", "Una relazione tra due insiemi A e B è un modo di collegare alcuni elementi di A con alcuni elementi di B. Si può disegnare con frecce."], "example": ["A = {1,2}, B = {a,b}. The relation “is linked to” can send 1→a and 2→b.", "A = {1,2}, B = {a,b}. La relazione “è collegato a” può mandare 1→a e 2→b."], "workedExample": {"scenario": ["Draw the relation “is greater than” between {2,4} and {1,3}.", "Disegna la relazione “è maggiore di” tra {2,4} e {1,3}."], "steps": [["1. 2 > 1, quindi freccia 2→1.", "1. 2 > 1, so arrow 2→1."], ["2. 4 > 1 and 4 > 3, so arrows 4→1 and 4→3.", "2. 4 > 1 e 4 > 3, quindi frecce 4→1 e 4→3."]], "answer": ["Frecce: 2→1, 4→1, 4→3.", "Arrows: 2→1, 4→1, 4→3."]}}],
-      "guidedPractice": [{"id": "gp-rel", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Decidi.", "Decide."], "questions": [{"q": ["In the relation “is double of”, 6 is linked to…", "Nella relazione “è doppio di”, 6 è collegato a…"], "a": [["3", "3"], ["12", "12"], ["6", "6"], ["2", "2"]], "why": ["6 = 2 × 3.", "6 = 2 × 3."]}]}],
-      "independentPractice": [{"id": "ip-rel", "title": ["Try alone", "Prova da solo"], "instructions": ["Collega.", "Link."], "questions": [{"q": ["In “is less than” between {1,3} and {2,4}, 1 is linked to…", "Nella relazione “è minore di” tra {1,3} e {2,4}, 1 è collegato a…"], "a": [["2 and 4", "2 e 4"], ["Solo 2", "Only 2"], ["Solo 4", "Only 4"], ["Nessuno", "None"]], "why": ["1 < 2 and 1 < 4.", "1 < 2 e 1 < 4."]}]}],
-      "knowledgeCheck": [{"q": ["A relation links elements of…", "Una relazione collega elementi di…"], "a": [["Two sets", "Due insiemi"], ["Always one set", "Un solo insieme sempre"], ["Only numbers", "Solo numeri"], ["Solo lettere", "Only letters"]], "why": ["It can link elements of two sets (even the same one).", "Può collegare elementi di due insiemi (anche lo stesso)."]}],
+      "concepts": [{"id": "rel-concept", "title": ["Relations", "Relazioni"], "explanation": ["A relation between two sets A and B is a way of linking some elements of A with some elements of B. It can be drawn with arrows.", "Una relazione tra due insiemi A e B è un modo di collegare alcuni elementi di A con alcuni elementi di B. Si può disegnare con frecce."], "example": ["A = {1,2}, B = {a,b}. The relation “is linked to” can send 1→a and 2→b.", "A = {1,2}, B = {a,b}. La relazione “è collegato a” può mandare 1→a e 2→b."], "workedExample": {"scenario": ["Draw the relation “is greater than” between {2,4} and {1,3}.", "Disegna la relazione “è maggiore di” tra {2,4} e {1,3}."], "steps": [["1. 2 > 1, so arrow 2→1.", "1. 2 > 1, quindi freccia 2→1."], ["2. 4 > 1 and 4 > 3, so arrows 4→1 and 4→3.", "2. 4 > 1 e 4 > 3, quindi frecce 4→1 e 4→3."]], "answer": ["Arrows: 2→1, 4→1, 4→3.", "Frecce: 2→1, 4→1, 4→3."]}}],
+      "guidedPractice": [{"id": "gp-rel", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Decide.", "Decidi."], "questions": [{"q": ["In the relation “is double of”, 6 is linked to…", "Nella relazione “è doppio di”, 6 è collegato a…"], "a": [["3", "3"], ["12", "12"], ["6", "6"], ["2", "2"]], "why": ["6 = 2 × 3.", "6 = 2 × 3."]}]}],
+      "independentPractice": [{"id": "ip-rel", "title": ["Try alone", "Prova da solo"], "instructions": ["Link.", "Collega."], "questions": [{"q": ["In “is less than” between {1,3} and {2,4}, 1 is linked to…", "Nella relazione “è minore di” tra {1,3} e {2,4}, 1 è collegato a…"], "a": [["2 and 4", "2 e 4"], ["Only 2", "Solo 2"], ["Only 4", "Solo 4"], ["None", "Nessuno"]], "why": ["1 < 2 and 1 < 4.", "1 < 2 e 1 < 4."]}]}],
+      "knowledgeCheck": [{"q": ["A relation links elements of…", "Una relazione collega elementi di…"], "a": [["Two sets", "Due insiemi"], ["Always one set", "Un solo insieme sempre"], ["Only numbers", "Solo numeri"], ["Only letters", "Solo lettere"]], "why": ["It can link elements of two sets (even the same one).", "Può collegare elementi di due insiemi (anche lo stesso)."]}],
       "summary": [["A relation links some elements of one set with some of another. It is well represented with arrows.", "Una relazione collega alcuni elementi di un insieme con alcuni di un altro. Si rappresenta bene con frecce."]],
-      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["In the relation “is equal to”, every element is linked to…", "Nella relazione “è uguale a”, ogni elemento è collegato a…"], "a": [["Se stesso", "Itself"], ["Tutti", "Everyone"], ["Nessuno", "No one"], ["The next one", "Il successivo"]], "why": ["Only to itself.", "Solo a se stesso."]}]},
+      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["In the relation “is equal to”, every element is linked to…", "Nella relazione “è uguale a”, ogni elemento è collegato a…"], "a": [["Itself", "Se stesso"], ["Everyone", "Tutti"], ["No one", "Nessuno"], ["The next one", "Il successivo"]], "why": ["Only to itself.", "Solo a se stesso."]}]},
       "techniqueUnlock": {"id": "relation-slash", "name": ["Logic Form · Sixth Technique: Relation Slash", "Stile della Logica · Sesta Tecnica: Fendente della Relazione"], "description": ["Draw the arrows and read any relation.", "Disegna le frecce e leggi qualsiasi relazione."], "xpReward": 25}
     },
     "demon": ["Arrow Imp", "Folletto della Freccia"],
@@ -27237,16 +27237,16 @@ export const MISSIONS: Mission[] = [
       "version": 1,
       "prerequisites": [["Know propositions.", "Conoscere le proposizioni."]],
       "objectives": [{"id": "quantifiers", "description": ["Use the quantifiers ∀ (for all) and ∃ (there exists).", "Usare i quantificatori ∀ (per ogni) e ∃ (esiste)."]}],
-      "concepts": [{"id": "quant-concept", "title": ["Quantificatori", "Quantifiers"], "explanation": ["∀ means “for all”. ∃ means “there exists at least one”. They are used to talk about properties that hold for everyone or for someone.", "∀ significa “per ogni”. ∃ significa “esiste almeno uno”. Servono per parlare di proprietà che valgono per tutti o per qualcuno."], "example": ["∀ n ∈ ℕ, n + 0 = n. ∃ n ∈ ℕ tale che n > 100.", "∀ n ∈ ℕ, n + 0 = n. ∃ n ∈ ℕ such that n > 100."], "workedExample": {"scenario": ["The sentence “every natural number has a successor” is written with ∀ or ∃?", "La frase “ogni numero naturale ha un successivo” si scrive con ∀ o ∃?"], "steps": [["1. It talks about all natural numbers.", "1. Parla di tutti i numeri naturali."], ["2. Quindi si usa ∀.", "2. So we use ∀."]], "answer": ["∀ n ∈ ℕ, the successor of n exists.", "∀ n ∈ ℕ, esiste il successivo di n."]}}],
-      "guidedPractice": [{"id": "gp-quant", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Scegli.", "Choose."], "questions": [{"q": ["“There exists an even number” is written with…", "“Esiste un numero pari” si scrive con…"], "a": [["∃", "∃"], ["∀", "∀"], ["∈", "∈"], ["∉", "∉"]], "why": ["∃ significa esiste.", "∃ means there exists."]}]}],
-      "independentPractice": [{"id": "ip-quant", "title": ["Try alone", "Prova da solo"], "instructions": ["Traduci.", "Translate."], "questions": [{"q": ["“For every x, x × 1 = x” uses…", "“Per ogni x, x × 1 = x” usa…"], "a": [["∀", "∀"], ["∃", "∃"], ["∈", "∈"], ["∪", "∪"]], "why": ["For every = ∀.", "Per ogni = ∀."]}]}],
-      "knowledgeCheck": [{"q": ["∀ significa…", "∀ means…"], "a": [["For all", "Per ogni"], ["Esiste", "There exists"], ["Appartiene", "Belongs to"], ["Union", "Unione"]], "why": ["∀ = for all.", "∀ = per ogni."]}],
+      "concepts": [{"id": "quant-concept", "title": ["Quantifiers", "Quantificatori"], "explanation": ["∀ means “for all”. ∃ means “there exists at least one”. They are used to talk about properties that hold for everyone or for someone.", "∀ significa “per ogni”. ∃ significa “esiste almeno uno”. Servono per parlare di proprietà che valgono per tutti o per qualcuno."], "example": ["∀ n ∈ ℕ, n + 0 = n. ∃ n ∈ ℕ such that n > 100.", "∀ n ∈ ℕ, n + 0 = n. ∃ n ∈ ℕ tale che n > 100."], "workedExample": {"scenario": ["The sentence “every natural number has a successor” is written with ∀ or ∃?", "La frase “ogni numero naturale ha un successivo” si scrive con ∀ o ∃?"], "steps": [["1. It talks about all natural numbers.", "1. Parla di tutti i numeri naturali."], ["2. So we use ∀.", "2. Quindi si usa ∀."]], "answer": ["∀ n ∈ ℕ, the successor of n exists.", "∀ n ∈ ℕ, esiste il successivo di n."]}}],
+      "guidedPractice": [{"id": "gp-quant", "title": ["Guided practice", "Esercitazione guidata"], "instructions": ["Choose.", "Scegli."], "questions": [{"q": ["“There exists an even number” is written with…", "“Esiste un numero pari” si scrive con…"], "a": [["∃", "∃"], ["∀", "∀"], ["∈", "∈"], ["∉", "∉"]], "why": ["∃ means there exists.", "∃ significa esiste."]}]}],
+      "independentPractice": [{"id": "ip-quant", "title": ["Try alone", "Prova da solo"], "instructions": ["Translate.", "Traduci."], "questions": [{"q": ["“For every x, x × 1 = x” uses…", "“Per ogni x, x × 1 = x” usa…"], "a": [["∀", "∀"], ["∃", "∃"], ["∈", "∈"], ["∪", "∪"]], "why": ["For every = ∀.", "Per ogni = ∀."]}]}],
+      "knowledgeCheck": [{"q": ["∀ means…", "∀ significa…"], "a": [["For all", "Per ogni"], ["There exists", "Esiste"], ["Belongs to", "Appartiene"], ["Union", "Unione"]], "why": ["∀ = for all.", "∀ = per ogni."]}],
       "summary": [["∀ = for all, ∃ = there exists at least one. Used to talk about properties over whole sets.", "∀ = per ogni, ∃ = esiste almeno uno. Servono per parlare di proprietà su interi insiemi."]],
-      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["∃ significa…", "∃ means…"], "a": [["Esiste", "There exists"], ["For all", "Per ogni"], ["Does not exist", "Non esiste"], ["Appartiene", "Belongs"]], "why": ["∃ = esiste.", "∃ = there exists."]}]},
-      "techniqueUnlock": {"id": "quant-slash", "name": ["Stile della Logica · Settima Tecnica: Fendente del Quantificatore", "Logic Form · Seventh Technique: Quantifier Slash"], "description": ["Read and write sentences with ∀ and ∃.", "Leggi e scrivi frasi con ∀ e ∃."], "xpReward": 25}
+      "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["∃ means…", "∃ significa…"], "a": [["There exists", "Esiste"], ["For all", "Per ogni"], ["Does not exist", "Non esiste"], ["Belongs", "Appartiene"]], "why": ["∃ = there exists.", "∃ = esiste."]}]},
+      "techniqueUnlock": {"id": "quant-slash", "name": ["Logic Form · Seventh Technique: Quantifier Slash", "Stile della Logica · Settima Tecnica: Fendente del Quantificatore"], "description": ["Read and write sentences with ∀ and ∃.", "Leggi e scrivi frasi con ∀ e ∃."], "xpReward": 25}
     },
     "demon": ["Quantifier Imp", "Folletto del Quantificatore"],
-    "tech": ["Stile della Logica · Settima Tecnica: Fendente del Quantificatore", "Logic Form · Seventh Technique: Quantifier Slash"],
+    "tech": ["Logic Form · Seventh Technique: Quantifier Slash", "Stile della Logica · Settima Tecnica: Fendente del Quantificatore"],
     "scenes": [{"vis": "math-quantifiers", "who": "s", "text": ["<p>∀ means “for all”. ∃ means “there exists at least one”.</p>", "<p>∀ significa “per ogni”. ∃ significa “esiste almeno uno”.</p>"]}, {"who": "y", "text": ["<p>They are used when we want to say something about all elements or about some of them.</p>", "<p>Servono quando vogliamo dire qualcosa su tutti gli elementi o su qualcuno di essi.</p>"]}],
     "quiz": [{"q": ["Which symbol means “for all”?", "Quale simbolo significa “per ogni”?"], "a": [["∀", "∀"], ["∃", "∃"], ["∈", "∈"], ["∉", "∉"]], "why": ["∀ = for all.", "∀ = per ogni."]}]
   },
@@ -27307,7 +27307,7 @@ export const MISSIONS: Mission[] = [
     "demon": ["Unknown Imp", "Folletto dell’Incognita"],
     "tech": ["Algebra Form · Third Technique: Equation Slash", "Stile dell’Algebra · Terza Tecnica: Fendente dell’Equazione"],
     "scenes": [{"vis": "math-equation-balance", "who": "s", "text": ["<p>An equation is an equality that contains an unknown (usually x).</p>", "<p>Un’equazione è un’uguaglianza che contiene un’incognita (di solito x).</p>"]}, {"who": "y", "text": ["<p>To solve it we do the inverse operations on both sides.</p>", "<p>Per risolverla facciamo le operazioni inverse su entrambi i membri.</p>"]}],
-    "quiz": [{"q": ["x − 3 = 7. x = ?", "x − 3 = 7. x = ?"], "a": [["10", "10"], ["4", "4"], ["7", "7"], ["3", "3"]], "why": ["Aggiungi 3.", "Add 3."]}]
+    "quiz": [{"q": ["x − 3 = 7. x = ?", "x − 3 = 7. x = ?"], "a": [["10", "10"], ["4", "4"], ["7", "7"], ["3", "3"]], "why": ["Add 3.", "Aggiungi 3."]}]
   },
   {
     "id": "m5m2",
@@ -27329,10 +27329,10 @@ export const MISSIONS: Mission[] = [
       "knowledgeCheck": [{"q": ["Before solving an equation with brackets we…", "Prima di risolvere un’equazione con parentesi si…"], "a": [["Remove the brackets", "Toglie le parentesi"], ["Divide immediately", "Dividi subito"], ["Add the numbers", "Aggiunge i numeri"], ["Nothing", "Niente"]], "why": ["We use the distributive property.", "Si usa la proprietà distributiva."]}],
       "summary": [["With brackets: first distribute, then solve the linear equation as usual.", "Con le parentesi: prima distribuisci, poi risolvi l’equazione lineare come al solito."]],
       "masteryAssessment": {"title": ["Mastery check", "Verifica di padronanza"], "instructions": ["At least 75%.", "Almeno il 75%."], "passingScore": 75, "questions": [{"q": ["5(x + 2) = 25. x = ?", "5(x + 2) = 25. x = ?"], "a": [["3", "3"], ["5", "5"], ["4", "4"], ["2", "2"]], "why": ["5x + 10 = 25 → 5x = 15 → x = 3.", "5x + 10 = 25 → 5x = 15 → x = 3."]}]},
-      "techniqueUnlock": {"id": "bracket-slash", "name": ["Stile dell’Algebra · Quarta Tecnica: Fendente della Parentesi", "Algebra Form · Fourth Technique: Bracket Slash"], "description": ["Open the brackets and solve the equation in one go.", "Apri le parentesi e risolvi l’equazione in un colpo solo."], "xpReward": 25}
+      "techniqueUnlock": {"id": "bracket-slash", "name": ["Algebra Form · Fourth Technique: Bracket Slash", "Stile dell’Algebra · Quarta Tecnica: Fendente della Parentesi"], "description": ["Open the brackets and solve the equation in one go.", "Apri le parentesi e risolvi l’equazione in un colpo solo."], "xpReward": 25}
     },
     "demon": ["Bracket Imp", "Folletto della Parentesi"],
-    "tech": ["Stile dell’Algebra · Quarta Tecnica: Fendente della Parentesi", "Algebra Form · Fourth Technique: Bracket Slash"],
+    "tech": ["Algebra Form · Fourth Technique: Bracket Slash", "Stile dell’Algebra · Quarta Tecnica: Fendente della Parentesi"],
     "scenes": [{"vis": "math-brackets-equation", "who": "s", "text": ["<p>If the equation has brackets, first remove them with the distributive property.</p>", "<p>Se l’equazione ha parentesi, prima toglile con la proprietà distributiva.</p>"]}, {"who": "y", "text": ["<p>Then proceed as with a normal equation.</p>", "<p>Poi procedi come per un’equazione normale.</p>"]}],
     "quiz": [{"q": ["3(x + 2) = 15. x = ?", "3(x + 2) = 15. x = ?"], "a": [["3", "3"], ["5", "5"], ["4", "4"], ["2", "2"]], "why": ["3x + 6 = 15 → 3x = 9 → x = 3.", "3x + 6 = 15 → 3x = 9 → x = 3."]}]
   },

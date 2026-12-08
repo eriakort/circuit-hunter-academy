@@ -294,14 +294,14 @@ export const FormulaScreen: React.FC = () => {
       if (!q) return true;
       const titleEn = card.title[0].toLowerCase();
       const titleIt = card.title[1].toLowerCase();
-      const formula = card.formula.toLowerCase();
+      const formula = `${L(card.formula, 'en')} ${L(card.formula, 'it')}`.toLowerCase();
       const exampleEn = card.example[0].toLowerCase();
       const exampleIt = card.example[1].toLowerCase();
       const trapEn = card.trap ? card.trap[0].toLowerCase() : '';
       const trapIt = card.trap ? card.trap[1].toLowerCase() : '';
       const rulesText = card.rules
         ? card.rules
-            .map(r => `${r.name[0]} ${r.name[1]} ${r.math} ${r.desc[0]} ${r.desc[1]}`)
+            .map(r => `${r.name[0]} ${r.name[1]} ${L(r.math, 'en')} ${L(r.math, 'it')} ${r.desc[0]} ${r.desc[1]}`)
             .join(' ')
             .toLowerCase()
         : '';
@@ -497,7 +497,7 @@ export const FormulaScreen: React.FC = () => {
             <line x1="240" y1="90" x2="260" y2="120" stroke="var(--line)" strokeWidth="1.5" />
             <rect x="210" y="120" width="60" height="8" rx="4" fill="var(--ember)" />
             <text x="240" y="115" fill="var(--ember)" fontSize="13" fontWeight="bold" textAnchor="middle">17</text>
-            <text x="160" y="65" fill="var(--good)" fontSize="14" fontWeight="bold" textAnchor="middle">⚖ EQUAL / UGUALE</text>
+            <text x="160" y="65" fill="var(--good)" fontSize="14" fontWeight="bold" textAnchor="middle">⚖ {L(['EQUAL', 'UGUALE'], lang)}</text>
           </svg>
         </div>
       );
@@ -891,7 +891,7 @@ export const FormulaScreen: React.FC = () => {
 
               <div className="row" style={{ gap: '16px', background: 'var(--panel2)', padding: '14px', borderRadius: '12px' }}>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">A (x coefficient): {binA}</span>
+                  <span className="eyebrow">{L(['A (x coefficient)', 'A (coefficiente di x)'], lang)}: {binA}</span>
                   <input
                     type="range"
                     min="-5"
@@ -903,7 +903,7 @@ export const FormulaScreen: React.FC = () => {
                 </label>
 
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">B (constant): {binB}</span>
+                  <span className="eyebrow">{L(['B (constant)', 'B (termine noto)'], lang)}: {binB}</span>
                   <input
                     type="range"
                     min="-10"
@@ -979,7 +979,7 @@ export const FormulaScreen: React.FC = () => {
 
               <div className="row" style={{ gap: '16px', background: 'var(--panel2)', padding: '14px', borderRadius: '12px' }}>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">Sum s: {triSum}</span>
+                  <span className="eyebrow">{L(['Sum s', 'Somma s'], lang)}: {triSum}</span>
                   <input
                     type="range"
                     min="-15"
@@ -991,7 +991,7 @@ export const FormulaScreen: React.FC = () => {
                 </label>
 
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">Product p: {triProd}</span>
+                  <span className="eyebrow">{L(['Product p', 'Prodotto p'], lang)}: {triProd}</span>
                   <input
                     type="range"
                     min="-24"
@@ -1063,7 +1063,7 @@ export const FormulaScreen: React.FC = () => {
 
               <div className="row" style={{ gap: '16px', background: 'var(--panel2)', padding: '14px', borderRadius: '12px' }}>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">Coefficient a: {eqA}</span>
+                  <span className="eyebrow">{L(['Coefficient a', 'Coefficiente a'], lang)}: {eqA}</span>
                   <input
                     type="range"
                     min="-6"
@@ -1075,7 +1075,7 @@ export const FormulaScreen: React.FC = () => {
                 </label>
 
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">Constant b: {eqB}</span>
+                  <span className="eyebrow">{L(['Constant b', 'Termine noto b'], lang)}: {eqB}</span>
                   <input
                     type="range"
                     min="-12"
@@ -1151,7 +1151,7 @@ export const FormulaScreen: React.FC = () => {
 
               <div className="row" style={{ gap: '16px', background: 'var(--panel2)', padding: '14px', borderRadius: '12px' }}>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">Multiplier k: {inEqK}</span>
+                  <span className="eyebrow">{L(['Multiplier k', 'Moltiplicatore k'], lang)}: {inEqK}</span>
                   <input
                     type="range"
                     min="-5"
@@ -1166,7 +1166,7 @@ export const FormulaScreen: React.FC = () => {
                 </label>
 
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">Constant b: {inEqB}</span>
+                  <span className="eyebrow">{L(['Constant b', 'Termine noto b'], lang)}: {inEqB}</span>
                   <input
                     type="range"
                     min="-10"
@@ -1243,7 +1243,7 @@ export const FormulaScreen: React.FC = () => {
 
               <div className="row" style={{ gap: '16px', background: 'var(--panel2)', padding: '14px', borderRadius: '12px' }}>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '130px' }}>
-                  <span className="eyebrow">Load F_r: {leverFr} N</span>
+                  <span className="eyebrow">{L(['Load F_r', 'Resistenza F_r'], lang)}: {leverFr} N</span>
                   <input
                     type="range"
                     min="100"
@@ -1254,7 +1254,7 @@ export const FormulaScreen: React.FC = () => {
                   />
                 </label>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '130px' }}>
-                  <span className="eyebrow">Load arm b_r: {leverBr} m</span>
+                  <span className="eyebrow">{L(['Load arm b_r', 'Braccio resistente b_r'], lang)}: {leverBr} m</span>
                   <input
                     type="range"
                     min="0.1"
@@ -1265,7 +1265,7 @@ export const FormulaScreen: React.FC = () => {
                   />
                 </label>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '130px' }}>
-                  <span className="eyebrow">Motive arm b_m: {leverBm} m</span>
+                  <span className="eyebrow">{L(['Motive arm b_m', 'Braccio motore b_m'], lang)}: {leverBm} m</span>
                   <input
                     type="range"
                     min="0.2"
@@ -1323,7 +1323,7 @@ export const FormulaScreen: React.FC = () => {
 
               <div className="row" style={{ gap: '16px', background: 'var(--panel2)', padding: '14px', borderRadius: '12px' }}>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">Mass m: {densMass} g</span>
+                  <span className="eyebrow">{L(['Mass m', 'Massa m'], lang)}: {densMass} g</span>
                   <input
                     type="range"
                     min="50"
@@ -1334,7 +1334,7 @@ export const FormulaScreen: React.FC = () => {
                   />
                 </label>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">Volume V: {densVol} cm³</span>
+                  <span className="eyebrow">{L(['Volume V', 'Volume V'], lang)}: {densVol} cm³</span>
                   <input
                     type="range"
                     min="50"
@@ -1456,7 +1456,7 @@ export const FormulaScreen: React.FC = () => {
 
               <div className="row" style={{ gap: '16px', background: 'var(--panel2)', padding: '14px', borderRadius: '12px' }}>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">Voltage V: {ohmVolts} V</span>
+                  <span className="eyebrow">{L(['Voltage V', 'Tensione V'], lang)}: {ohmVolts} V</span>
                   <input
                     type="range"
                     min="1"
@@ -1467,7 +1467,7 @@ export const FormulaScreen: React.FC = () => {
                   />
                 </label>
                 <label style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '140px' }}>
-                  <span className="eyebrow">Resistance R: {ohmResistance} Ω</span>
+                  <span className="eyebrow">{L(['Resistance R', 'Resistenza R'], lang)}: {ohmResistance} Ω</span>
                   <input
                     type="range"
                     min="1"
@@ -1770,7 +1770,7 @@ export const FormulaScreen: React.FC = () => {
                     fontWeight: 'bold'
                   }}
                 >
-                  {card.formula}
+                  {L(card.formula, lang)}
                 </div>
 
                 {/* Visual Model if present */}
@@ -1797,7 +1797,7 @@ export const FormulaScreen: React.FC = () => {
                             {L(rule.name, lang)}
                           </div>
                           <div style={{ fontFamily: 'var(--mono)', color: 'var(--gold)', fontSize: '13px', margin: '2px 0' }}>
-                            {rule.math}
+                            {L(rule.math, lang)}
                           </div>
                           <div style={{ fontSize: '12px', color: 'var(--muted)' }}>
                             {L(rule.desc, lang)}

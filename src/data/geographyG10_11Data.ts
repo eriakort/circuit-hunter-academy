@@ -58,7 +58,7 @@ export const GEO10_MISSIONS: Mission[] = [
       {
         vis: 'gg10_container_digital_shrink',
         text: [
-          'Why did trade explode after 1970? Standardized metal <b>shipping containers</b> slashed cargo loading times, undersea <b>fiber-optic cables</b> carry internet data in milliseconds, and <b>multinational corporations</b> locate factories where wages or skills fit best (<b>offshoring / delocalizzazione</b>).',
+          'Why did trade explode after 1970? Standardized metal <b>shipping containers</b> slashed cargo loading times, undersea <b>fiber-optic cables</b> carry internet data in milliseconds, and <b>multinational corporations</b> locate factories where wages or skills fit best (<b>offshoring</b>).',
           'Perché i commerci sono esplosi? Il <b>container</b> standardizzato ha abbattuto i tempi di carico nei porti, i cavi in <b>fibra ottica</b> sottomarini inviano dati in millisecondi e le <b>multinazionali</b> praticano la <b>delocalizzazione</b> dove i costi o le competenze convengono.'
         ]
       },
@@ -676,7 +676,7 @@ export const GEO11_MISSIONS: Mission[] = [
     horns: 2,
     eyes: 2,
     title: ['Landscape Heritage & Sustainable Tourism', 'Paesaggio, UNESCO e Turismo Sostenibile'],
-    topic: ['Article 9 Constitution, overtourism Venice/Florence vs slow borghi', 'Articolo 9 Costituzione, overtourism vs turismo lento nei borghi'],
+    topic: ['Article 9 Constitution, overtourism Venice/Florence vs slow tourism in historic villages', 'Articolo 9 Costituzione, overtourism vs turismo lento nei borghi'],
     demon: ['Concrete Speculator', 'Speculatore di Cemento'],
     tech: ['Carrying-Capacity Lens', 'Lente Capacità di Carico'],
     lessons: [
@@ -862,7 +862,7 @@ export const GEO11_MISSIONS: Mission[] = [
     boss: true,
     title: ['Italian Hazards: Quakes, Floods & Venice MOSE', 'Rischi in Italia: Sismi, Frane e MOSE'],
     topic: ['Seismic zones, soil sealing floods, glacier melt & Venice lagoon MOSE', 'Rischio sismico, consumo di suolo, ghiacciai e barriere MOSE'],
-    demon: ['Acqua Alta Surge', 'Onda di Acqua Alta'],
+    demon: ['High-Tide Surge', 'Onda di Acqua Alta'],
     tech: ['Resilient Territory Shield', 'Scudo Resilienza Italia'],
     lessons: [
       {
@@ -882,7 +882,7 @@ export const GEO11_MISSIONS: Mission[] = [
       {
         vis: 'gg11_glaciers_venice_mose',
         text: [
-          'Across the Alps, glaciers like the Marmolada have retreated rapidly in warming decades, destabilizing high peaks and shrinking summer rivers. Meanwhile on the Adriatic lagoon, Venice’s <b>MOSE mobile seafloor floodgates</b> rise during exceptional high tides (<i>acqua alta</i>) to shield St. Mark’s Square from rising seas.',
+          'Across the Alps, glaciers like the Marmolada have retreated rapidly in warming decades, destabilizing high peaks and shrinking summer rivers. Meanwhile on the Adriatic lagoon, Venice’s <b>MOSE mobile seafloor floodgates</b> rise during exceptional high tides to shield St. Mark’s Square from rising seas.',
           'Sulle Alpi i ghiacciai come la Marmolada arretrano rapidamente, riducendo le riserve idriche estive. Intanto a Venezia le barriere mobili del <b>MOSE</b> si sollevano dal fondale durante l’<i>acqua alta</i> eccezionale per proteggere la laguna e Piazza San Marco dall’innalzamento marino.'
         ]
       }

@@ -66,11 +66,11 @@ export const SubjectPickerScreen: React.FC = () => {
       'Scegli una materia per la 1ª Superiore: Informatica, Fisica, Matematica, Italiano, Chimica L1, Storia (Preistoria–SPQR) o Geografia Fisica ed Europea.'
     ],
     grade10: [
-      'Grade 10 (2° Superiore): Mathematics L2, Chemistry L2, Italian Studies, History (Roman Empire to Comuni) & World & Continents Geography.',
+      'Grade 10: Mathematics L2, Chemistry L2, Italian Studies, History (Roman Empire to Comuni) & World & Continents Geography.',
       '2° Superiore: Matematica L2, Chimica L2, Lingua Italiana, Storia (Impero Romano e Comuni) e Geografia dei Continenti e Globalizzazione.'
     ],
     grade11: [
-      'Grade 11 (3°/4° Superiore): Mathematics L3, Chemistry L3, Italian Studies, Modern History (Renaissance to 1870) & Geopolitics & Italian Territory.',
+      'Grade 11: Mathematics L3, Chemistry L3, Italian Studies, Modern History (Renaissance to 1870) & Geopolitics & Italian Territory.',
       '3°/4° Superiore: Matematica L3, Chimica L3, Lingua Italiana, Storia Moderna (Rinascimento–1870) e Geopolitica e Territorio Italiano.'
     ],
     ghjhs1: ['Explore all four NaCCA JHS 1 Mathematics strands, all five JHS 1 Science strands, and JHS 1 Computing.', 'Esplora i quattro percorsi NaCCA di Matematica JHS 1, le cinque aree di Scienze JHS 1 e Informatica JHS 1.'],

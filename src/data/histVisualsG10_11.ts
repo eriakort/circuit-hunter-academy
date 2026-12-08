@@ -83,7 +83,7 @@ export const HIST_VISUAL_BUILDERS_10_11: Record<string, (lang: Language) => stri
   `),
   hg10_migrations_476: lang => svg('476 CE Romano-Germanic Kingdoms', `
     ${panel(18, 16, 604, 182, '#a88bff')}
-    <text x="320" y="42" text-anchor="middle" fill="#a88bff" font-weight="800">${l(lang, ['476 CE · ROMULO AUGUSTOLO → ROMANO-GERMANIC FUSION', '476 d.C. · FINE DELL’IMPERO D’OCCIDENTE E FUSIONE'])}</text>
+    <text x="320" y="42" text-anchor="middle" fill="#a88bff" font-weight="800">${l(lang, ['476 CE · ROMULUS AUGUSTULUS → ROMANO-GERMANIC FUSION', '476 d.C. · FINE DELL’IMPERO D’OCCIDENTE E FUSIONE'])}</text>
     ${panel(38, 66, 266, 110, '#ff9f45', 'rgba(255,159,69,0.08)')}
     <text x="171" y="96" text-anchor="middle" fill="#ff9f45" font-weight="700">${l(lang, ['Odoacer Deposes Romulus (476)', 'Odoacre depone Romolo Augustolo'])}</text>
     <text x="171" y="126" text-anchor="middle" class="sm">${l(lang, ['Symbolic hinge: Antiquity → Middle Ages', 'Svolta simbolica: nasce il Medioevo'])}</text>
@@ -213,7 +213,7 @@ export const HIST_VISUAL_BUILDERS_10_11: Record<string, (lang: Language) => stri
     ${panel(342, 66, 260, 112, '#45d8ff', 'rgba(69,216,255,0.09)')}
     <text x="472" y="94" text-anchor="middle" fill="#45d8ff" font-weight="700">${l(lang, ['PARS MASSARICIA (Peasant Plots)', 'PARS MASSARICIA (Mansi Contadini)'])}</text>
     <text x="472" y="124" text-anchor="middle" class="sm">${l(lang, ['Family huts + small strips to farm', 'Capanne e campi in cambio di raccolti'])}</text>
-    <text x="472" y="148" text-anchor="middle" class="sm">${l(lang, ['Bound to estate (servi della gleba)', 'Legati alla terra e ai tributi locali'])}</text>
+    <text x="472" y="148" text-anchor="middle" class="sm">${l(lang, ['Bound to the estate (serfs)', 'Legati alla terra e ai tributi locali'])}</text>
   `),
   hg10_three_field: lang => svg('Three-Field Crop Rotation After 1000', `
     ${panel(18, 16, 604, 182, '#38ef7d')}
@@ -312,7 +312,7 @@ export const HIST_VISUAL_BUILDERS_10_11: Record<string, (lang: Language) => stri
     ${panel(18, 16, 604, 182, '#38ef7d')}
     <text x="320" y="42" text-anchor="middle" fill="#38ef7d" font-weight="800">${l(lang, ['QUARANTINE (40 DAYS) & SOCIAL RECOVERY', 'QUARANTENA A VENEZIA E CAMBIAMENTO ECONOMICO'])}</text>
     ${panel(38, 66, 260, 110, '#45d8ff', 'rgba(69,216,255,0.08)')}
-    <text x="168" y="94" text-anchor="middle" fill="#45d8ff" font-weight="700">⚓ ${l(lang, ['"Quaranta Giorni" · Venice', 'Quarantena · Salute Pubblica'])}</text>
+    <text x="168" y="94" text-anchor="middle" fill="#45d8ff" font-weight="700">⚓ ${l(lang, ['"Forty Days" · Venice', 'Quarantena · Salute Pubblica'])}</text>
     <text x="168" y="124" text-anchor="middle" class="sm">${l(lang, ['First public health isolation rules', 'Navi isolate 40 giorni · termine ancora usato!'])}</text>
     ${panel(342, 66, 260, 110, '#38ef7d', 'rgba(56,239,125,0.08)')}
     <text x="472" y="94" text-anchor="middle" fill="#38ef7d" font-weight="700">📈 ${l(lang, ['Scarce Labor → Better Pay', 'Meno Braccia → Salari più Alti'])}</text>
