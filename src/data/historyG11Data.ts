@@ -124,7 +124,7 @@ export const HIST11_MISSIONS: Mission[] = [
           ['Aldo Manuzio', 'Aldo Manuzio'],
           ['Marco Polo', 'Marco Polo'],
           ['Girolamo Savonarola', 'Girolamo Savonarola'],
-          ['Niccolò Copernicus', 'Niccolò Copernico']
+          ['Nicolaus Copernicus', 'Niccolò Copernico']
         ],
         ['Aldo Manuzio’s Aldine Press made portable classics affordable for travelers and students.', 'La stamperia aldina di Aldo Manuzio rese i classici portatili e accessibili a studenti e viaggiatori.']
       )

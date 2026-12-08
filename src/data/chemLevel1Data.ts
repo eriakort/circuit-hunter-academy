@@ -2,7 +2,7 @@ import type { ArcInfo, Mission, UnitInfo } from '../types';
 import { makeChemMission, q } from './chemCommon';
 
 export const CHEM_LEVEL1_UNIT: UnitInfo = {
-  title: ['Level 1 · 1° Superiore (Matter, Laws & Atom)', 'Livello 1 · 1° Superiore (Materia, Leggi e Atomo)'],
+  title: ['Level 1 · Grade 9 (Matter, Laws & Atom)', 'Livello 1 · 1° Superiore (Materia, Leggi e Atomo)'],
   ch: 'L1.1–L1.3',
   subject: 'chem'
 };
@@ -179,7 +179,7 @@ export const CHEM_LEVEL1_MISSIONS: Mission[] = [
       {
         vis: 'chemMixtures',
         text: [
-          '<p>A <b>mixture (miscuglio)</b> combines two or more substances in variable proportions without chemical reaction. A <b>homogeneous mixture (solution)</b> has a <b>single phase</b> and uniform properties everywhere—like air, brass alloy, or salt dissolved completely in water.</p>',
+          '<p>A <b>mixture</b> combines two or more substances in variable proportions without chemical reaction. A <b>homogeneous mixture (solution)</b> has a <b>single phase</b> and uniform properties everywhere—like air, brass alloy, or salt dissolved completely in water.</p>',
           '<p>Un <b>miscuglio</b> unisce due o più sostanze in proporzioni variabili senza reazione chimica. Un <b>miscuglio omogeneo (soluzione)</b> presenta una <b>sola fase</b> ed è identico in ogni suo punto: come l’aria filtrata, il bronzo o acqua e sale sciolto.</p>'
         ]
       },

@@ -31,7 +31,7 @@ export const MATH_ADV_FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Impossible (0 solutions)', 'Impossibile (0 soluzioni)'],
-        math: 'D = 0 and Dx ≠ 0',
+        math: ['D = 0 and Dx ≠ 0', 'D = 0 e Dx ≠ 0'],
         desc: ['Parallel tracks with the same slope and different intercepts.', 'Rette parallele distinte: stessa pendenza, nessun incrocio.']
       },
       {
@@ -59,7 +59,7 @@ export const MATH_ADV_FORMULA_CARDS: FormulaCard[] = [
     rules: [
       {
         name: ['Existence condition', 'Condizione di esistenza (C.E.)'],
-        math: 'Even index n: √[n]{A} requires A ≥ 0',
+        math: ['Even index n: √[n]{A} requires A ≥ 0', 'Indice n pari: √[n]{A} richiede A ≥ 0'],
         desc: ['Odd roots (∛−8 = −2) accept negatives; even roots do not.', 'Le radici di indice dispari accettano negativi; quelle pari no.']
       },
       {
@@ -115,12 +115,12 @@ export const MATH_ADV_FORMULA_CARDS: FormulaCard[] = [
     rules: [
       {
         name: ['Discriminant Δ sign', 'Segno del discriminante Δ'],
-        math: 'Δ > 0 (2 roots) · Δ = 0 (1 double) · Δ < 0 (no real)',
+        math: ['Δ > 0 (2 roots) · Δ = 0 (1 double) · Δ < 0 (no real)', 'Δ > 0 (2 radici) · Δ = 0 (1 doppia) · Δ < 0 (nessuna reale)'],
         desc: ['Counts how many times the parabola crosses the x-axis.', 'Indica quante volte la parabola taglia l’asse delle x.']
       },
       {
         name: ['Parabola sign inequality (a > 0)', 'Disequazione di 2° grado (a > 0)'],
-        math: 'ax²+bx+c > 0 → outside (x < x₁ ∨ x > x₂)  ·  < 0 → inside (x₁ < x < x₂)',
+        math: ['ax²+bx+c > 0 → outside (x < x₁ ∨ x > x₂)  ·  < 0 → inside (x₁ < x < x₂)', 'ax²+bx+c > 0 → valori esterni (x < x₁ ∨ x > x₂)  ·  < 0 → valori interni (x₁ < x < x₂)'],
         desc: ['Always sketch the U-shaped parabola first; flip if a < 0.', 'Disegna sempre la parabola a U: valori esterni per >, interni per <.']
       }
     ],
@@ -139,11 +139,11 @@ export const MATH_ADV_FORMULA_CARDS: FormulaCard[] = [
     topicId: 'euclid-probability',
     category: 'euclid-probability',
     title: ['Euclid’s Theorems & Probability', 'Teoremi di Euclide e Probabilità'],
-    formula: 'b² = a · p₁  ·  h² = p₁ · p₂  ·  P(E) = favorable / total',
+    formula: ['b² = a · p₁  ·  h² = p₁ · p₂  ·  P(E) = favorable / total', 'b² = a · p₁  ·  h² = p₁ · p₂  ·  P(E) = favorevoli / totali'],
     rules: [
       {
         name: ['Euclid’s 1st & 2nd Theorems', '1° e 2° Teorema di Euclide'],
-        math: 'cathetus² = hypotenuse · projection  ·  h² = p₁ · p₂',
+        math: ['cathetus² = hypotenuse · projection  ·  h² = p₁ · p₂', 'cateto² = ipotenusa · proiezione  ·  h² = p₁ · p₂'],
         desc: ['Relates legs, altitude h, and projections p₁, p₂ onto hypotenuse a.', 'Collega cateti, altezza h e proiezioni p₁, p₂ sull’ipotenusa a.']
       },
       {
@@ -208,7 +208,7 @@ export const MATH_ADV_FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Circle radius', 'Raggio della circonferenza'],
-        math: 'r = √(x₀² + y₀² − c)  where x₀ = −a/2, y₀ = −b/2',
+        math: ['r = √(x₀² + y₀² − c)  where x₀ = −a/2, y₀ = −b/2', 'r = √(x₀² + y₀² − c)  dove x₀ = −a/2, y₀ = −b/2'],
         desc: ['Standard form (x − x₀)² + (y − y₀)² = r² directly shows center and radius.', 'Nella forma (x − x₀)² + (y − y₀)² = r² leggi subito centro e raggio.']
       }
     ],
@@ -227,7 +227,7 @@ export const MATH_ADV_FORMULA_CARDS: FormulaCard[] = [
     topicId: 'conics',
     category: 'conics',
     title: ['Ellipse & Hyperbola Canonical Forms', 'Ellisse e Iperbole (Forma Canonica)'],
-    formula: 'x²/a² ± y²/b² = 1  ·  e = c / a  ·  Asymptotes: y = ±(b/a)x',
+    formula: ['x²/a² ± y²/b² = 1  ·  e = c / a  ·  Asymptotes: y = ±(b/a)x', 'x²/a² ± y²/b² = 1  ·  e = c / a  ·  Asintoti: y = ±(b/a)x'],
     rules: [
       {
         name: ['Ellipse focus link', 'Relazione fuochi dell’ellisse'],
@@ -259,12 +259,12 @@ export const MATH_ADV_FORMULA_CARDS: FormulaCard[] = [
     rules: [
       {
         name: ['Logarithm existence & base', 'Esistenza e base del logaritmo'],
-        math: 'Argument b > 0 · base a > 0, a ≠ 1',
+        math: ['Argument b > 0 · base a > 0, a ≠ 1', 'Argomento b > 0 · base a > 0, a ≠ 1'],
         desc: ['logₐ(1) = 0, logₐ(a) = 1. Links directly to chemistry pH = −log₁₀[H⁺].', 'logₐ(1) = 0, logₐ(a) = 1. Usato in chimica per pH = −log₁₀[H⁺].']
       },
       {
         name: ['Change of base & inequalities', 'Cambio di base e disequazioni'],
-        math: 'logₐ(b) = ln(b) / ln(a) · flip < / > if 0 < a < 1',
+        math: ['logₐ(b) = ln(b) / ln(a) · flip < / > if 0 < a < 1', 'logₐ(b) = ln(b) / ln(a) · inverti < / > se 0 < a < 1'],
         desc: ['When base a is between 0 and 1, the function decreases so inequality reverses.', 'Se la base è 0 < a < 1, la funzione è decrescente e il verso si inverte.']
       }
     ],
@@ -287,12 +287,12 @@ export const MATH_ADV_FORMULA_CARDS: FormulaCard[] = [
     rules: [
       {
         name: ['Radians & Unit Circle', 'Radianti e Circonferenza Goniometrica'],
-        math: 'rad = deg · π / 180°  ·  tan α = sin α / cos α',
+        math: ['rad = deg · π / 180°  ·  tan α = sin α / cos α', 'rad = gradi · π / 180°  ·  tan α = sin α / cos α'],
         desc: ['30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2, 180° = π.', '30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2, 180° = π.']
       },
       {
         name: ['Sine & Carnot (Cosine) Theorems', 'Teorema dei Seni e di Carnot'],
-        math: 'a² = b² + c² − 2bc cos α  ·  Area = ½ b c sin α',
+        math: ['a² = b² + c² − 2bc cos α  ·  Area = ½ b c sin α', 'a² = b² + c² − 2bc cos α  ·  Area = ½ b c sin α'],
         desc: ['Carnot generalizes Pythagoras to every triangle (cos 90° = 0).', 'Carnot generalizza Pitagora a qualsiasi triangolo (cos 90° = 0).']
       }
     ],

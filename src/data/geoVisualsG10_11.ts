@@ -234,7 +234,7 @@ export const GEO_VISUAL_BUILDERS_10_11: Record<string, (lang: Language) => strin
     <text x="161" y="122" text-anchor="middle" class="sm">${l(lang, ['Soaring rents push residents away', 'Affitti alle stelle espellono i residenti'])}</text>
     ${panel(336, 16, 286, 182, '#38ef7d', 'rgba(56,239,125,0.08)')}
     <text x="479" y="46" text-anchor="middle" fill="#38ef7d" font-weight="800">🚲 ${l(lang, ['SLOW TOURISM SOLUTION', 'TURISMO LENTO E DIFFUSO'])}</text>
-    <text x="479" y="88" text-anchor="middle" class="sm">${l(lang, ['Bike trails, trains & inland borghi all year', 'Treni regionali, ciclovie e borghi 4 stagioni'])}</text>
+    <text x="479" y="88" text-anchor="middle" class="sm">${l(lang, ['Bike trails, trains & inland villages all year', 'Treni regionali, ciclovie e borghi 4 stagioni'])}</text>
     <text x="479" y="122" text-anchor="middle" class="sm">${l(lang, ['Dry-stone terrace care protects villages', 'Agricoltura locale cura e protegge i versanti'])}</text>
   `),
   gg11_cultural_economy: lang => svg('Living Cultural Economy Ecosystems', `

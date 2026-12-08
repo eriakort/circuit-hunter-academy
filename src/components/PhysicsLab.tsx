@@ -86,7 +86,7 @@ export const PhysicsLab: React.FC<Props> = ({ missionId, lang }) => {
 
   return <section className="physics-lab" aria-label={copy(lang,'Interactive physics experiment','Esperimento interattivo di fisica')}>
     <div className="pl-heading">
-      <span className="pl-kicker">PHYSICS VISUAL LAB · LABORATORIO DI FISICA</span>
+      <span className="pl-kicker">{copy(lang,'PHYSICS VISUAL LAB','LABORATORIO DI FISICA')}</span>
       <h3>{copy(lang, titleById[missionId][0], titleById[missionId][1])}</h3>
       <p>{copy(lang,'Change the controls, observe the model and explain what changed.','Modifica i controlli, osserva il modello e spiega che cosa è cambiato.')}</p>
     </div>

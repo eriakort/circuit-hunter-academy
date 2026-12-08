@@ -267,7 +267,7 @@ export const GRADE5_MATH_GEOMETRY_MISSIONS: Mission[] = [
         '<p>➖ A volte conviene <b>sottrarre</b>: un giardino di 10 m × 8 m con una vasca di 2 m × 2 m ha un prato di 80 − 4 = <b>76 m²</b>. Il perimetro di un poligono complesso è sempre la lunghezza di tutto il contorno.</p>'
       ],
       [
-        '<p>🏠 <b>STEM – floor plans</b> (planimetrie) are drawings of a home seen from above, in scale. On a 1 : 100 plan, a bedroom of 4 cm × 3 cm is 4 m × 3 m in reality, so its floor area is <b>12 m²</b>. Architects use plans to calculate tiles, paint and furniture space.</p>',
+        '<p>🏠 <b>STEM – floor plans</b> are drawings of a home seen from above, in scale. On a 1 : 100 plan, a bedroom of 4 cm × 3 cm is 4 m × 3 m in reality, so its floor area is <b>12 m²</b>. Architects use plans to calculate tiles, paint and furniture space.</p>',
         '<p>🏠 <b>STEM – le planimetrie</b> sono disegni di una casa vista dall’alto, in scala. Su una pianta in scala 1 : 100 una camera di 4 cm × 3 cm misura in realtà 4 m × 3 m, quindi il pavimento ha un’area di <b>12 m²</b>. Gli architetti usano le planimetrie per calcolare piastrelle, vernice e spazio per i mobili.</p>'
       ]
     ],
@@ -394,7 +394,7 @@ export const GRADE5_MATH_GEOMETRY_MISSIONS: Mission[] = [
     tech: ['Space Form · Fifteenth Technique: Third Dimension', 'Stile dello Spazio · Quindicesima Tecnica: Terza Dimensione'],
     lessons: [
       { vis: 'g5m-solids', text: [
-        '<p>🧊 <b>Polyhedra</b> are solids whose faces are all polygons: cube, cuboid (parallelepipedo), prisms and pyramids. Their elements are <b>faces</b>, <b>edges</b> (spigoli) and <b>vertices</b>. A cube has 6 faces, 12 edges and 8 vertices; a square-based pyramid has 5 faces, 8 edges and 5 vertices.</p>',
+        '<p>🧊 <b>Polyhedra</b> are solids whose faces are all polygons: cube, cuboid, prisms and pyramids. Their elements are <b>faces</b>, <b>edges</b> and <b>vertices</b>. A cube has 6 faces, 12 edges and 8 vertices; a square-based pyramid has 5 faces, 8 edges and 5 vertices.</p>',
         '<p>🧊 I <b>poliedri</b> sono solidi con tutte le facce a forma di poligono: cubo, parallelepipedo, prismi e piramidi. I loro elementi sono <b>facce</b>, <b>spigoli</b> e <b>vertici</b>. Il cubo ha 6 facce, 12 spigoli e 8 vertici; la piramide a base quadrata ha 5 facce, 8 spigoli e 5 vertici.</p>'
       ] },
       [
@@ -402,7 +402,7 @@ export const GRADE5_MATH_GEOMETRY_MISSIONS: Mission[] = [
         '<p>🌀 I <b>solidi di rotazione</b> hanno superfici curve e si ottengono facendo ruotare una figura piana intorno a un asse: il rettangolo genera il <b>cilindro</b>, il triangolo rettangolo il <b>cono</b>, il semicerchio la <b>sfera</b>. Non sono poliedri.</p>'
       ],
       [
-        '<p>✂️ The <b>net</b> (sviluppo) of a solid is the flat figure you get by unfolding its surface. A cube’s net is made of <b>6 equal squares</b>; a cylinder’s net is a rectangle plus two circles. Not every arrangement of 6 squares folds into a cube!</p>',
+        '<p>✂️ The <b>net</b> of a solid is the flat figure you get by unfolding its surface. A cube’s net is made of <b>6 equal squares</b>; a cylinder’s net is a rectangle plus two circles. Not every arrangement of 6 squares folds into a cube!</p>',
         '<p>✂️ Lo <b>sviluppo</b> di un solido è la figura piana che si ottiene «aprendo» la sua superficie. Lo sviluppo del cubo è formato da <b>6 quadrati uguali</b>; quello del cilindro da un rettangolo e due cerchi. Non tutte le disposizioni di 6 quadrati si chiudono in un cubo!</p>'
       ]
     ],

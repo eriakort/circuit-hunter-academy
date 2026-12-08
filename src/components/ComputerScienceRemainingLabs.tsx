@@ -149,7 +149,7 @@ export const ComputerScienceRemainingLabs: React.FC<Props> = ({ missionId, lang 
   return (
     <section className="cs-visual-lab" aria-label={t(lang, 'Interactive computer science lab', 'Laboratorio interattivo di informatica')}>
       <header className="csl-heading">
-        <span>COMPUTER SCIENCE LAB · LABORATORIO DI INFORMATICA</span>
+        <span>{t(lang, 'COMPUTER SCIENCE LAB', 'LABORATORIO DI INFORMATICA')}</span>
         <h3>{title}</h3>
         <p>{t(lang, 'Explore the model, try a change and explain what the result shows.', 'Esplora il modello, prova una modifica e spiega che cosa mostra il risultato.')}</p>
       </header>
@@ -162,7 +162,7 @@ export const ComputerScienceRemainingLabs: React.FC<Props> = ({ missionId, lang 
               <table className="csl-mini-table csl-trace-table">
                 <thead><tr><th>{t(lang, 'Step', 'Passo')}</th><th>value</th><th>total</th></tr></thead>
                 <tbody>
-                  <tr><td>Start</td><td>—</td><td>0</td></tr>
+                  <tr><td>{t(lang, 'Start', 'Inizio')}</td><td>—</td><td>0</td></tr>
                   {debugRows.map((value, index) => <tr key={index}><td>{index + 1}</td><td>{value}</td><td>{debugRows.slice(0, index + 1).reduce((sum, item) => sum + item, 0)}</td></tr>)}
                 </tbody>
               </table>
@@ -258,7 +258,7 @@ export const ComputerScienceRemainingLabs: React.FC<Props> = ({ missionId, lang 
               <div className="csl-code">total = 0<br />for value in [2, 3, 4]:<br />&nbsp;&nbsp;total += value</div>
               <table className="csl-mini-table csl-trace-table">
                 <thead><tr><th>{t(lang, 'Round', 'Giro')}</th><th>value</th><th>total</th></tr></thead>
-                <tbody><tr><td>Start</td><td>—</td><td>0</td></tr>{traceRows.map((value, index) => <tr key={index}><td>{index + 1}</td><td>{value}</td><td>{traceRows.slice(0, index + 1).reduce((sum, item) => sum + item, 0)}</td></tr>)}</tbody>
+                <tbody><tr><td>{t(lang, 'Start', 'Inizio')}</td><td>—</td><td>0</td></tr>{traceRows.map((value, index) => <tr key={index}><td>{index + 1}</td><td>{value}</td><td>{traceRows.slice(0, index + 1).reduce((sum, item) => sum + item, 0)}</td></tr>)}</tbody>
               </table>
               <div className="csl-actions"><Action onClick={() => setTraceStep(step => Math.min(traceValues.length, step + 1))} disabled={traceStep >= traceValues.length}>{t(lang, 'Next loop round', 'Giro successivo')}</Action><Action onClick={() => setTraceStep(0)}>{t(lang, 'Reset trace', 'Azzera traccia')}</Action></div>
               <Readout label={t(lang, 'Current total', 'Totale attuale')} value={traceTotal} />
@@ -305,7 +305,7 @@ export const ComputerScienceRemainingLabs: React.FC<Props> = ({ missionId, lang 
               <div className="csl-indexes" aria-label={t(lang, 'List values with indexes', 'Valori della lista con indici')}>
                 {items.map((value, index) => <button type="button" className="csl-list-item" key={`${index}-${value}`} aria-label={t(lang, `Remove ${value} at index ${index}`, `Rimuovi ${value} all’indice ${index}`)} onClick={() => setItems(current => current.filter((_, itemIndex) => itemIndex !== index))}><b>{value}</b><small>{index}</small></button>)}
               </div>
-              <Readout label="List" value={`[${items.join(', ')}]`} />
+              <Readout label={t(lang, 'List', 'Lista')} value={`[${items.join(', ')}]`} />
               <div className="csl-format-toolbar">
                 <label className="csl-input">{t(lang, 'Number to append', 'Numero da aggiungere')}<input aria-label={t(lang, 'Number to append', 'Numero da aggiungere')} type="number" value={newItem} onChange={event => setNewItem(event.target.value)} /></label>
                 <Action disabled={!canAppend} onClick={() => { setItems(current => [...current, listInput]); setNewItem(''); }}>{t(lang, 'Append to list', 'Aggiungi alla lista')}</Action>

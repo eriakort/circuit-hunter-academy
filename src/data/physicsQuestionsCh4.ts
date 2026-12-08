@@ -447,7 +447,7 @@ export const CH4_QUESTIONS: TaggedQuestion[] = [
     chapterTitle: ['Equilibrium of Solids', "L'equilibrio dei solidi"],
     missionTitle: ['Mechanical Advantage Formula', 'Guadagno meccanico di una macchina'],
     q: [
-      'How is the mechanical advantage (guadagno) of any simple machine formally defined?',
+      'How is the mechanical advantage of any simple machine formally defined?',
       'Come è definito formalmente il guadagno meccanico di una macchina semplice?'
     ],
     a: [

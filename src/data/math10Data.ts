@@ -2,7 +2,7 @@ import type { ArcInfo, Mission, UnitInfo } from '../types';
 import { makeMathAdvMission, q } from './mathAdvCommon';
 
 export const MATH10_UNIT: UnitInfo = {
-  title: ['Level 2 · 2° Superiore (Systems, Quadratics & Euclid)', 'Livello 2 · 2° Superiore (Sistemi, 2° Grado ed Euclide)'],
+  title: ['Level 2 · Grade 10 (Systems, Quadratics & Euclid)', 'Livello 2 · 2° Superiore (Sistemi, 2° Grado ed Euclide)'],
   ch: 'L2.1–L2.3',
   subject: 'math10'
 };

@@ -593,7 +593,7 @@ export const TestScreen: React.FC = () => {
                 return (
                   c.title[0].toLowerCase().includes(q) ||
                   c.title[1].toLowerCase().includes(q) ||
-                  c.formula.toLowerCase().includes(q) ||
+                  `${L(c.formula, 'en')} ${L(c.formula, 'it')}`.toLowerCase().includes(q) ||
                   (c.trap && (c.trap[0].toLowerCase().includes(q) || c.trap[1].toLowerCase().includes(q)))
                 );
               }).map(card => (
@@ -622,7 +622,7 @@ export const TestScreen: React.FC = () => {
                       fontWeight: 'bold'
                     }}
                   >
-                    {card.formula}
+                    {L(card.formula, lang)}
                   </div>
                   <div style={{ fontSize: '13px', color: 'var(--muted)', marginBottom: '4px' }}>
                     <b>{L(['Example', 'Esempio'], lang)}:</b> {L(card.example, lang)}

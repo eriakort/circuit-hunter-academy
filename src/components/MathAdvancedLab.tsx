@@ -151,7 +151,7 @@ export const MathAdvancedLab: React.FC<Props> = ({ missionId, lang }) => {
     <section className="chem-lab math-adv-lab" aria-label={pick(lang, 'Interactive mathematics lab', 'Laboratorio interattivo di matematica')}>
       <header className="cl-heading">
         <span className="cl-kicker">
-          {pick(lang, 'INTERACTIVE MATH LAB · 2° & 3°/4° SUPERIORE', 'LABORATORIO INTERATTIVO DI MATEMATICA · 2° & 3°/4° SUPERIORE')}
+          {pick(lang, 'INTERACTIVE MATH LAB · GRADES 10–11', 'LABORATORIO INTERATTIVO DI MATEMATICA · 2° & 3°/4° SUPERIORE')}
         </span>
         <h3>{pick(lang, meta.title[0], meta.title[1])}</h3>
         <p>{pick(lang, meta.subtitle[0], meta.subtitle[1])}</p>

@@ -219,7 +219,7 @@ export const GEO_LAB_META: Record<string, { title: [string, string]; subtitle: [
   geo_l3_m2: {
     title: ['Tourism Carrying Capacity & Art. 9 Constitution Lab', 'Capacità di Carico Turistica e Articolo 9'],
     subtitle: [
-      'Slide daily historic city visitors past 100% carrying capacity to see overtourism vs. slow borghi.',
+      'Slide daily historic city visitors past 100% carrying capacity to see overtourism vs. slow tourism in historic villages.',
       'Supera il 100% della capacità di carico per confrontare overtourism e turismo lento nei borghi.'
     ],
     note: [

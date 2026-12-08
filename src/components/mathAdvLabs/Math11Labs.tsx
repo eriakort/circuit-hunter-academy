@@ -298,7 +298,7 @@ export const EllipseHyperbolaLab: React.FC<LabProps> = ({ lang }) => {
           )}
         </svg>
         <div className="cl-readout-row">
-          <Readout label="Foci c & Eccentricity e" value={`c = ${fmt(lang, cVal, 2)} · e = ${fmt(lang, ecc, 2)}`} />
+          <Readout label={pick(lang, 'Foci c & eccentricity e', 'Fuochi c ed eccentricità e')} value={`c = ${fmt(lang, cVal, 2)} · e = ${fmt(lang, ecc, 2)}`} />
           <Readout label={kind === 'ellipse' ? 'x²/a² + y²/b² = 1' : pick(lang, 'Asymptotes y = ±(b/a)x', 'Asintoti y = ±(b/a)x')} value={kind === 'ellipse' ? `x²/${a * a} + y²/${b * b} = 1` : `y = ±(${b}/${a})x`} />
         </div>
       </div>
@@ -342,7 +342,7 @@ export const ConicTangentLab: React.FC<LabProps> = ({ lang }) => {
           {state === 'tangent' && <circle cx={px(0)} cy={py(lineY)} r="6" fill="#ffd166" stroke="#fff" strokeWidth="1.5" />}
         </svg>
         <div className="cl-readout-row">
-          <Readout label="Distance d(C, line) vs R=3" value={`d = ${Math.abs(lineY)} vs R = 3`} />
+          <Readout label={pick(lang, 'Distance d(C, line) vs R = 3', 'Distanza d(C, retta) vs R = 3')} value={`d = ${Math.abs(lineY)} vs R = 3`} />
           <Readout label={pick(lang, 'Position & Δ', 'Posizione e Δ')} value={state === 'secant' ? pick(lang, 'Secant (Δ > 0 · 2 hits)', 'Secante (Δ > 0 · 2 punti)') : state === 'tangent' ? pick(lang, 'Tangent (Δ = 0 · 1 hit)', 'Tangente (Δ = 0 · 1 punto)') : pick(lang, 'External (Δ < 0 · 0 hits)', 'Esterna (Δ < 0 · 0 punti)')} />
         </div>
       </div>
@@ -508,7 +508,7 @@ export const TriangleCarnotLab: React.FC<LabProps> = ({ lang }) => {
         <Slider label={pick(lang, 'Included angle γ', 'Angolo compreso γ')} value={gamma} min={30} max={150} step={15} unit="°" lang={lang} onChange={setGamma} />
         <div className="cl-actions">
           <button type="button" className="cl-btn" onClick={() => { setB(5); setC(8); setGamma(60); }}>5, 8, 60° → a = 7</button>
-          <button type="button" className="cl-btn" onClick={() => setGamma(90)}>90° (Pythagoras)</button>
+          <button type="button" className="cl-btn" onClick={() => setGamma(90)}>{pick(lang, '90° (Pythagoras)', '90° (Pitagora)')}</button>
         </div>
         <Analogy lang={lang} en="Lock γ to 90° to recover Pythagoras; push γ > 90° and cos γ turns negative, making side a longer!" it="Imposta γ = 90° per ritrovare Pitagora; oltre 90° cos γ è negativo e allunga il lato opposto a!" />
       </div>

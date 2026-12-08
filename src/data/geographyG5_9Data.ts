@@ -270,7 +270,7 @@ export const GEO5_MISSIONS: Mission[] = [
         [
           ['Bologna (Emilia-Romagna)', 'Bologna (Emilia-Romagna)'],
           ['Trieste (Friuli-Venezia Giulia)', 'Trieste (Friuli-Venezia Giulia)'],
-          ['Aosta (Valle d’Aosta)', 'Aosta (Valle d’Aosta)'],
+          ['Aosta (Aosta Valley)', 'Aosta (Valle d’Aosta)'],
           ['Ancona (Marche)', 'Ancona (Marche)']
         ],
         ['Alma Mater Studiorum in Bologna dates back to 1088 and anchors Emilia-Romagna.', 'L’Alma Mater Studiorum di Bologna risale al 1088 ed è il simbolo dell’Emilia-Romagna.']
@@ -613,7 +613,7 @@ export const GEO9_MISSIONS: Mission[] = [
       {
         vis: 'gg9_biomes_mediterranean',
         text: [
-          'Earth’s major climate belts nurture matching living ecosystems called <b>biomes</b>: lush Equatorial rainforests, tropical savannas, arid deserts, cool taiga, frozen tundra—and Italy’s iconic <b>Mediterranean scrub (macchia mediterranea)</b> with drought-tough olive, laurel, rosemary, and holm oak adapted to dry summers and mild wet winters.',
+          'Earth’s major climate belts nurture matching living ecosystems called <b>biomes</b>: lush Equatorial rainforests, tropical savannas, arid deserts, cool taiga, frozen tundra—and Italy’s iconic <b>Mediterranean scrub</b> with drought-tough olive, laurel, rosemary, and holm oak adapted to dry summers and mild wet winters.',
           'Le fasce climatiche generano grandi ecosistemi detti <b>biomi</b>: foresta pluviale, savana, deserto, taiga, tundra e la nostra <b>macchia mediterranea</b> (ulivi, lecci, rosmarino e alloro) perfetta per estati secche e inverni miti.'
         ]
       }
@@ -661,7 +661,7 @@ export const GEO9_MISSIONS: Mission[] = [
         'Which vegetation biome thrives naturally around mild wet winters and dry sunny summers in Italy?',
         'Quale bioma naturale è adattato a estati calde e secche e inverni miti e piovosi in Italia?',
         [
-          ['Mediterranean scrub (macchia mediterranea: holm oak, olive, rosemary)', 'La macchia mediterranea (leccio, ulivo, mirto, rosmarino)'],
+          ['Mediterranean scrub (holm oak, olive, rosemary)', 'La macchia mediterranea (leccio, ulivo, mirto, rosmarino)'],
           ['Frozen Arctic lichen tundra', 'La tundra artica ghiacciata'],
           ['Boreal spruce taiga permafrost', 'La taiga boreale su permafrost'],
           ['Equatorial mangrove swamp', 'La foresta pluviale equatoriale']

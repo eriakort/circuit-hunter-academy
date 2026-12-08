@@ -753,6 +753,9 @@ export const LAB_TEXT: Record<string, UiRow> = {
   'Keep these conditions similar': ['Mantenha estas condições parecidas', 'Mantén estas condiciones parecidas', 'Gardez ces conditions semblables', 'Halte diese Bedingungen ähnlich'],
   'Record evidence': ['Registre as evidências', 'Registra las pruebas', 'Notez les preuves', 'Halte Belege fest'],
   'A prediction is a testable idea, not a result. Let observations guide your conclusion.': ['Uma previsão é uma ideia testável, não um resultado. Deixe as observações guiarem sua conclusão.', 'Una predicción es una idea comprobable, no un resultado. Deja que las observaciones guíen tu conclusión.', 'Une prédiction est une idée testable, pas un résultat. Laissez les observations guider votre conclusion.', 'Eine Vorhersage ist eine überprüfbare Idee, kein Ergebnis. Lass deine Beobachtungen deine Schlussfolgerung leiten.'],
+  'Orion': ['Órion', 'Orión', 'Orion', 'Orion'],
+  'Ursa Major': ['Ursa Maior', 'Osa Mayor', 'Grande Ourse', 'Großer Bär'],
+  'COAL': ['CARVÃO', 'CARBÓN', 'CHARBON', 'KOHLE']
 };
 
 export const labText = (en: string, lang: string): string | undefined => {

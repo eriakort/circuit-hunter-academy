@@ -70,7 +70,7 @@ export const GRADE5_MATH_NUMBERS_MISSIONS: Mission[] = [
     tech: ['Number Form · Third Technique: Giant Step', 'Stile dei Numeri · Terza Tecnica: Passo da Gigante'],
     lessons: [
       [
-        '<p>🌌 After the thousands come the <b>millions</b> class (um, dam, hm) and the <b>billions</b> class (ug, dag, hg — <i>miliardi</i>).</p><ul><li>1 million = 1 000 000 = a thousand thousands</li><li>1 billion = 1 000 000 000 = a thousand millions</li></ul>',
+        '<p>🌌 After the thousands come the <b>millions</b> class (um, dam, hm) and the <b>billions</b> class (ug, dag, hg).</p><ul><li>1 million = 1 000 000 = a thousand thousands</li><li>1 billion = 1 000 000 000 = a thousand millions</li></ul>',
         '<p>🌌 Dopo le migliaia vengono la classe dei <b>milioni</b> (um, dam, hm) e quella dei <b>miliardi</b> (ug, dag, hg).</p><ul><li>1 milione = 1 000 000 = mille migliaia</li><li>1 miliardo = 1 000 000 000 = mille milioni</li></ul>'
       ],
       [
@@ -124,7 +124,7 @@ export const GRADE5_MATH_NUMBERS_MISSIONS: Mission[] = [
     tech: ['Number Form · Fifth Technique: Below Zero', 'Stile dei Numeri · Quinta Tecnica: Sotto Zero'],
     lessons: [
       { vis: 'g5m-number-line', text: [
-        '<p>🌡️ Some quantities go <b>below zero</b>. On a winter morning the thermometer can show <b>−3 °C</b> (“minus three”). Numbers with a sign are called <b>integers</b> (numeri relativi): positive (+1, +2, …), negative (−1, −2, …) and 0, which is neither.</p>',
+        '<p>🌡️ Some quantities go <b>below zero</b>. On a winter morning the thermometer can show <b>−3 °C</b> (“minus three”). Numbers with a sign are called <b>integers</b>: positive (+1, +2, …), negative (−1, −2, …) and 0, which is neither.</p>',
         '<p>🌡️ Alcune grandezze scendono <b>sotto lo zero</b>. In una mattina d’inverno il termometro può segnare <b>−3 °C</b> («meno tre»). I numeri con il segno si chiamano <b>numeri relativi</b>: positivi (+1, +2, …), negativi (−1, −2, …) e lo 0, che non è né positivo né negativo.</p>'
       ] },
       [

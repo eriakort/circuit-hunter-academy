@@ -115,5 +115,22 @@ export const UI_G9_MATH: Record<string, UiRow> = {
   'Mean = 5': ['Média = 5', 'Media = 5', 'Moyenne = 5', 'Mittelwert = 5'],
   'Median = 3': ['Mediana = 3', 'Mediana = 3', 'Médiane = 3', 'Median = 3'],
   'Mode = 3': ['Moda = 3', 'Moda = 3', 'Mode = 3', 'Modalwert = 3'],
-  'Sorted data: 2, 3, 3, 7, 10': ['Dados ordenados: 2, 3, 3, 7, 10', 'Datos ordenados: 2, 3, 3, 7, 10', 'Données triées : 2, 3, 3, 7, 10', 'Sortierte Daten: 2, 3, 3, 7, 10']
+  'Sorted data: 2, 3, 3, 7, 10': ['Dados ordenados: 2, 3, 3, 7, 10', 'Datos ordenados: 2, 3, 3, 7, 10', 'Données triées : 2, 3, 3, 7, 10', 'Sortierte Daten: 2, 3, 3, 7, 10'],
+  'EQUAL': ['IGUAL', 'IGUAL', 'ÉGAL', 'GLEICH'],
+  'A (x coefficient)': ['A (coeficiente de x)', 'A (coeficiente de x)', 'A (coefficient de x)', 'A (Koeffizient von x)'],
+  'B (constant)': ['B (termo independente)', 'B (término independiente)', 'B (terme constant)', 'B (Konstante)'],
+  'Sum s': ['Soma s', 'Suma s', 'Somme s', 'Summe s'],
+  'Product p': ['Produto p', 'Producto p', 'Produit p', 'Produkt p'],
+  'Coefficient a': ['Coeficiente a', 'Coeficiente a', 'Coefficient a', 'Koeffizient a'],
+  'Constant b': ['Termo independente b', 'Término independiente b', 'Terme constant b', 'Konstante b'],
+  'Multiplier k': ['Multiplicador k', 'Multiplicador k', 'Multiplicateur k', 'Faktor k'],
+  'Load F_r': ['Resistência F_r', 'Resistencia F_r', 'Résistance F_r', 'Last F_r'],
+  'Load arm b_r': ['Braço da resistência b_r', 'Brazo de resistencia b_r', 'Bras résistant b_r', 'Lastarm b_r'],
+  'Motive arm b_m': ['Braço da potência b_m', 'Brazo de potencia b_m', 'Bras moteur b_m', 'Kraftarm b_m'],
+  'Mass m': ['Massa m', 'Masa m', 'Masse m', 'Masse m'],
+  'Volume V': ['Volume V', 'Volumen V', 'Volume V', 'Volumen V'],
+  'Voltage V': ['Tensão V', 'Tensión V', 'Tension V', 'Spannung V'],
+  'Resistance R': ['Resistência R', 'Resistencia R', 'Résistance R', 'Widerstand R'],
+  'Demon health': ['Vida do demônio', 'Salud del demonio', 'Santé du démon', 'Lebenspunkte des Dämons'],
+  'Player spirit': ['Espírito do jogador', 'Espíritu del jugador', 'Esprit du joueur', 'Geist des Spielers']
 };

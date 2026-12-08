@@ -118,7 +118,7 @@ export const ByzantiumMonksLab: React.FC<Props> = ({ lang }) => {
           <text x="180" y="54" textAnchor="middle" fill="#ff6b8b" fontSize="11.5" fontWeight="800">🛡️ Pavia</text>
           <text x="180" y="74" textAnchor="middle" fill="#cbd5e1" fontSize="9.5">{pick(lang, 'Lombards 568', 'Longobardi 568')}</text>
           <rect x="240" y="22" width="100" height="72" rx="10" fill={role === 'monks' ? 'rgba(56,239,125,0.28)' : 'rgba(56,239,125,0.08)'} stroke="#38ef7d" />
-          <text x="290" y="54" textAnchor="middle" fill="#38ef7d" fontSize="11.5" fontWeight="800">📜 Abbey</text>
+          <text x="290" y="54" textAnchor="middle" fill="#38ef7d" fontSize="11.5" fontWeight="800">📜 {pick(lang, 'Abbey', 'Abbazia')}</text>
           <text x="290" y="74" textAnchor="middle" fill="#cbd5e1" fontSize="9.5">Ora et Labora</text>
           <rect x="20" y="112" width="320" height="58" rx="10" fill="rgba(69,216,255,0.1)" stroke="#45d8ff" />
           <text x="180" y="146" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="700">{pick(lang, details[0], details[1])}</text>
@@ -285,7 +285,7 @@ export const BarbarossaFrederickLab: React.FC<Props> = ({ lang }) => {
         <div className="cl-row">
           <button type="button" className={`cl-btn ${stance === 'divided' ? 'primary' : ''}`} onClick={() => setStance('divided')}>{pick(lang, 'Divided Cities', 'Città Divise')}</button>
           <button type="button" className={`cl-btn ${stance === 'league' ? 'primary' : ''}`} onClick={() => setStance('league')}>{pick(lang, '1176 Legnano', 'Legnano 1176')}</button>
-          <button type="button" className={`cl-btn ${stance === 'frederick2' ? 'primary' : ''}`} onClick={() => setStance('frederick2')}>Federico II</button>
+          <button type="button" className={`cl-btn ${stance === 'frederick2' ? 'primary' : ''}`} onClick={() => setStance('frederick2')}>{pick(lang, 'Frederick II', 'Federico II')}</button>
         </div>
         <Readout label={pick(lang, 'Historical Shift', 'Effetto Storico')} value={pick(lang, note[0], note[1])} />
         <Analogy
@@ -311,7 +311,7 @@ export const CrisisQuarantineLab: React.FC<Props> = ({ lang }) => {
             ⛵ {pick(lang, `Ship Isolation: ${quarantineDays} days`, `Isolamento Nave: ${quarantineDays} giorni`)}
           </text>
           <text x="180" y="78" textAnchor="middle" fill="#ffffff" fontSize="11">
-            {safePort ? pick(lang, 'QUARANTINE MET ("Quaranta giorni") · Harbor Protected ✓', 'QUARANTENA RISPETTATA ("40 giorni") · Porto Protetto ✓') : pick(lang, 'Too brief! Infected fleas & rats slip ashore ✕', 'Troppo breve! Il contagio sbarca in città ✕')}
+            {safePort ? pick(lang, 'QUARANTINE MET (40 days) · Harbor Protected ✓', 'QUARANTENA RISPETTATA ("40 giorni") · Porto Protetto ✓') : pick(lang, 'Too brief! Infected fleas & rats slip ashore ✕', 'Troppo breve! Il contagio sbarca in città ✕')}
           </text>
           <rect x="20" y="112" width="320" height="58" rx="10" fill="rgba(255,209,102,0.1)" stroke="#ffd166" />
           <text x="180" y="146" textAnchor="middle" fill="#ffd166" fontSize="11" fontWeight="700">
@@ -457,7 +457,7 @@ export const GalileoParliamentLab: React.FC<Props> = ({ lang }) => {
       <div className={`cl-visual ${orbit ? '' : 'chem-paused'}`}>
         <svg viewBox="0 0 360 190" role="img" aria-label={pick(lang, 'Galileo moons and Parliament vs Absolutism', 'Lune di Giove e Parlamento vs Assolutismo')}>
           <circle cx="95" cy="82" r="24" fill="#ffd166" />
-          <text x="95" y="86" textAnchor="middle" fill="#0f172a" fontSize="10" fontWeight="800">Jupiter</text>
+          <text x="95" y="86" textAnchor="middle" fill="#0f172a" fontSize="10" fontWeight="800">{pick(lang, 'Jupiter', 'Giove')}</text>
           {[36, 48].map((r, i) => (
             <circle key={i} cx={95 + r} cy={82 - i * 16} r="5" fill="#45d8ff" className="chem-anim-float" />
           ))}

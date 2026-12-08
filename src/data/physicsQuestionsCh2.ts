@@ -20,7 +20,7 @@ export const CH2_QUESTIONS: TaggedQuestion[] = [
       ['The percentage error guaranteed by the manufacturer', 'L\'errore percentuale garantito dal costruttore']
     ],
     why: [
-      'Sensitivity (or resolution) is the smallest change in the measured quantity that produces an observable response. The maximum measurable value is called the range (or full scale / portata).',
+      'Sensitivity (or resolution) is the smallest change in the measured quantity that produces an observable response. The maximum measurable value is called the range (or full scale).',
       'La sensibilità è la minima differenza della grandezza misurata che lo strumento può apprezzare. Il massimo valore misurabile si chiama invece portata.'
     ]
   },
@@ -401,7 +401,7 @@ export const CH2_QUESTIONS: TaggedQuestion[] = [
     chapterTitle: ['Measurement & Data', 'Misure e rappresentazioni'],
     missionTitle: ['Calibration and Scale Reading', 'Portata e scala dello strumento'],
     q: [
-      'A ruler has millimeter marks (sensitivity = 1 mm) and a length of 30 cm. What are its sensitivity and range (portata)?',
+      'A ruler has millimeter marks (sensitivity = 1 mm) and a length of 30 cm. What are its sensitivity and range?',
       'Un righello ha tacche millimetriche e una lunghezza di 30 cm. Quali sono la sua sensibilità e la sua portata?'
     ],
     a: [
@@ -411,7 +411,7 @@ export const CH2_QUESTIONS: TaggedQuestion[] = [
       ['Sensitivity: 1 cm; Range: 30 cm', 'Sensibilità: 1 cm; Portata: 30 cm']
     ],
     why: [
-      'Sensitivity is the smallest division (1 mm = 0.1 cm), while range (portata) is the maximum measurable length (30 cm).',
+      'Sensitivity is the smallest division (1 mm = 0.1 cm), while range is the maximum measurable length (30 cm).',
       'La sensibilità è la minima divisione della scala (1 mm), mentre la portata è il massimo valore misurabile senza spostare lo strumento (30 cm).'
     ]
   },

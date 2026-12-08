@@ -51,7 +51,7 @@ export const GRADE5_MATH_FRACTIONS_MISSIONS: Mission[] = [
         '<p>✖️ Per ottenere una frazione equivalente <b>moltiplica o dividi numeratore e denominatore per lo stesso numero</b> (ancora la proprietà invariantiva!): 3/5 → (3 × 4)/(5 × 4) = 12/20.</p>'
       ],
       [
-        '<p>✂️ <b>Simplifying</b>: divide both terms by a common divisor until it is no longer possible. 18/24 → ÷ 2 → 9/12 → ÷ 3 → <b>3/4</b>. A fraction that cannot be simplified further is in its <b>lowest terms</b> (ridotta ai minimi termini).</p>',
+        '<p>✂️ <b>Simplifying</b>: divide both terms by a common divisor until it is no longer possible. 18/24 → ÷ 2 → 9/12 → ÷ 3 → <b>3/4</b>. A fraction that cannot be simplified further is in its <b>lowest terms</b>.</p>',
         '<p>✂️ <b>Semplificare</b>: dividi entrambi i termini per un divisore comune finché non è più possibile. 18/24 → : 2 → 9/12 → : 3 → <b>3/4</b>. Una frazione che non si può più semplificare è <b>ridotta ai minimi termini</b>.</p>'
       ]
     ],
@@ -209,7 +209,7 @@ export const GRADE5_MATH_FRACTIONS_MISSIONS: Mission[] = [
         '<p>👛 Gestire il denaro significa fare progetti: un <b>bilancio</b> confronta i soldi che hai (entrate) con quelli che pensi di spendere (uscite). Se le uscite sono minori delle entrate puoi <b>risparmiare</b>. Risparmiando 2 € alla settimana per un anno (52 settimane) metti da parte 104 €.</p>'
       ],
       [
-        '<p>🏷️ A <b>discount</b> (sconto) is usually a percentage of the original price. A jacket costs €50 with a 20% discount: discount = 50 ÷ 100 × 20 = €10; <b>discounted price</b> = 50 − 10 = <b>€40</b>.</p>',
+        '<p>🏷️ A <b>discount</b> is usually a percentage of the original price. A jacket costs €50 with a 20% discount: discount = 50 ÷ 100 × 20 = €10; <b>discounted price</b> = 50 − 10 = <b>€40</b>.</p>',
         '<p>🏷️ Lo <b>sconto</b> è di solito una percentuale del prezzo iniziale. Una giacca costa 50 € con lo sconto del 20%: sconto = 50 : 100 × 20 = 10 €; <b>prezzo scontato</b> = 50 − 10 = <b>40 €</b>.</p>'
       ],
       [

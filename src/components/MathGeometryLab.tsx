@@ -57,7 +57,7 @@ export const MathGeometryLab: React.FC<Props> = ({ missionId, lang }) => {
     result = `${label("Mean","Media")} ${mean.toFixed(1)} · ${label("Median","Mediana")} ${median} · ${label("Mode","Moda")} ${mode}`;
   }
   return <section className="math-lab" aria-label={label('Interactive geometry and statistics model','Modello interattivo di geometria e statistica')}>
-    <header className="ml-heading"><span className="ml-kicker">GEOMETRY LAB · LABORATORIO DI GEOMETRIA</span><h3>{heading}</h3><p>{label('Change a value and observe how the diagram and calculation respond.','Modifica un valore e osserva come cambiano il diagramma e il calcolo.')}</p></header>
+    <header className="ml-heading"><span className="ml-kicker">{label('GEOMETRY LAB','LABORATORIO DI GEOMETRIA')}</span><h3>{heading}</h3><p>{label('Change a value and observe how the diagram and calculation respond.','Modifica un valore e osserva come cambiano il diagramma e il calcolo.')}</p></header>
     <div className="ml-grid"><div className="ml-stage">{graphic}<div className="ml-result"><small>{label('Result','Risultato')}</small><strong>{result}</strong></div></div>
     <div className="ml-controls">
       {missionId === 'm7m1' && control('Angle in degrees','Angolo in gradi',angle,0,180,setAngle)}

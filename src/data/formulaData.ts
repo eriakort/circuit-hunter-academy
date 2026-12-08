@@ -17,7 +17,8 @@ import {
 
 export interface FormulaRule {
   name: BilingualText;
-  math: string;
+  /** Plain string for language-neutral notation; [English, Italian] when it contains words. */
+  math: BilingualText;
   desc: BilingualText;
 }
 
@@ -33,7 +34,8 @@ export interface FormulaCard {
   topicId: string;
   category: string; // backwards compatibility
   title: BilingualText;
-  formula: string;
+  /** Plain string for language-neutral notation; [English, Italian] when it contains words. */
+  formula: BilingualText;
   rules?: FormulaRule[];
   example: BilingualText;
   trap?: BilingualText;
@@ -227,7 +229,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'powers',
     category: 'powers',
     title: ['Signs with Powers and Parentheses', 'Segni nelle potenze e parentesi'],
-    formula: '(−a)ⁿ: even n → +aⁿ, odd n → −aⁿ  ·  −aⁿ = −(aⁿ)',
+    formula: ['(−a)ⁿ: even n → +aⁿ, odd n → −aⁿ  ·  −aⁿ = −(aⁿ)', '(−a)ⁿ: n pari → +aⁿ, n dispari → −aⁿ  ·  −aⁿ = −(aⁿ)'],
     rules: [
       {
         name: ['Even power with brackets', 'Esponente pari con parentesi'],
@@ -261,16 +263,16 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'powers',
     category: 'powers',
     title: ['HCF & LCM Recipe (M.C.D. & m.c.m.)', 'Regola del M.C.D. e del m.c.m.'],
-    formula: 'HCF (M.C.D.) = common factors with min exponent  ·  LCM (m.c.m.) = all factors with max exponent',
+    formula: ['GCF = common factors with lowest exponent  ·  LCM = all factors with highest exponent', 'M.C.D. = fattori comuni con esponente minimo  ·  m.c.m. = tutti i fattori con esponente massimo'],
     rules: [
       {
         name: ['HCF / GCD (M.C.D.)', 'M.C.D.'],
-        math: 'Factors: ONLY common · Exp: MINIMUM',
+        math: ['Factors: ONLY common · Exp: MINIMUM', 'Fattori: SOLO comuni · Esponente: MINIMO'],
         desc: ['Product of only common prime factors with lowest exponent.', 'Fattori primi SOLO comuni, presi con il MINIMO esponente.']
       },
       {
         name: ['LCM (m.c.m.)', 'm.c.m.'],
-        math: 'Factors: ALL (common & not) · Exp: MAXIMUM',
+        math: ['Factors: ALL (common & not) · Exp: MAXIMUM', 'Fattori: TUTTI (comuni e non comuni) · Esponente: MASSIMO'],
         desc: ['Product of all prime factors with highest exponent.', 'TUTTI i fattori primi (comuni e non comuni), con il MASSIMO esponente.']
       },
       {
@@ -306,7 +308,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Expansion / Common Denominator', 'Riduzione a denominatore comune'],
-        math: 'Multiply both by k to match m.c.m. of denominators.',
+        math: ['Multiply both by k to match the LCM of the denominators.', 'Moltiplica entrambi per k per ottenere il m.c.m. dei denominatori.'],
         desc: ['Multiply top and bottom by same factor to prepare for sum.', 'Moltiplica entrambi per lo stesso fattore per poter sommare.']
       }
     ],
@@ -326,7 +328,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'fractions',
     category: 'fractions',
     title: ['Generating Fractions of Decimals', 'Frazioni generatrici di numeri decimali'],
-    formula: 'Finite: a / 10ⁿ  ·  Simple Periodic: p / 9...9  ·  Mixed: (ap − a) / 9...90...0',
+    formula: ['Finite: a / 10ⁿ  ·  Simple Periodic: p / 9...9  ·  Mixed: (ap − a) / 9...90...0', 'Limitato: a / 10ⁿ  ·  Periodico semplice: p / 9...9  ·  Periodico misto: (ap − a) / 9...90...0'],
     rules: [
       {
         name: ['Terminating (finite) decimal', 'Decimale limitato'],
@@ -335,12 +337,12 @@ export const FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Simple repeating decimal', 'Periodico semplice'],
-        math: '0.(p) = p / (as many 9s as period digits)',
+        math: ['0.(p) = p / (as many 9s as period digits)', '0,(p) = p / (tanti 9 quante sono le cifre del periodo)'],
         desc: ['Denominator has only 9s (one 9 per repeating digit).', 'Al denominatore tanti 9 quante sono le cifre del periodo.']
       },
       {
         name: ['Mixed repeating decimal', 'Periodico misto'],
-        math: 'c.a(p) = (cap − ca) / (9s for period, 0s for antiperiod)',
+        math: ['c.a(p) = (cap − ca) / (9s for period, 0s for antiperiod)', 'c,a(p) = (cap − ca) / (tanti 9 quante le cifre del periodo, tanti 0 quante quelle dell’antiperiodo)'],
         desc: ['Entire number minus non-periodic part, divided by 9s then 0s.', 'Tutto il numero senza virgola meno la parte prima del periodo, fratto 9 e 0.']
       }
     ],
@@ -363,7 +365,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     rules: [
       {
         name: ['Fundamental property', 'Proprietà fondamentale'],
-        math: 'Extreme · Extreme = Mean · Mean (a · d = b · c)',
+        math: ['Extreme · Extreme = Mean · Mean (a · d = b · c)', 'Estremo · Estremo = Medio · Medio (a · d = b · c)'],
         desc: ['Product of extremes equals product of means.', 'Il prodotto degli estremi è uguale al prodotto dei medi.']
       },
       {
@@ -398,12 +400,12 @@ export const FORMULA_CARDS: FormulaCard[] = [
     rules: [
       {
         name: ['Concordant term', 'Termine concorde'],
-        math: 'A keeps sign in both factors → A²',
+        math: ['A keeps sign in both factors → A²', 'A mantiene il segno in entrambi i fattori → A²'],
         desc: ['The term whose sign is identical in both parentheses.', 'Il termine che ha lo stesso segno in entrambe le parentesi.']
       },
       {
         name: ['Discordant term', 'Termine discorde'],
-        math: 'B changes sign → −B²',
+        math: ['B changes sign → −B²', 'B cambia segno → −B²'],
         desc: ['The term whose sign flips between parentheses.', 'Il termine che cambia segno tra le due parentesi.']
       }
     ],
@@ -427,17 +429,17 @@ export const FORMULA_CARDS: FormulaCard[] = [
     rules: [
       {
         name: ['First square', 'Primo quadrato'],
-        math: 'A² (always positive)',
+        math: ['A² (always positive)', 'A² (sempre positivo)'],
         desc: ['Square of the first term.', 'Quadrato del primo termine (sempre positivo).']
       },
       {
         name: ['Double product', 'Doppio prodotto'],
-        math: '2 · A · B (with sign of A · B)',
+        math: ['2 · A · B (with sign of A · B)', '2 · A · B (con il segno di A · B)'],
         desc: ['Twice the product of first and second term.', 'Il doppio del prodotto tra primo e secondo termine.']
       },
       {
         name: ['Second square', 'Secondo quadrato'],
-        math: 'B² (always positive)',
+        math: ['B² (always positive)', 'B² (sempre positivo)'],
         desc: ['Square of the second term.', 'Quadrato del secondo termine (sempre positivo).']
       }
     ],
@@ -485,7 +487,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'algebra',
     category: 'algebra',
     title: ['Factoring Decision Flowchart', 'Albero decisionale di scomposizione'],
-    formula: '1. Total Common Factor → 2. Count terms (2, 3, 4) → 3. Apply pattern',
+    formula: ['1. Total Common Factor → 2. Count terms (2, 3, 4) → 3. Apply pattern', '1. Raccoglimento totale → 2. Conta i termini (2, 3, 4) → 3. Applica lo schema'],
     rules: [
       {
         name: ['Step 1: Total common factor', 'Passo 1: Raccoglimento totale'],
@@ -504,7 +506,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Step 2C: Quadrinomial (4 terms)', 'Passo 2C: Quadrinomio (4 termini)'],
-        math: 'Partial grouping: a(x+y)+b(x+y)=(a+b)(x+y)  ·  Cube',
+        math: ['Partial grouping: a(x+y)+b(x+y)=(a+b)(x+y)  ·  Cube', 'Raccoglimento parziale: a(x+y)+b(x+y)=(a+b)(x+y)  ·  Cubo'],
         desc: ['Partial grouping into pairs or cube of a binomial.', 'Raccoglimento a fattor comune parziale a coppie o cubo di binomio.']
       }
     ],
@@ -539,7 +541,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Second principle: Division/Clear denominators', '2° principio: Eliminazione denominatori'],
-        math: 'Multiply all terms by m.c.m. of denominators (k ≠ 0)',
+        math: ['Multiply all terms by the LCM of the denominators (k ≠ 0)', 'Moltiplica tutti i termini per il m.c.m. dei denominatori (k ≠ 0)'],
         desc: ['Clears all fractions simultaneously across both sides.', 'Elimina tutte le frazioni moltiplicando ogni termine per il m.c.m.']
       }
     ],
@@ -559,7 +561,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'equations',
     category: 'equations',
     title: ['Classification of ax = b', 'Classificazione della forma normale ax = b'],
-    formula: 'a ≠ 0 → Determined (x = b/a) · 0x = 0 → Indeterminate (ℝ) · 0x = b → Impossible (∅)',
+    formula: ['a ≠ 0 → Determined (x = b/a) · 0x = 0 → Indeterminate (ℝ) · 0x = b → Impossible (∅)', 'a ≠ 0 → Determinata (x = b/a) · 0x = 0 → Indeterminata (ℝ) · 0x = b → Impossibile (∅)'],
     rules: [
       {
         name: ['Determined (Determinata)', 'Determinata'],
@@ -592,7 +594,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'equations',
     category: 'equations',
     title: ['THE GOLDEN RULE OF INEQUALITIES', 'LA REGOLA D\'ORO DELLE DISEQUAZIONI'],
-    formula: 'Multiply or divide by a NEGATIVE number → FLIP THE SIGN (< becomes >, ≤ becomes ≥)',
+    formula: ['Multiply or divide by a NEGATIVE number → FLIP THE SIGN (< becomes >, ≤ becomes ≥)', 'Moltiplichi o dividi per un numero NEGATIVO → CAMBIA IL VERSO (< diventa >, ≤ diventa ≥)'],
     rules: [
       {
         name: ['Multiply/divide by positive', 'Moltiplicare per un positivo'],
@@ -642,7 +644,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Power Set cardinality', 'Numero di sottoinsiemi'],
-        math: '|P(A)| = 2ⁿ (where n = |A|)',
+        math: ['|P(A)| = 2ⁿ (where n = |A|)', '|P(A)| = 2ⁿ (dove n = |A|)'],
         desc: ['A set with n elements has 2ⁿ subsets including empty set ∅ and itself.', 'Un insieme di n elementi ha 2ⁿ sottoinsiemi compresi l\'insieme vuoto ∅ e l\'insieme stesso.']
       }
     ],
@@ -661,21 +663,21 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'sets',
     category: 'algebra',
     title: ['Formal Logic Truth Tables', 'Tavole di Verità e Connettivi Logici'],
-    formula: 'P ∧ Q (AND)  ·  P ∨ Q (OR)  ·  ¬P (NOT)  ·  P ⇒ Q (Implication)',
+    formula: ['P ∧ Q (AND)  ·  P ∨ Q (OR)  ·  ¬P (NOT)  ·  P ⇒ Q (Implication)', 'P ∧ Q (E)  ·  P ∨ Q (O)  ·  ¬P (NON)  ·  P ⇒ Q (Implicazione)'],
     rules: [
       {
         name: ['Conjunction (AND)', 'Congiunzione (AND / ∧)'],
-        math: 'P ∧ Q is TRUE only if BOTH are True.',
+        math: ['P ∧ Q is TRUE only if BOTH are True.', 'P ∧ Q è VERA solo se ENTRAMBE sono vere.'],
         desc: ['True only when both statements are true.', 'Vera solo quando entrambe le proposizioni sono contemporaneamente vere.']
       },
       {
         name: ['Disjunction (OR)', 'Disgiunzione inclusiva (OR / ∨)'],
-        math: 'P ∨ Q is TRUE if AT LEAST ONE is True.',
+        math: ['P ∨ Q is TRUE if AT LEAST ONE is True.', 'P ∨ Q è VERA se ALMENO UNA è vera.'],
         desc: ['True when at least one of the two statements is true.', 'Vera se almeno una delle due proposizioni è vera.']
       },
       {
         name: ['Material Implication', 'Implicazione materiale (⇒)'],
-        math: 'P ⇒ Q is FALSE only if P is True and Q is False.',
+        math: ['P ⇒ Q is FALSE only if P is True and Q is False.', 'P ⇒ Q è FALSA solo se P è vera e Q è falsa.'],
         desc: ['False only when true premise leads to false conclusion.', 'Falsa unicamente quando la premessa è vera e la conseguenza è falsa.']
       }
     ],
@@ -737,7 +739,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Absolute uncertainty', 'Incertezza / Errore assoluto'],
-        math: 'eₐ = (x_max − x_min) / 2  (or instrument sensitivity)',
+        math: ['eₐ = (x_max − x_min) / 2  (or instrument sensitivity)', 'eₐ = (x_max − x_min) / 2  (oppure la sensibilità dello strumento)'],
         desc: ['Half the spread of measurement values.', 'Semidispersione massima o sensibilità dello strumento.']
       },
       {
@@ -791,11 +793,11 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'forces-elasticity',
     category: 'physics',
     title: ['Vectors & Force Composition', 'Vettori e Composizione delle Forze'],
-    formula: 'R⃗ = F⃗₁ + F⃗₂  ·  R = √(F₁² + F₂²) (perpendicular)  ·  F_x = F·cosθ, F_y = F·sinθ',
+    formula: ['R⃗ = F⃗₁ + F⃗₂  ·  R = √(F₁² + F₂²) (perpendicular)  ·  F_x = F·cosθ, F_y = F·sinθ', 'R⃗ = F⃗₁ + F⃗₂  ·  R = √(F₁² + F₂²) (forze perpendicolari)  ·  F_x = F·cosθ, F_y = F·sinθ'],
     rules: [
       {
         name: ['Parallelogram rule', 'Regola del parallelogramma'],
-        math: 'Diagonal of the parallelogram formed by F₁ and F₂.',
+        math: ['Diagonal of the parallelogram formed by F₁ and F₂.', 'Diagonale del parallelogramma formato da F₁ e F₂.'],
         desc: ['Vector addition depends on both magnitude and direction.', 'La somma vettoriale tiene conto sia del modulo che della direzione.']
       },
       {
@@ -821,16 +823,16 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'equilibrium-levers',
     category: 'physics',
     title: ['Torque & Moment of a Force', 'Momento di una Forza e Rotazione'],
-    formula: 'M = F · b  [N·m]  ·  Equilibrium: ΣF = 0 and ΣM = 0',
+    formula: ['M = F · b  [N·m]  ·  Equilibrium: ΣF = 0 and ΣM = 0', 'M = F · b  [N·m]  ·  Equilibrio: ΣF = 0 e ΣM = 0'],
     rules: [
       {
         name: ['Moment of a force', 'Momento della forza'],
-        math: 'M = F · b  (b = lever arm perpendicular to line of action)',
+        math: ['M = F · b  (b = lever arm perpendicular to line of action)', 'M = F · b  (b = braccio, perpendicolare alla retta d’azione)'],
         desc: ['Tendency of a force to rotate a body around a pivot.', 'Capacità di una forza di provocare la rotazione attorno a un perno.']
       },
       {
         name: ['Lever arm (Braccio)', 'Braccio della forza'],
-        math: 'Perpendicular distance from the pivot to the line of action.',
+        math: ['Perpendicular distance from the pivot to the line of action.', 'Distanza perpendicolare dal fulcro alla retta d’azione.'],
         desc: ['Distance measured at 90° from the rotation axis.', 'Distanza perpendicolare tra il punto di rotazione e la retta d\'azione.']
       }
     ],
@@ -849,7 +851,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'equilibrium-levers',
     category: 'physics',
     title: ['Fundamental Law of Levers', 'Legge Fondamentale delle Leve'],
-    formula: 'F_m · b_m = F_r · b_r   (Motive Force · Arm = Resisting Force · Arm)',
+    formula: ['F_m · b_m = F_r · b_r   (Motive Force · Arm = Resisting Force · Arm)', 'F_m · b_m = F_r · b_r   (Forza motrice · Braccio = Forza resistente · Braccio)'],
     rules: [
       {
         name: ['Equilibrium condition', 'Condizione di equilibrio'],
@@ -858,17 +860,17 @@ export const FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['1st class lever (Interfissa)', 'Leva di 1° genere'],
-        math: 'Pivot in the center (e.g. scissors, crowbar)',
+        math: ['Pivot in the center (e.g. scissors, crowbar)', 'Fulcro al centro (es. forbici, piede di porco)'],
         desc: ['Can be favorable, unfavorable, or neutral depending on arms.', 'Può essere vantaggiosa, svantaggiosa o indifferente.']
       },
       {
         name: ['2nd class lever (Interresistente)', 'Leva di 2° genere'],
-        math: 'Resistance in the middle (e.g. wheelbarrow, nutcracker)',
+        math: ['Resistance in the middle (e.g. wheelbarrow, nutcracker)', 'Resistenza al centro (es. carriola, schiaccianoci)'],
         desc: ['ALWAYS favorable (b_m > b_r, so F_m < F_r).', 'SEMPRE vantaggiosa (il braccio motore è sempre maggiore di quello resistente).']
       },
       {
         name: ['3rd class lever (Interpotente)', 'Leva di 3° genere'],
-        math: 'Motive force in the middle (e.g. tongs, forearm)',
+        math: ['Motive force in the middle (e.g. tongs, forearm)', 'Forza motrice al centro (es. pinzette, avambraccio)'],
         desc: ['ALWAYS unfavorable in force (requires F_m > F_r), but gains speed.', 'SEMPRE svantaggiosa per la forza (richiede F_m > F_r), ma vantaggiosa per ampiezza.']
       }
     ],
@@ -893,7 +895,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     rules: [
       {
         name: ['Pressure definition', 'Definizione di pressione'],
-        math: 'p = F_perp / A  [1 Pa = 1 N/m²]',
+        math: ['p = F_perp / A  [1 Pa = 1 N/m²]', 'p = F_perp / A  [1 Pa = 1 N/m²]'],
         desc: ['Perpendicular force spread over contact area A.', 'Rapporto tra la forza perpendicolare e la superficie A.']
       },
       {
@@ -917,16 +919,16 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'fluids-pressure',
     category: 'physics',
     title: ['Archimedes\' Principle of Buoyancy', 'Principio di Archimede e Galleggiamento'],
-    formula: 'F_A = ρ_fluid · g · V_submerged  ·  Floating: ρ_body < ρ_fluid',
+    formula: ['F_A = ρ_fluid · g · V_submerged  ·  Floating: ρ_body < ρ_fluid', 'F_A = ρ_fluido · g · V_immerso  ·  Galleggia se: ρ_corpo < ρ_fluido'],
     rules: [
       {
         name: ['Buoyant force', 'Spinta di Archimede'],
-        math: 'F_A = ρ_fluid · g · V_imm',
+        math: ['F_A = ρ_fluid · g · V_submerged', 'F_A = ρ_fluido · g · V_immerso'],
         desc: ['Upward force equal to weight of displaced fluid volume.', 'Spinta verso l\'alto pari al peso del volume di fluido spostato.']
       },
       {
         name: ['Floating condition', 'Condizione di galleggiamento'],
-        math: 'ρ_body < ρ_fluid → floats; ρ_body > ρ_fluid → sinks',
+        math: ['ρ_body < ρ_fluid → floats; ρ_body > ρ_fluid → sinks', 'ρ_corpo < ρ_fluido → galleggia; ρ_corpo > ρ_fluido → affonda'],
         desc: ['Average density determines whether object floats or sinks.', 'È la densità media dell\'oggetto a determinare se galleggia o affonda.']
       }
     ],
@@ -956,12 +958,12 @@ export const FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Dynamic friction', 'Attrito radente dinamico'],
-        math: 'F_d = μ_d · F_⊥  (with μ_d < μ_s)',
+        math: ['F_d = μ_d · F_⊥  (with μ_d < μ_s)', 'F_d = μ_d · F_⊥  (con μ_d < μ_s)'],
         desc: ['Opposes motion while sliding. Always lower than static friction.', 'Si oppone al moto durante lo scivolamento. Sempre minore dell\'attrito statico.']
       },
       {
         name: ['Mechanical work', 'Lavoro meccanico'],
-        math: 'L = F · s  [Joule = N·m] (when F and s are parallel)',
+        math: ['L = F · s  [Joule = N·m] (when F and s are parallel)', 'L = F · s  [Joule = N·m] (quando F e s sono paralleli)'],
         desc: ['Energy transferred by force moving along distance s.', 'Energia trasferita da una forza che sposta un corpo per una distanza s.']
       }
     ],
@@ -986,7 +988,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'binary-encoding',
     category: 'powers',
     title: ['Binary Positional Encoding & Bit Capacity', 'Codifica Binaria Posizionale e Capacità di Bit'],
-    formula: 'N = Σ (bᵢ · 2ⁱ)  ·  With n bits: 2ⁿ distinct states (0 to 2ⁿ − 1)',
+    formula: ['N = Σ (bᵢ · 2ⁱ)  ·  With n bits: 2ⁿ distinct states (0 to 2ⁿ − 1)', 'N = Σ (bᵢ · 2ⁱ)  ·  Con n bit: 2ⁿ stati diversi (da 0 a 2ⁿ − 1)'],
     rules: [
       {
         name: ['Positional powers of 2', 'Pesi posizionali delle potenze di 2'],
@@ -995,7 +997,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
       },
       {
         name: ['Capacity rule (Shannon)', 'Regola della capacità'],
-        math: 'N = 2ⁿ combinations',
+        math: ['N = 2ⁿ combinations', 'N = 2ⁿ combinazioni'],
         desc: ['n bits can represent exactly 2ⁿ distinct numerical values.', 'n bit permettono di rappresentare esattamente 2ⁿ valori distinti.']
       }
     ],
@@ -1014,16 +1016,16 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'binary-encoding',
     category: 'powers',
     title: ['Data Units & Memory Hierarchies', 'Unità di Misura dei Dati e Prefissi'],
-    formula: '1 Byte = 8 bits  ·  1 KiB = 1024 B (2¹⁰)  ·  1 MiB = 1024 KiB (2²⁰)  ·  1 GiB = 2³⁰ B',
+    formula: ['1 Byte = 8 bits  ·  1 KiB = 1024 B (2¹⁰)  ·  1 MiB = 1024 KiB (2²⁰)  ·  1 GiB = 2³⁰ B', '1 Byte = 8 bit  ·  1 KiB = 1024 B (2¹⁰)  ·  1 MiB = 1024 KiB (2²⁰)  ·  1 GiB = 2³⁰ B'],
     rules: [
       {
         name: ['Bit vs Byte', 'Bit contro Byte'],
-        math: '1 Byte (B) = 8 bits (b)',
+        math: ['1 Byte (B) = 8 bits (b)', '1 Byte (B) = 8 bit (b)'],
         desc: ['Byte is capital B, bit is lowercase b.', 'Byte si indica con B maiuscola, bit con b minuscola.']
       },
       {
         name: ['Binary multiples (IEC)', 'Multipli binari (base 2)'],
-        math: '1 KiB = 1024 Bytes = 2¹⁰ B',
+        math: ['1 KiB = 1024 Bytes = 2¹⁰ B', '1 KiB = 1024 Byte = 2¹⁰ B'],
         desc: ['In computer RAM, multipliers are powers of 2 (1024, not 1000).', 'Nella memoria RAM i moltiplicatori sono potenze di 2 (1024, non 1000).']
       }
     ],
@@ -1044,7 +1046,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'boolean-logic',
     category: 'algebra',
     title: ['Boolean Algebra & De Morgan\'s Laws', 'Algebra Booleana e Leggi di De Morgan'],
-    formula: 'NOT(A AND B) = NOT A OR NOT B   ·   NOT(A OR B) = NOT A AND NOT B',
+    formula: ['NOT(A AND B) = NOT A OR NOT B   ·   NOT(A OR B) = NOT A AND NOT B', 'NOT(A AND B) = NOT A OR NOT B   ·   NOT(A OR B) = NOT A AND NOT B'],
     rules: [
       {
         name: ['First De Morgan Law', 'Prima legge di De Morgan'],
@@ -1114,16 +1116,16 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'networking',
     category: 'fractions',
     title: ['Data Transfer Rate & Download Time', 'Velocità di Trasferimento Dati e Download'],
-    formula: 'Time (s) = Data Size (bits) / Bandwidth (bps)   ·   Data = Bandwidth · Time',
+    formula: ['Time (s) = Data Size (bits) / Bandwidth (bps)   ·   Data = Bandwidth · Time', 'Tempo (s) = Dimensione dei dati (bit) / Larghezza di banda (bps)   ·   Dati = Larghezza di banda · Tempo'],
     rules: [
       {
         name: ['Transfer time equation', 'Formula del tempo di trasmissione'],
-        math: 'T = (Size_Bytes · 8) / Bandwidth_bps',
+        math: ['T = (Size_Bytes · 8) / Bandwidth_bps', 'T = (Dimensione_Byte · 8) / Banda_bps'],
         desc: ['File size in bytes MUST be converted to bits before dividing.', 'I Byte del file vanno moltiplicati per 8 (bit) prima di dividere per i bps.']
       },
       {
         name: ['Throughput vs Latency', 'Throughput contro Latenza'],
-        math: 'Latency = round-trip ping time (ms)',
+        math: ['Latency = round-trip ping time (ms)', 'Latenza = tempo di andata e ritorno del ping (ms)'],
         desc: ['Throughput is width of pipe (bps); latency is delay of arrival (ms).', 'La larghezza di banda è la capienza del canale; la latenza è il tempo di reazione.']
       }
     ],
@@ -1148,16 +1150,16 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'matter-energy',
     category: 'physics',
     title: ['States of Matter & Changes of State', 'Stati della Materia e Passaggi di Stato'],
-    formula: 'Solid (0°C) ⇄ Liquid (100°C) ⇄ Gas   ·   Heat transfers from hot to cold',
+    formula: ['Solid (0°C) ⇄ Liquid (100°C) ⇄ Gas   ·   Heat transfers from hot to cold', 'Solido (0 °C) ⇄ Liquido (100 °C) ⇄ Gas   ·   Il calore passa dal corpo caldo a quello freddo'],
     rules: [
       {
         name: ['Three aggregate states', 'I tre stati di aggregazione'],
-        math: 'Solid (fixed shape/volume) · Liquid (fixed volume) · Gas (expands)',
+        math: ['Solid (fixed shape/volume) · Liquid (fixed volume) · Gas (expands)', 'Solido (forma e volume propri) · Liquido (volume proprio) · Gas (si espande)'],
         desc: ['Molecular bonds become looser as thermal energy increases.', 'I legami tra molecole si allentano all\'aumentare dell\'energia termica.']
       },
       {
         name: ['Phase changes for pure water', 'Passaggi di stato dell\'acqua'],
-        math: 'Fusion = 0°C  ·  Boiling / Vaporization = 100°C',
+        math: ['Fusion = 0°C  ·  Boiling / Vaporization = 100°C', 'Fusione = 0 °C  ·  Ebollizione / Vaporizzazione = 100 °C'],
         desc: ['Temperature remains constant during phase transition.', 'La temperatura rimane costante durante il passaggio di stato.']
       }
     ],
@@ -1182,7 +1184,7 @@ export const FORMULA_CARDS: FormulaCard[] = [
     rules: [
       {
         name: ['Speed definition', 'Formula della velocità'],
-        math: 'Speed = Distance / Time',
+        math: ['Speed = Distance / Time', 'Velocità = Distanza / Tempo'],
         desc: ['Distance traveled in one unit of time.', 'Spazio percorso nell\'unità di tempo.']
       },
       {
@@ -1208,16 +1210,16 @@ export const FORMULA_CARDS: FormulaCard[] = [
     topicId: 'photosynthesis-ecosystem',
     category: 'fractions',
     title: ['Chlorophyll Photosynthesis Formula', 'Formula della Fotosintesi Clorofilliana'],
-    formula: '6 CO₂ (Carbon Dioxide) + 6 H₂O (Water) + Sunlight  →  C₆H₁₂O₆ (Glucose) + 6 O₂ (Oxygen)',
+    formula: ['6 CO₂ (Carbon Dioxide) + 6 H₂O (Water) + Sunlight  →  C₆H₁₂O₆ (Glucose) + 6 O₂ (Oxygen)', '6 CO₂ (anidride carbonica) + 6 H₂O (acqua) + luce solare  →  C₆H₁₂O₆ (glucosio) + 6 O₂ (ossigeno)'],
     rules: [
       {
         name: ['Reactants (Input)', 'Sostanze di partenza'],
-        math: 'Water from roots + Carbon dioxide from air + Sunlight energy',
+        math: ['Water from roots + Carbon dioxide from air + Sunlight energy', 'Acqua dalle radici + anidride carbonica dall’aria + energia della luce solare'],
         desc: ['Absorbed by roots and stomata leaves.', 'Assorbite da radici e stomi delle foglie con la clorofilla.']
       },
       {
         name: ['Products (Output)', 'Sostanze prodotte'],
-        math: 'Glucose sugar (plant food) + Oxygen gas released',
+        math: ['Glucose sugar (plant food) + Oxygen gas released', 'Glucosio (cibo della pianta) + ossigeno liberato'],
         desc: ['Glucose feeds the plant; oxygen is released into atmosphere.', 'Il glucosio nutre la pianta; l\'ossigeno viene liberato nell\'aria.']
       }
     ],

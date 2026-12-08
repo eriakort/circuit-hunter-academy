@@ -428,7 +428,7 @@ export const BattleScreen: React.FC = () => {
           }}
         />
 
-        <div className="hpbar" aria-label="Demon health">
+        <div className="hpbar" aria-label={L(['Demon health', 'Salute del demone'], lang)}>
           {Array.from({ length: maxHp }).map((_, i) => (
             <i key={i} className={i < hp ? 'live' : ''} />
           ))}
@@ -436,7 +436,7 @@ export const BattleScreen: React.FC = () => {
       </div>
 
       <div className="player-band">
-        <div className="hearts" aria-label="Player spirit">
+        <div className="hearts" aria-label={L(['Player spirit', 'Spirito del giocatore'], lang)}>
           {[0, 1, 2].map(i => (
             <span
               key={i}

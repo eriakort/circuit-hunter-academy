@@ -23,16 +23,16 @@ export const GlobalizationChainLab: React.FC<Props> = ({ lang }) => {
       <div className="cl-visual">
         <svg viewBox="0 0 360 190" role="img" aria-label={pick(lang, 'Global value chain around Earth', 'Catena globale del valore')}>
           <circle cx="180" cy="84" r="52" fill="rgba(69,216,255,0.1)" stroke="#45d8ff" strokeWidth="2" />
-          <text x="180" y="76" textAnchor="middle" fill="#ffd166" fontSize="14" fontWeight="800">📱 Supply Chain</text>
-          <text x="180" y="100" textAnchor="middle" fill="#38ef7d" fontSize="10.5" fontWeight="700">{stage === 'glocal' ? '🧀 Glocal DOP' : '🚢 Intermodal Container'}</text>
+          <text x="180" y="76" textAnchor="middle" fill="#ffd166" fontSize="14" fontWeight="800">📱 {pick(lang, 'Supply Chain', 'Filiera globale')}</text>
+          <text x="180" y="100" textAnchor="middle" fill="#38ef7d" fontSize="10.5" fontWeight="700">{stage === 'glocal' ? pick(lang, '🧀 Glocal PDO', '🧀 DOP glocal') : pick(lang, '🚢 Intermodal Container', '🚢 Container intermodale')}</text>
           <rect x="20" y="144" width="320" height="34" rx="8" fill="rgba(56,239,125,0.12)" stroke="#38ef7d" />
           <text x="180" y="165" textAnchor="middle" fill="#ffffff" fontSize="10.5" fontWeight="700">{pick(lang, stageData[0], stageData[1])}</text>
         </svg>
       </div>
       <div className="cl-controls">
         <div className="cl-row">
-          <button type="button" className={`cl-btn ${stage === 'design' ? 'primary' : ''}`} onClick={() => setStage('design')}>1. USA</button>
-          <button type="button" className={`cl-btn ${stage === 'chips' ? 'primary' : ''}`} onClick={() => setStage('chips')}>2. Taiwan/Korea</button>
+          <button type="button" className={`cl-btn ${stage === 'design' ? 'primary' : ''}`} onClick={() => setStage('design')}>1. {pick(lang, 'USA', 'Stati Uniti')}</button>
+          <button type="button" className={`cl-btn ${stage === 'chips' ? 'primary' : ''}`} onClick={() => setStage('chips')}>2. {pick(lang, 'Taiwan/Korea', 'Taiwan/Corea')}</button>
           <button type="button" className={`cl-btn ${stage === 'assemble' ? 'primary' : ''}`} onClick={() => setStage('assemble')}>3. {pick(lang, 'Ship', 'Nave')}</button>
           <button type="button" className={`cl-btn ${stage === 'glocal' ? 'primary' : ''}`} onClick={() => setStage('glocal')}>4. Glocal <Flag country="IT" /></button>
         </div>
@@ -195,8 +195,8 @@ export const CircularAgendaLab: React.FC<Props> = ({ lang }) => {
           <circle cx="95" cy="76" r="38" fill="none" stroke={circular ? '#38ef7d' : '#ff6b8b'} strokeWidth="5" strokeDasharray={circular ? 'none' : '8 6'} />
           <text x="95" y="79" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="800">{circular ? '♻️ Circular' : '🗑️ Linear'}</text>
           <rect x="165" y="34" width="175" height="84" rx="10" fill="rgba(69,216,255,0.12)" stroke="#45d8ff" />
-          <text x="252" y="64" textAnchor="middle" fill="#ffd166" fontSize="13.5" fontWeight="800">⚡ {renewShare}% Clean Grid</text>
-          <text x="252" y="92" textAnchor="middle" fill="#38ef7d" fontSize="11">CO₂ Index: {emissionsIdx}</text>
+          <text x="252" y="64" textAnchor="middle" fill="#ffd166" fontSize="13.5" fontWeight="800">⚡ {renewShare}% {pick(lang, 'Clean Grid', 'Rete pulita')}</text>
+          <text x="252" y="92" textAnchor="middle" fill="#38ef7d" fontSize="11">{pick(lang, 'CO₂ Index', 'Indice CO₂')}: {emissionsIdx}</text>
           <text x="180" y="152" textAnchor="middle" fill="#45d8ff" fontSize="11" fontWeight="700">
             {pick(lang, '1904 Larderello Geothermal (Italy) + UN Agenda 2030 (17 SDGs)', '1904 Geotermia a Larderello (Italia) + Agenda 2030 ONU (17 Obiettivi)')}
           </text>
@@ -279,7 +279,7 @@ export const CarryingCapacityLab: React.FC<Props> = ({ lang }) => {
       </div>
       <div className="cl-controls">
         <Slider label={pick(lang, 'Daily visitors vs historic town capacity (100% = max)', 'Visitatori rispetto alla capacità sostenibile')} value={visitorsPct} min={40} max={160} step={15} unit="%" lang={lang} onChange={setVisitorsPct} />
-        <Readout label={pick(lang, 'Smart Policy', 'Soluzione Geografica')} value={pick(lang, 'Spread visitors by rail & bike into inland borghi & parks all year', 'Distribuire i flussi in treno e bici verso borghi e parchi tutto l’anno')} />
+        <Readout label={pick(lang, 'Smart Policy', 'Soluzione Geografica')} value={pick(lang, 'Spread visitors by rail & bike into inland villages & parks all year', 'Distribuire i flussi in treno e bici verso borghi e parchi tutto l’anno')} />
         <Analogy
           lang={lang}
           en="Just like an elevator has a weight limit, crowding 30M visitors onto Venice alone breaks daily life—while spreading slow trails revives rural towns!"
@@ -300,7 +300,7 @@ export const TentSmartCityLab: React.FC<Props> = ({ lang }) => {
       <div className="cl-visual">
         <svg viewBox="0 0 360 190" role="img" aria-label={pick(lang, 'TEN-T Alpine rail shift & urban tree cooling', 'Corridoi ferroviari TEN-T e verde urbano')}>
           <rect x="20" y="24" width="320" height="68" rx="10" fill="rgba(69,216,255,0.12)" stroke="#45d8ff" />
-          <text x="180" y="52" textAnchor="middle" fill="#ffd166" fontSize="13" fontWeight="800">🚆 TEN-T Brenner/Gotthard Base Rail: {freightOnRail}%</text>
+          <text x="180" y="52" textAnchor="middle" fill="#ffd166" fontSize="13" fontWeight="800">🚆 {pick(lang, 'TEN-T Brenner/Gotthard Base Rail', 'TEN-T Gallerie di base Brennero/Gottardo')}: {freightOnRail}%</text>
           <text x="180" y="74" textAnchor="middle" fill="#38ef7d" fontSize="11">-{co2Drop}% {pick(lang, 'Alpine Truck Emissions ✓', 'Emissioni TIR sulle Alpi ✓')}</text>
           <rect x="20" y="106" width="320" height="62" rx="10" fill={parkTrees ? 'rgba(56,239,125,0.14)' : 'rgba(255,107,139,0.14)'} stroke={parkTrees ? '#38ef7d' : '#ff6b8b'} />
           <text x="180" y="140" textAnchor="middle" fill="#ffffff" fontSize="11.5" fontWeight="700">
@@ -336,7 +336,7 @@ export const MoseHazardsLab: React.FC<Props> = ({ lang }) => {
           <text x="95" y="54" textAnchor="middle" fill="#ffd166" fontSize="12" fontWeight="800">{surface === 'forest' ? '🌲 Soil Sponge' : '🅿️ Paved Concrete'}</text>
           <text x="95" y="84" textAnchor="middle" fill="#ffffff" fontSize="10.5">{surface === 'forest' ? pick(lang, 'Soaks rain safely ✓', 'Assorbe pioggia ✓') : pick(lang, 'Flash flood slide! ✕', 'Piena improvvisa! ✕')}</text>
           <rect x="190" y="22" width="150" height="96" rx="10" fill={moseRaised ? 'rgba(69,216,255,0.22)' : 'rgba(255,209,102,0.12)'} stroke="#45d8ff" />
-          <text x="265" y="54" textAnchor="middle" fill="#45d8ff" fontSize="12" fontWeight="800">🌊 Venice {tideCm} cm</text>
+          <text x="265" y="54" textAnchor="middle" fill="#45d8ff" fontSize="12" fontWeight="800">🌊 {pick(lang, 'Venice', 'Venezia')} {tideCm} cm</text>
           <text x="265" y="84" textAnchor="middle" fill={moseRaised ? '#38ef7d' : '#cbd5e1'} fontSize="10.5">{moseRaised ? pick(lang, 'MOSE Gates UP ✓', 'Barriere MOSE SU ✓') : pick(lang, 'Normal tide flowing', 'Marea normale')}</text>
           <text x="180" y="152" textAnchor="middle" fill="#ffd166" fontSize="11" fontWeight="700">
             {pick(lang, 'Risk = Hazard × Vulnerability × Exposure · Cut Vulnerability via Prevention!', 'Rischio = Pericolosità × Vulnerabilità × Esposizione · Prevenzione salva vite!')}

@@ -49,7 +49,7 @@ export const HIST5_SUBJECT: SubjectInfo = {
   id: 'hist5',
   name: ['History (Grade 5)', 'Storia (5ª Primaria)'],
   blurb: [
-    '5ª Primaria: Ancient Greece, Etruscans & Italic peoples, Roman Kingdom, Republic, Empire & heritage.',
+    'Grade 5: Ancient Greece, Etruscans & Italic peoples, Roman Kingdom, Republic, Empire & heritage.',
     '5ª Primaria: Civiltà Greca, Popoli Italici ed Etruschi, Roma dalla Monarchia all’Impero e la sua eredità.'
   ],
   meta: ['Primary Year 5 · 1 unit · 11 missions', 'Quinta Primaria · 1 unità · 11 missioni'],
@@ -60,7 +60,7 @@ export const GEO5_SUBJECT: SubjectInfo = {
   id: 'geo5',
   name: ['Geography (Grade 5)', 'Geografia (5ª Primaria)'],
   blurb: [
-    '5ª Primaria: Maps, coordinates & Italy’s Alps, Apennines, rivers, volcanoes, 20 Regions & UNESCO heritage.',
+    'Grade 5: Maps, coordinates & Italy’s Alps, Apennines, rivers, volcanoes, 20 Regions & UNESCO heritage.',
     '5ª Primaria: Carte, coordinate e Italia fisica, Alpi, Appennini, vulcani, le 20 Regioni e il patrimonio UNESCO.'
   ],
   meta: ['Primary Year 5 · 1 unit · 4 missions', 'Quinta Primaria · 1 unità · 4 missioni'],
@@ -71,7 +71,7 @@ export const HIST9_SUBJECT: SubjectInfo = {
   id: 'hist9',
   name: ['History (Level 1)', 'Storia (Livello 1)'],
   blurb: [
-    '1° Superiore (Grade 9): Prehistory, Mesopotamia & Egypt, Phoenicians, Greek Polis, Alexander & Roman Republic.',
+    'Grade 9: Prehistory, Mesopotamia & Egypt, Phoenicians, Greek Polis, Alexander & Roman Republic.',
     '1° Superiore: Preistoria, Mesopotamia ed Egitto, Fenici ed Ebrei, Polis greca, Alessandro Magno e Roma repubblicana.'
   ],
   meta: ['Level 1 · Grade 9 · 3 chapters · 8 missions', 'Livello 1 · 1° Superiore · 3 capitoli · 8 missioni'],
@@ -82,7 +82,7 @@ export const GEO9_SUBJECT: SubjectInfo = {
   id: 'geo9',
   name: ['Geography (Level 1)', 'Geografia (Livello 1)'],
   blurb: [
-    '1° Superiore (Grade 9): Cartography & GIS, plate tectonics, climates, hydrosphere, demographics & Europe.',
+    'Grade 9: Cartography & GIS, plate tectonics, climates, hydrosphere, demographics & Europe.',
     '1° Superiore: Cartografia e GIS, tettonica a placche, climi, idrosfera, popolazione ed Europa.'
   ],
   meta: ['Level 1 · Grade 9 · 3 chapters · 6 missions', 'Livello 1 · 1° Superiore · 3 capitoli · 6 missioni'],
@@ -93,7 +93,7 @@ export const HIST10_SUBJECT: SubjectInfo = {
   id: 'hist10',
   name: ['History (Level 2)', 'Storia (Livello 2)'],
   blurb: [
-    '2° Superiore (Grade 10): Roman Empire, Christianity & 476 CE, Byzantium, Islam, Charlemagne, Maritime Republics, Communes & 1300s Crisis.',
+    'Grade 10: Roman Empire, Christianity & 476 CE, Byzantium, Islam, Charlemagne, Maritime Republics, Communes & 1300s Crisis.',
     '2° Superiore: Impero Romano, Cristianesimo e 476 d.C., Bisanzio, Islam, Carlo Magno, Repubbliche Marinare, Comuni e Crisi del Trecento.'
   ],
   meta: ['Level 2 · Grade 10 · 3 chapters · 8 missions', 'Livello 2 · 2° Superiore · 3 capitoli · 8 missioni'],
@@ -104,7 +104,7 @@ export const GEO10_SUBJECT: SubjectInfo = {
   id: 'geo10',
   name: ['Geography (Level 2)', 'Geografia (Livello 2)'],
   blurb: [
-    '2° Superiore (Grade 10): Globalization, inequality & migration, Asia, Africa, Americas, energy & UN Agenda 2030.',
+    'Grade 10: Globalization, inequality & migration, Asia, Africa, Americas, energy & UN Agenda 2030.',
     '2° Superiore: Globalizzazione, disuguaglianze e migrazioni, Asia, Africa, Americhe, energia e Agenda 2030.'
   ],
   meta: ['Level 2 · Grade 10 · 3 chapters · 6 missions', 'Livello 2 · 2° Superiore · 3 capitoli · 6 missioni'],
@@ -115,7 +115,7 @@ export const HIST11_SUBJECT: SubjectInfo = {
   id: 'hist11',
   name: ['History (Level 3)', 'Storia (Livello 3)'],
   blurb: [
-    '3°/4° Superiore (Grade 11): Renaissance & printing, Columbian Exchange, Reformation, Enlightenment, Industrial & French Revolutions, Risorgimento.',
+    'Grade 11: Renaissance & printing, Columbian Exchange, Reformation, Enlightenment, Industrial & French Revolutions, Risorgimento.',
     '3°/4° Superiore: Umanesimo e stampa, scoperte geografiche, Riforma, Illuminismo, Rivoluzione Industriale, Francese e Risorgimento.'
   ],
   meta: ['Level 3 · Grade 11 · 3 chapters · 8 missions', 'Livello 3 · 3°/4° Superiore · 3 capitoli · 8 missioni'],
@@ -126,7 +126,7 @@ export const GEO11_SUBJECT: SubjectInfo = {
   id: 'geo11',
   name: ['Geography (Level 3)', 'Geografia (Livello 3)'],
   blurb: [
-    '3°/4° Superiore (Grade 11): Geopolitics & chokepoints, heritage tourism, high-speed rail corridors & Italian climate hazards.',
+    'Grade 11: Geopolitics & chokepoints, heritage tourism, high-speed rail corridors & Italian climate hazards.',
     '3°/4° Superiore: Geopolitica e stretti strategici, economia del turismo UNESCO, corridoi TEN-T e rischi climatici in Italia.'
   ],
   meta: ['Level 3 · Grade 11 · 2 chapters · 4 missions', 'Livello 3 · 3°/4° Superiore · 2 capitoli · 4 missioni'],

@@ -240,7 +240,7 @@ export const QuadraticDeltaLab: React.FC<LabProps> = ({ lang }) => {
           </text>
         </svg>
         <div className="cl-readout-row">
-          <Readout label="Discriminant Δ = b² − 4ac" value={`Δ = ${delta} (${delta > 0 ? pick(lang, '2 real roots', '2 radici reali') : delta === 0 ? pick(lang, '1 double root', '1 radice doppia') : pick(lang, '0 in ℝ', '0 in ℝ')})`} />
+          <Readout label={pick(lang, 'Discriminant Δ = b² − 4ac', 'Discriminante Δ = b² − 4ac')} value={`Δ = ${delta} (${delta > 0 ? pick(lang, '2 real roots', '2 radici reali') : delta === 0 ? pick(lang, '1 double root', '1 radice doppia') : pick(lang, '0 in ℝ', '0 in ℝ')})`} />
           <Readout label={pick(lang, 'Solutions', 'Soluzioni')} value={delta < 0 ? '∅ (no real roots)' : delta === 0 ? `x = ${fmt(lang, r1!, 2)}` : `x₁ = ${fmt(lang, Math.min(r1!, r2!), 2)}, x₂ = ${fmt(lang, Math.max(r1!, r2!), 2)}`} />
         </div>
       </div>
@@ -390,8 +390,8 @@ export const EuclidTriangleLab: React.FC<LabProps> = ({ lang }) => {
           <text x={xH + 6} y={(yC + yBase) / 2} fill="#ffd166" fontSize="11" fontWeight="800">h = {fmt(lang, h, 2)}</text>
         </svg>
         <div className="cl-readout-row">
-          <Readout label="2° Euclide: h = √(p₁ · p₂)" value={`√(${p1} · ${p2}) = ${fmt(lang, h, 2)}`} />
-          <Readout label="1° Euclide: b = √(a · p₁)" value={`b = ${fmt(lang, b, 2)}, c = ${fmt(lang, c, 2)}, a = ${a}`} />
+          <Readout label={pick(lang, 'Euclid’s 2nd theorem: h = √(p₁ · p₂)', '2° teorema di Euclide: h = √(p₁ · p₂)')} value={`√(${p1} · ${p2}) = ${fmt(lang, h, 2)}`} />
+          <Readout label={pick(lang, 'Euclid’s 1st theorem: b = √(a · p₁)', '1° teorema di Euclide: b = √(a · p₁)')} value={`b = ${fmt(lang, b, 2)}, c = ${fmt(lang, c, 2)}, a = ${a}`} />
         </div>
       </div>
       <div className="cl-controls">

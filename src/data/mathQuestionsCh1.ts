@@ -307,9 +307,9 @@ export const CH1_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 21,
     missionId: 'math_q_ch1',
     chapterTitle: ['Natural & Integer Numbers', 'Numeri naturali e numeri interi'],
-    missionTitle: ['Coprime Numbers (Primi tra loro)', 'Numeri primi tra loro'],
+    missionTitle: ['Coprime Numbers', 'Numeri primi tra loro'],
     q: [
-      'Two natural numbers a and b are called "coprime" (primi tra loro) when:',
+      'Two natural numbers a and b are called "coprime" when:',
       'Due numeri naturali a e b si dicono "primi tra loro" (coprimi) quando:'
     ],
     a: [
@@ -537,7 +537,7 @@ export const CH1_QUESTIONS: TaggedQuestion[] = [
     arcIndex: 21,
     missionId: 'math_q_ch1',
     chapterTitle: ['Natural & Integer Numbers', 'Numeri naturali e numeri interi'],
-    missionTitle: ['Zero Product Property (Legge di annullamento del prodotto)', 'Legge di annullamento del prodotto'],
+    missionTitle: ['Zero Product Property', 'Legge di annullamento del prodotto'],
     q: [
       'According to the zero product property, if a · b = 0, what can we conclude?',
       'In base alla legge di annullamento del prodotto, se a · b = 0, che cosa possiamo affermare con certezza?'
