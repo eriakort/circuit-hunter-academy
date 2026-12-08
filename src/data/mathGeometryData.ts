@@ -2,7 +2,7 @@ import type { Mission, QuizQuestion, LearningConcept } from '../types';
 
 type Pair = [string, string];
 type GeometryTopic = {
-  id: string; title: Pair; topic: Pair; demon: Pair; technique: Pair;
+  id: string; vis: string; title: Pair; topic: Pair; demon: Pair; technique: Pair;
   concepts: [LearningConcept, LearningConcept];
   questions: QuizQuestion[];
   summary: Pair[];
@@ -15,6 +15,7 @@ const a = (en: string, it: string): Pair => [en, it];
 const topics: GeometryTopic[] = [
   {
     id: 'm7m1',
+    vis: 'math-angles-parallel',
     title: a('Angles and parallel lines', 'Angoli e rette parallele'),
     topic: a('Measure angles and use angle relationships to solve problems.', 'Misurare gli angoli e usare le loro relazioni per risolvere problemi.'),
     demon: a('The Angle Tangle', 'Il Groviglio degli Angoli'),
@@ -34,6 +35,7 @@ const topics: GeometryTopic[] = [
   },
   {
     id: 'm7m2',
+    vis: 'math-triangles-sum',
     title: a('Triangles and their properties', 'Triangoli e loro proprietà'),
     topic: a('Classify triangles and calculate missing angles, perimeter and area.', 'Classificare i triangoli e calcolare angoli mancanti, perimetro e area.'),
     demon: a('The Triangle Trickster', 'L’Imbroglione dei Triangoli'),
@@ -53,6 +55,7 @@ const topics: GeometryTopic[] = [
   },
   {
     id: 'm7m3',
+    vis: 'math-pythagoras',
     title: a('The Pythagorean theorem', 'Il teorema di Pitagora'),
     topic: a('Use the theorem to find a missing side in a right-angled triangle.', 'Usare il teorema per trovare un lato mancante in un triangolo rettangolo.'),
     demon: a('The Hypotenuse Hunter', 'Il Cacciatore di Ipotenuse'),
@@ -72,6 +75,7 @@ const topics: GeometryTopic[] = [
   },
   {
     id: 'm7m4',
+    vis: 'math-quadrilaterals',
     title: a('Quadrilaterals and perimeter', 'Quadrilateri e perimetro'),
     topic: a('Identify common quadrilaterals and calculate perimeter and area.', 'Riconoscere i quadrilateri e calcolare perimetro e area.'),
     demon: a('The Shape Shifter', 'Il Mutaforme'),
@@ -91,6 +95,7 @@ const topics: GeometryTopic[] = [
   },
   {
     id: 'm7m5',
+    vis: 'math-circle-measure',
     title: a('Circles and circumference', 'Cerchio e circonferenza'),
     topic: a('Understand radius, diameter, circumference and circle area.', 'Comprendere raggio, diametro, circonferenza e area del cerchio.'),
     demon: a('The Circle Spinner', 'Il Cerchio Rotante'),
@@ -110,6 +115,7 @@ const topics: GeometryTopic[] = [
   },
   {
     id: 'm7m6',
+    vis: 'math-statistics-mmm',
     title: a('Statistics: mean, median and mode', 'Statistica: media, mediana e moda'),
     topic: a('Summarise a small data set and interpret what each measure tells you.', 'Riassumere un piccolo insieme di dati e interpretare le misure di tendenza centrale.'),
     demon: a('The Data Distorter', 'Il Distorsore dei Dati'),
@@ -138,7 +144,7 @@ const buildMission = (topic: GeometryTopic, index: number): Mission => {
     hue: 185 + index * 13, horns: 2, eyes: 2, title: topic.title, topic: topic.topic,
     demon: topic.demon, tech: topic.technique, boss: index === topics.length - 1,
     scenes: [
-      { who: 's', text: [`<p><b>${topic.title[0]}</b></p><p>${topic.topic[0]}</p>`, `<p><b>${topic.title[1]}</b></p><p>${topic.topic[1]}</p>`] },
+      { vis: topic.vis, who: 's', text: [`<p><b>${topic.title[0]}</b></p><p>${topic.topic[0]}</p>`, `<p><b>${topic.title[1]}</b></p><p>${topic.topic[1]}</p>`] },
       { who: 's', text: [`<p>${first.title[0]}</p><p>${first.explanation[0]}</p>`, `<p>${first.title[1]}</p><p>${first.explanation[1]}</p>`] },
       { who: 'y', text: [`<p>${second.title[0]}</p><p>${second.explanation[0]}</p>`, `<p>${second.title[1]}</p><p>${second.explanation[1]}</p>`] },
       { who: 'd', text: [`<p>Use the worked example, then explain why each step is valid.</p>`, `<p>Segui l’esempio svolto e spiega perché ogni passaggio è corretto.</p>`] }

@@ -26239,6 +26239,7 @@ export const MISSIONS: Mission[] = [
     "tech": ["Number Form · Second Technique: Order Slash", "Stile dei Numeri · Seconda Tecnica: Fendente dell'Ordine"],
     "scenes": [
       {
+        "vis": "math-expressions-order",
         "who": "s",
         "text": ["<p>The four operations on natural numbers are addition, subtraction, multiplication and division.</p>", "<p>Le quattro operazioni sui numeri naturali sono addizione, sottrazione, moltiplicazione e divisione.</p>"]
       },
@@ -26303,6 +26304,7 @@ export const MISSIONS: Mission[] = [
     "tech": ["Number Form · Third Technique: Property Slash", "Stile dei Numeri · Terza Tecnica: Fendente delle Proprietà"],
     "scenes": [
       {
+        "vis": "math-operation-props",
         "who": "s",
         "text": ["<p>The commutative property says the order of the numbers does not change the result of addition or multiplication.</p>", "<p>La proprietà commutativa dice che l'ordine dei numeri non cambia il risultato di addizione o moltiplicazione.</p>"]
       },
@@ -26485,7 +26487,7 @@ export const MISSIONS: Mission[] = [
     },
 "demon": ["Denominator Imp", "Folletto del Denominatore"],
     "tech": ["Number Form · Fifth Technique: Reciprocal Slash", "Stile dei Numeri · Quinta Tecnica: Fendente del Reciproco"],
-    "scenes": [{"who": "s", "text": ["<p>To multiply fractions, multiply the numerators together and the denominators together.</p>", "<p>Per moltiplicare frazioni si moltiplicano tra loro i numeratori e i denominatori.</p>"]}, {"who": "y", "text": ["<p>To divide by a fraction, multiply by its reciprocal.</p>", "<p>Per dividere per una frazione si moltiplica per il suo reciproco.</p>"]}],
+    "scenes": [{"vis": "math-fraction-ops", "who": "s", "text": ["<p>To multiply fractions, multiply the numerators together and the denominators together.</p>", "<p>Per moltiplicare frazioni si moltiplicano tra loro i numeratori e i denominatori.</p>"]}, {"who": "y", "text": ["<p>To divide by a fraction, multiply by its reciprocal.</p>", "<p>Per dividere per una frazione si moltiplica per il suo reciproco.</p>"]}],
     "quiz": [{"q": ["What is 2/3 ÷ 1/6?", "Quanto fa 2/3 ÷ 1/6?"], "a": [["4", "4"], ["1/9", "1/9"], ["2/18", "2/18"], ["12", "12"]], "why": ["2/3 × 6/1 = 12/3 = 4.", "2/3 × 6/1 = 12/3 = 4."]}]
   },
   {
@@ -26530,7 +26532,7 @@ export const MISSIONS: Mission[] = [
     },
 "demon": ["Irrational Imp", "Folletto dell'Irrazionale"],
     "tech": ["Number Form · Sixth Technique: Number-Line Slash", "Stile dei Numeri · Sesta Tecnica: Fendente della Retta"],
-    "scenes": [{"who": "s", "text": ["<p>Every fraction can be written as a decimal, terminating or repeating.</p>", "<p>Ogni frazione si può scrivere come decimale, finito o periodico.</p>"]}, {"who": "d", "text": ["<p>The real numbers fill the whole number line.</p>", "<p>I numeri reali riempiono tutta la retta numerica.</p>"]}],
+    "scenes": [{"vis": "math-decimals-real", "who": "s", "text": ["<p>Every fraction can be written as a decimal, terminating or repeating.</p>", "<p>Ogni frazione si può scrivere come decimale, finito o periodico.</p>"]}, {"who": "d", "text": ["<p>The real numbers fill the whole number line.</p>", "<p>I numeri reali riempiono tutta la retta numerica.</p>"]}],
     "quiz": [{"q": ["Is π a real number?", "π è un numero reale?"], "a": [["Yes", "Sì"], ["No", "No"], ["Only sometimes", "Solo a volte"], ["It is imaginary", "È immaginario"]], "why": ["π is irrational, therefore it is real.", "π è irrazionale, quindi è reale."]}]
   },
   {
@@ -26717,7 +26719,7 @@ export const MISSIONS: Mission[] = [
     "demon": ["Variable Imp", "Folletto della Variabile"],
     "tech": ["Algebra Form · First Technique: Variable Slash", "Stile dell'Algebra · Prima Tecnica: Fendente della Variabile"],
     "scenes": [
-      {"who": "s", "text": ["<p>Today we learn to read algebra: letters are not mysterious. They are simply numbers whose values we may not know yet.</p>", "<p>Oggi impariamo a leggere l'algebra: le lettere non sono misteriose. Sono semplicemente numeri di cui forse non conosciamo ancora il valore.</p>"]},
+      {"vis": "algebra-variables-intro", "who": "s", "text": ["<p>Today we learn to read algebra: letters are not mysterious. They are simply numbers whose values we may not know yet.</p>", "<p>Oggi impariamo a leggere l'algebra: le lettere non sono misteriose. Sono semplicemente numeri di cui forse non conosciamo ancora il valore.</p>"]},
       {"who": "y", "text": ["<p>Think of a variable as an empty box. If the box is called x, we can put a number inside it.</p><p><strong>x = 3</strong> means that the box contains 3.</p>", "<p>Pensa a una variabile come a una casella vuota. Se la casella si chiama x, possiamo inserirci un numero.</p><p><strong>x = 3</strong> significa che nella casella c'è 3.</p>"]},
       {"who": "s", "vis": "algebra-parts", "text": ["<p>Look at <strong>3x + 2</strong>. The expression has two terms: <strong>3x</strong> and <strong>2</strong>. The coefficient is <strong>3</strong>, the variable is <strong>x</strong>, and the constant term is <strong>2</strong>.</p><p>Remember: <strong>3x = 3 · x</strong>, not 3 + x.</p>", "<p>Osserva <strong>3x + 2</strong>. L'espressione ha due termini: <strong>3x</strong> e <strong>2</strong>. Il coefficiente è <strong>3</strong>, la variabile è <strong>x</strong> e il termine costante è <strong>2</strong>.</p><p>Ricorda: <strong>3x = 3 · x</strong>, non 3 + x.</p>"]},
       {"who": "y", "vis": "algebra-substitution", "text": ["<p>Now replace the letter with a number. If <strong>x = 4</strong>, then:</p><p><strong>3x + 2 = 3 · 4 + 2 = 12 + 2 = 14</strong>.</p><p>Multiply before adding.</p>", "<p>Ora sostituisci la lettera con un numero. Se <strong>x = 4</strong>, allora:</p><p><strong>3x + 2 = 3 · 4 + 2 = 12 + 2 = 14</strong>.</p><p>Moltiplica prima di sommare.</p>"]},
@@ -26774,7 +26776,7 @@ export const MISSIONS: Mission[] = [
     },
 "demon": ["Composite Imp", "Folletto del Composto"],
     "tech": ["Number Form · Fourth Technique: Power Slash", "Stile dei Numeri · Quarta Tecnica: Fendente della Potenza"],
-    "scenes": [{"who": "s", "text": ["<p>A power is a short way to write repeated multiplication.</p>", "<p>Una potenza è un modo breve per scrivere una moltiplicazione ripetuta.</p>"]}, {"who": "y", "text": ["<p>A prime number has exactly two divisors: 1 and itself.</p>", "<p>Un numero primo ha esattamente due divisori: 1 e se stesso.</p>"]}, {"who": "d", "text": ["<p>1 is not prime and not composite.</p>", "<p>1 non è primo e non è composto.</p>"]}],
+    "scenes": [{"vis": "math-powers-growth", "who": "s", "text": ["<p>A power is a short way to write repeated multiplication.</p>", "<p>Una potenza è un modo breve per scrivere una moltiplicazione ripetuta.</p>"]}, {"who": "y", "text": ["<p>A prime number has exactly two divisors: 1 and itself.</p>", "<p>Un numero primo ha esattamente due divisori: 1 e se stesso.</p>"]}, {"who": "d", "text": ["<p>1 is not prime and not composite.</p>", "<p>1 non è primo e non è composto.</p>"]}],
     "quiz": [{"q": ["What is 5²?", "Quanto fa 5²?"], "a": [["25", "25"], ["10", "10"], ["7", "7"], ["15", "15"]], "why": ["5 × 5 = 25.", "5 × 5 = 25."]}]
   },
   {
@@ -26820,7 +26822,7 @@ export const MISSIONS: Mission[] = [
     },
 "demon": ["Review Imp", "Folletto del Ripasso"],
     "tech": ["Number Form · Fifth Technique: Review Slash", "Stile dei Numeri · Quinta Tecnica: Fendente del Ripasso"],
-    "scenes": [{"who": "s", "text": ["<p>This mission reviews everything from Chapter 1.</p>", "<p>Questa missione ripassa tutto il Capitolo 1.</p>"]}, {"who": "y", "text": ["<p>Remember: powers first, then multiplication and division, then addition and subtraction.</p>", "<p>Ricorda: prima le potenze, poi moltiplicazione e divisione, poi addizione e sottrazione.</p>"]}],
+    "scenes": [{"vis": "math-chapter1-map", "who": "s", "text": ["<p>This mission reviews everything from Chapter 1.</p>", "<p>Questa missione ripassa tutto il Capitolo 1.</p>"]}, {"who": "y", "text": ["<p>Remember: powers first, then multiplication and division, then addition and subtraction.</p>", "<p>Ricorda: prima le potenze, poi moltiplicazione e divisione, poi addizione e sottrazione.</p>"]}],
     "quiz": [{"q": ["What is 3² + 2 × 4?", "Quanto fa 3² + 2 × 4?"], "a": [["17", "17"], ["20", "20"], ["14", "14"], ["11", "11"]], "why": ["9 + 8 = 17.", "9 + 8 = 17."]}]
   },
   {
@@ -26866,7 +26868,7 @@ export const MISSIONS: Mission[] = [
     },
 "demon": ["Order Imp", "Folletto dell'Ordine"],
     "tech": ["Number Form · Seventh Technique: Compare Slash", "Stile dei Numeri · Settima Tecnica: Fendente del Confronto"],
-    "scenes": [{"who": "s", "text": ["<p>To compare two fractions, rewrite them with the same denominator or as decimals.</p>", "<p>Per confrontare due frazioni riscrivile con lo stesso denominatore o come decimali.</p>"]}, {"who": "y", "text": ["<p>On the number line, larger numbers are always to the right.</p>", "<p>Sulla retta numerica i numeri più grandi stanno sempre a destra.</p>"]}],
+    "scenes": [{"vis": "math-comparing-fractions", "who": "s", "text": ["<p>To compare two fractions, rewrite them with the same denominator or as decimals.</p>", "<p>Per confrontare due frazioni riscrivile con lo stesso denominatore o come decimali.</p>"]}, {"who": "y", "text": ["<p>On the number line, larger numbers are always to the right.</p>", "<p>Sulla retta numerica i numeri più grandi stanno sempre a destra.</p>"]}],
     "quiz": [{"q": ["Which is smaller: 1/4 or 1/5?", "Qual è più piccolo: 1/4 o 1/5?"], "a": [["1/5", "1/5"], ["1/4", "1/4"], ["They are equal", "Sono uguali"], ["Depends", "Dipende"]], "why": ["1/5 = 0.2 < 0.25 = 1/4.", "1/5 = 0,2 < 0,25 = 1/4."]}]
   },
   {
@@ -26911,7 +26913,7 @@ export const MISSIONS: Mission[] = [
     },
 "demon": ["Percent Imp", "Folletto della Percentuale"],
     "tech": ["Number Form · Eighth Technique: Percent Slash", "Stile dei Numeri · Ottava Tecnica: Fendente della Percentuale"],
-    "scenes": [{"who": "s", "text": ["<p>Percent means “out of 100”. 40% = 40/100 = 0.4.</p>", "<p>Percento significa “su 100”. 40% = 40/100 = 0,4.</p>"]}, {"who": "y", "text": ["<p>To find 15% of a number, multiply by 0.15.</p>", "<p>Per trovare il 15% di un numero moltiplica per 0,15.</p>"]}],
+    "scenes": [{"vis": "math-percent-grid", "who": "s", "text": ["<p>Percent means “out of 100”. 40% = 40/100 = 0.4.</p>", "<p>Percento significa “su 100”. 40% = 40/100 = 0,4.</p>"]}, {"who": "y", "text": ["<p>To find 15% of a number, multiply by 0.15.</p>", "<p>Per trovare il 15% di un numero moltiplica per 0,15.</p>"]}],
     "quiz": [{"q": ["What is 25% of 60?", "Quanto è il 25% di 60?"], "a": [["15", "15"], ["25", "25"], ["12", "12"], ["20", "20"]], "why": ["0.25 × 60 = 15.", "0,25 × 60 = 15."]}]
   },
   {
@@ -26956,7 +26958,7 @@ export const MISSIONS: Mission[] = [
     },
 "demon": ["Subset Imp", "Folletto del Sottoinsieme"],
     "tech": ["Logic Form · Third Technique: Subset Slash", "Stile della Logica · Terza Tecnica: Fendente del Sottoinsieme"],
-    "scenes": [{"who": "s", "text": ["<p>A is a subset of B if every element of A also belongs to B.</p>", "<p>A è sottoinsieme di B se ogni elemento di A appartiene anche a B.</p>"]}, {"who": "y", "text": ["<p>The empty set is a subset of every set.</p>", "<p>L'insieme vuoto è sottoinsieme di ogni insieme.</p>"]}, {"who": "d", "text": ["<p>A set with n elements has 2ⁿ subsets.</p>", "<p>Un insieme con n elementi ha 2ⁿ sottoinsiemi.</p>"]}],
+    "scenes": [{"vis": "math-subsets", "who": "s", "text": ["<p>A is a subset of B if every element of A also belongs to B.</p>", "<p>A è sottoinsieme di B se ogni elemento di A appartiene anche a B.</p>"]}, {"who": "y", "text": ["<p>The empty set is a subset of every set.</p>", "<p>L'insieme vuoto è sottoinsieme di ogni insieme.</p>"]}, {"who": "d", "text": ["<p>A set with n elements has 2ⁿ subsets.</p>", "<p>Un insieme con n elementi ha 2ⁿ sottoinsiemi.</p>"]}],
     "quiz": [{"q": ["How many subsets does {1,2,3} have?", "Quanti sottoinsiemi ha {1,2,3}?"], "a": [["8", "8"], ["6", "6"], ["3", "3"], ["9", "9"]], "why": ["2³ = 8.", "2³ = 8."]}]
   },
   {
@@ -27002,7 +27004,7 @@ export const MISSIONS: Mission[] = [
     },
 "demon": ["Overlap Imp", "Folletto della Sovrapposizione"],
     "tech": ["Logic Form · Fourth Technique: Venn Slash", "Stile della Logica · Quarta Tecnica: Fendente di Venn"],
-    "scenes": [{"who": "s", "text": ["<p>A Venn diagram uses circles to show how sets overlap.</p>", "<p>Un diagramma di Venn usa cerchi per mostrare come gli insiemi si sovrappongono.</p>"]}, {"who": "y", "text": ["<p>The overlapping region is the intersection.</p>", "<p>La regione sovrapposta è l'intersezione.</p>"]}, {"who": "d", "text": ["<p>Elements outside both circles belong to neither set.</p>", "<p>Gli elementi fuori da entrambi i cerchi non appartengono a nessuno dei due insiemi.</p>"]}],
+    "scenes": [{"vis": "math-venn-complement", "who": "s", "text": ["<p>A Venn diagram uses circles to show how sets overlap.</p>", "<p>Un diagramma di Venn usa cerchi per mostrare come gli insiemi si sovrappongono.</p>"]}, {"who": "y", "text": ["<p>The overlapping region is the intersection.</p>", "<p>La regione sovrapposta è l'intersezione.</p>"]}, {"who": "d", "text": ["<p>Elements outside both circles belong to neither set.</p>", "<p>Gli elementi fuori da entrambi i cerchi non appartengono a nessuno dei due insiemi.</p>"]}],
     "quiz": [{"q": ["What does the overlap in a Venn diagram represent?", "Cosa rappresenta la sovrapposizione in un diagramma di Venn?"], "a": [["Intersection", "Intersezione"], ["Union", "Unione"], ["Difference", "Differenza"], ["Empty set", "Insieme vuoto"]], "why": ["The overlap contains elements common to both sets.", "La sovrapposizione contiene gli elementi comuni a entrambi gli insiemi."]}]
   },
   {
@@ -27056,7 +27058,7 @@ export const MISSIONS: Mission[] = [
     },
     "demon": ["Ratio Imp", "Folletto del Rapporto"],
     "tech": ["Number Form · Ninth Technique: Proportion Slash", "Stile dei Numeri · Nona Tecnica: Fendente della Proporzione"],
-    "scenes": [{"who": "s", "text": ["<p>A proportion is an equality of two ratios: a:b = c:d.</p>", "<p>Una proporzione è un’uguaglianza tra due rapporti: a:b = c:d.</p>"]}, {"who": "y", "text": ["<p>The fundamental property says that a × d = b × c.</p>", "<p>La proprietà fondamentale dice che a × d = b × c.</p>"]}],
+    "scenes": [{"vis": "math-proportions", "who": "s", "text": ["<p>A proportion is an equality of two ratios: a:b = c:d.</p>", "<p>Una proporzione è un’uguaglianza tra due rapporti: a:b = c:d.</p>"]}, {"who": "y", "text": ["<p>The fundamental property says that a × d = b × c.</p>", "<p>La proprietà fondamentale dice che a × d = b × c.</p>"]}],
     "quiz": [{"q": ["Is 2:4 = 5:10 a proportion?", "2:4 = 5:10 è una proporzione?"], "a": [["Sì", "Yes"], ["No", "No"], ["Solo a volte", "Only sometimes"], ["Mai", "Never"]], "why": ["2×10 = 4×5 = 20.", "2×10 = 4×5 = 20."]}]
   },
   {
@@ -27083,7 +27085,7 @@ export const MISSIONS: Mission[] = [
     },
     "demon": ["Logic Imp", "Folletto della Logica"],
     "tech": ["Stile della Logica · Quinta Tecnica: Fendente Logico", "Logic Form · Fifth Technique: Logic Slash"],
-    "scenes": [{"who": "s", "text": ["<p>A proposition is a sentence that can only be true or false.</p>", "<p>Una proposizione è una frase che può essere solo vera o falsa.</p>"]}, {"who": "y", "text": ["<p>“And” (∧) is true only if both parts are true. “Or” (∨) is true if at least one is true.</p>", "<p>“E” (∧) è vero solo se entrambe le parti sono vere. “O” (∨) è vero se almeno una è vera.</p>"]}],
+    "scenes": [{"vis": "math-logic-gates", "who": "s", "text": ["<p>A proposition is a sentence that can only be true or false.</p>", "<p>Una proposizione è una frase che può essere solo vera o falsa.</p>"]}, {"who": "y", "text": ["<p>“And” (∧) is true only if both parts are true. “Or” (∨) is true if at least one is true.</p>", "<p>“E” (∧) è vero solo se entrambe le parti sono vere. “O” (∨) è vero se almeno una è vera.</p>"]}],
     "quiz": [{"q": ["The negation of a true proposition is…", "La negazione di una proposizione vera è…"], "a": [["False", "Falsa"], ["True", "Vera"], ["The same", "Uguale"], ["Dipende", "Depends"]], "why": ["Negation flips the truth value.", "La negazione inverte il valore di verità."]}]
   },
   {
@@ -27137,7 +27139,7 @@ export const MISSIONS: Mission[] = [
     },
     "demon": ["Digit Imp", "Folletto della Cifra"],
     "tech": ["Number Form · Eighth Technique: Divisibility Slash", "Stile dei Numeri · Ottava Tecnica: Fendente della Divisibilità"],
-    "scenes": [{"who": "s", "text": ["<p>There are quick rules to know if a number is divisible by 2, 3, 5, 9 or 10 without dividing.</p>", "<p>Ci sono regole rapide per sapere se un numero è divisibile per 2, 3, 5, 9 o 10 senza fare la divisione.</p>"]}, {"who": "y", "text": ["<p>For 3 and 9 we add the digits. For 2, 5 and 10 we look at the last digit.</p>", "<p>Per 3 e 9 si somma le cifre. Per 2, 5 e 10 si guarda l’ultima cifra.</p>"]}],
+    "scenes": [{"vis": "math-divisibility-rules", "who": "s", "text": ["<p>There are quick rules to know if a number is divisible by 2, 3, 5, 9 or 10 without dividing.</p>", "<p>Ci sono regole rapide per sapere se un numero è divisibile per 2, 3, 5, 9 o 10 senza fare la divisione.</p>"]}, {"who": "y", "text": ["<p>For 3 and 9 we add the digits. For 2, 5 and 10 we look at the last digit.</p>", "<p>Per 3 e 9 si somma le cifre. Per 2, 5 e 10 si guarda l’ultima cifra.</p>"]}],
     "quiz": [{"q": ["Which number is divisible by 9?", "Quale numero è divisibile per 9?"], "a": [["18", "18"], ["14", "14"], ["22", "22"], ["25", "25"]], "why": ["1+8=9.", "1+8=9."]}]
   },
   {
@@ -27164,7 +27166,7 @@ export const MISSIONS: Mission[] = [
     },
     "demon": ["Exponent Imp", "Folletto dell’Esponente"],
     "tech": ["Number Form · Tenth Technique: Exponent Slash", "Stile dei Numeri · Decima Tecnica: Fendente dell’Esponente"],
-    "scenes": [{"who": "s", "text": ["<p>A negative exponent means “take the reciprocal of the positive power”.</p>", "<p>Un esponente negativo significa “fai il reciproco della potenza positiva”.</p>"]}, {"who": "y", "text": ["<p>2⁻³ = 1/8. It is not a negative number!</p>", "<p>2⁻³ = 1/8. Non è un numero negativo!</p>"]}],
+    "scenes": [{"vis": "math-negative-exponents", "who": "s", "text": ["<p>A negative exponent means “take the reciprocal of the positive power”.</p>", "<p>Un esponente negativo significa “fai il reciproco della potenza positiva”.</p>"]}, {"who": "y", "text": ["<p>2⁻³ = 1/8. It is not a negative number!</p>", "<p>2⁻³ = 1/8. Non è un numero negativo!</p>"]}],
     "quiz": [{"q": ["What is 4⁻¹?", "Quanto fa 4⁻¹?"], "a": [["1/4", "1/4"], ["-4", "-4"], ["4", "4"], ["0", "0"]], "why": ["1/4.", "1/4."]}]
   },
   {
@@ -27191,7 +27193,7 @@ export const MISSIONS: Mission[] = [
     },
     "demon": ["Rounding Imp", "Folletto dell’Arrotondamento"],
     "tech": ["Number Form · Eleventh Technique: Estimate Slash", "Stile dei Numeri · Undicesima Tecnica: Fendente della Stima"],
-    "scenes": [{"who": "s", "text": ["<p>Rounding means replacing a number with a nearby simpler one.</p>", "<p>Arrotondare significa sostituire un numero con uno vicino più semplice.</p>"]}, {"who": "y", "text": ["<p>If the next digit is 5 or more, we increase by 1. Otherwise we leave it.</p>", "<p>Se la cifra successiva è 5 o più, aumentiamo di 1. Altrimenti lasciamo com’è.</p>"]}],
+    "scenes": [{"vis": "math-rounding-line", "who": "s", "text": ["<p>Rounding means replacing a number with a nearby simpler one.</p>", "<p>Arrotondare significa sostituire un numero con uno vicino più semplice.</p>"]}, {"who": "y", "text": ["<p>If the next digit is 5 or more, we increase by 1. Otherwise we leave it.</p>", "<p>Se la cifra successiva è 5 o più, aumentiamo di 1. Altrimenti lasciamo com’è.</p>"]}],
     "quiz": [{"q": ["3.2 rounded to units is…", "3,2 arrotondato alle unità è…"], "a": [["3", "3"], ["4", "4"], ["3,0", "3.0"], ["2", "2"]], "why": ["2 < 5.", "2 < 5."]}]
   },
   {
@@ -27218,7 +27220,7 @@ export const MISSIONS: Mission[] = [
     },
     "demon": ["Arrow Imp", "Folletto della Freccia"],
     "tech": ["Logic Form · Sixth Technique: Relation Slash", "Stile della Logica · Sesta Tecnica: Fendente della Relazione"],
-    "scenes": [{"who": "s", "text": ["<p>A relation links some elements of one set with some of another.</p>", "<p>Una relazione collega alcuni elementi di un insieme con alcuni di un altro.</p>"]}, {"who": "y", "text": ["<p>It can be drawn with arrows from one set to the other.</p>", "<p>Si può disegnare con frecce da un insieme all’altro.</p>"]}],
+    "scenes": [{"vis": "math-relations-arrows", "who": "s", "text": ["<p>A relation links some elements of one set with some of another.</p>", "<p>Una relazione collega alcuni elementi di un insieme con alcuni di un altro.</p>"]}, {"who": "y", "text": ["<p>It can be drawn with arrows from one set to the other.</p>", "<p>Si può disegnare con frecce da un insieme all’altro.</p>"]}],
     "quiz": [{"q": ["In the relation “is half of”, 4 is linked to…", "Nella relazione “è metà di”, 4 è collegato a…"], "a": [["8", "8"], ["2", "2"], ["4", "4"], ["16", "16"]], "why": ["4 is half of 8.", "4 è la metà di 8."]}]
   },
   {
@@ -27245,7 +27247,7 @@ export const MISSIONS: Mission[] = [
     },
     "demon": ["Quantifier Imp", "Folletto del Quantificatore"],
     "tech": ["Stile della Logica · Settima Tecnica: Fendente del Quantificatore", "Logic Form · Seventh Technique: Quantifier Slash"],
-    "scenes": [{"who": "s", "text": ["<p>∀ means “for all”. ∃ means “there exists at least one”.</p>", "<p>∀ significa “per ogni”. ∃ significa “esiste almeno uno”.</p>"]}, {"who": "y", "text": ["<p>They are used when we want to say something about all elements or about some of them.</p>", "<p>Servono quando vogliamo dire qualcosa su tutti gli elementi o su qualcuno di essi.</p>"]}],
+    "scenes": [{"vis": "math-quantifiers", "who": "s", "text": ["<p>∀ means “for all”. ∃ means “there exists at least one”.</p>", "<p>∀ significa “per ogni”. ∃ significa “esiste almeno uno”.</p>"]}, {"who": "y", "text": ["<p>They are used when we want to say something about all elements or about some of them.</p>", "<p>Servono quando vogliamo dire qualcosa su tutti gli elementi o su qualcuno di essi.</p>"]}],
     "quiz": [{"q": ["Which symbol means “for all”?", "Quale simbolo significa “per ogni”?"], "a": [["∀", "∀"], ["∃", "∃"], ["∈", "∈"], ["∉", "∉"]], "why": ["∀ = for all.", "∀ = per ogni."]}]
   },
   {
@@ -27331,7 +27333,7 @@ export const MISSIONS: Mission[] = [
     },
     "demon": ["Bracket Imp", "Folletto della Parentesi"],
     "tech": ["Stile dell’Algebra · Quarta Tecnica: Fendente della Parentesi", "Algebra Form · Fourth Technique: Bracket Slash"],
-    "scenes": [{"who": "s", "text": ["<p>If the equation has brackets, first remove them with the distributive property.</p>", "<p>Se l’equazione ha parentesi, prima toglile con la proprietà distributiva.</p>"]}, {"who": "y", "text": ["<p>Then proceed as with a normal equation.</p>", "<p>Poi procedi come per un’equazione normale.</p>"]}],
+    "scenes": [{"vis": "math-brackets-equation", "who": "s", "text": ["<p>If the equation has brackets, first remove them with the distributive property.</p>", "<p>Se l’equazione ha parentesi, prima toglile con la proprietà distributiva.</p>"]}, {"who": "y", "text": ["<p>Then proceed as with a normal equation.</p>", "<p>Poi procedi come per un’equazione normale.</p>"]}],
     "quiz": [{"q": ["3(x + 2) = 15. x = ?", "3(x + 2) = 15. x = ?"], "a": [["3", "3"], ["5", "5"], ["4", "4"], ["2", "2"]], "why": ["3x + 6 = 15 → 3x = 9 → x = 3.", "3x + 6 = 15 → 3x = 9 → x = 3."]}]
   },
   {

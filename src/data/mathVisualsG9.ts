@@ -1,5 +1,6 @@
 import type { Language } from '../types';
 import { C, T, arrow, anim, move, frame, pick, showDuring, card } from './sciViz';
+import { MATH9_MORE_BUILDERS } from './mathVisualsG9More';
 
 /**
  * Italian Grade 9 Maths diagrams, redrawn large with motion that shows the idea. Keys are unchanged
@@ -227,5 +228,6 @@ export const MATH9_BUILDERS: Record<string, Builder> = {
       ${T(320, 270, p('Multiply by a negative: flip the sign', 'Per un numero negativo: inverti il verso'), { size: 24, fill: C.gold, weight: 800 })}
       ${T(320, 304, p('the order on the line reverses', 'l’ordine sulla retta si inverte'), { size: 20, fill: C.muted })}`,
       '', 330);
-  }
+  },
+  ...MATH9_MORE_BUILDERS
 };
