@@ -11,6 +11,7 @@ import { MathGeometryLab } from './MathGeometryLab';
 import { MathAdvancedLab } from './MathAdvancedLab';
 import { ComputerScienceMissionLab } from './ComputerScienceMissionLab';
 import { GhanaComputingLab } from './GhanaComputingLab';
+import { GhanaShsComputingLab } from './GhanaShsComputingLab';
 import { GhanaMathLab } from './GhanaMathLab';
 import { ChemistryLab } from './ChemistryLab';
 import { ScienceLab } from './ScienceLab';
@@ -391,6 +392,9 @@ export const MissionScreen: React.FC = () => {
       )}
       {currentMission.id.startsWith('gh-jhs1-computing-') && currentSceneIndex === 1 && (
         <GhanaComputingLab key={currentMission.id} missionId={currentMission.id} />
+      )}
+      {currentMission.id.startsWith('gh-comp-') && currentSceneIndex === 1 && (
+        <GhanaShsComputingLab key={currentMission.id} missionId={currentMission.id} />
       )}
       {currentSceneIndex === 1 && (
         <GhanaMathLab key={`gml-${currentMission.id}`} missionId={currentMission.id} />

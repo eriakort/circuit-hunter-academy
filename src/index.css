@@ -1946,6 +1946,148 @@ table.g5m-formulas td:first-child{font-family:inherit;text-align:left}
   color: #4b594c;
 }
 
+/* Ghana SHS Computing Interactive Labs (.gcl-*) */
+.gcl-bit-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.gcl-bit-btn{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  min-width:44px;padding:7px 8px;border-radius:10px;
+  border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);
+  font-family:var(--mono);font-size:13px;cursor:pointer;text-align:center;
+  transition:border-color .15s ease,background .15s ease,transform .12s ease;
+}
+.gcl-bit-btn strong{font-size:16px;line-height:1.1}
+.gcl-bit-btn small{font-size:10px;color:var(--muted);letter-spacing:.04em}
+.gcl-bit-btn.is-on{
+  background:rgba(69,216,255,.16);
+  border-color:var(--data);
+  color:var(--text);
+  box-shadow:0 0 0 1px rgba(69,216,255,.25);
+}
+.gcl-bit-btn:hover{border-color:var(--gold)}
+
+.gcl-btn-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.gcl-btn-row .btn.ghost[aria-pressed="true"]{
+  background:rgba(255,209,102,.16);
+  border-color:var(--gold);
+  color:var(--gold);
+}
+
+.gcl-step-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:8px}
+.gcl-step-card{
+  padding:9px 10px;border-radius:10px;border:1px solid var(--line);
+  background:rgba(255,255,255,.03);color:var(--text);text-align:left;cursor:pointer;
+  display:flex;flex-direction:column;gap:4px;font-size:12px;
+}
+.gcl-step-card strong{font-size:12px;color:var(--gold);letter-spacing:.03em}
+.gcl-step-card small{font-size:11px;color:var(--muted);line-height:1.35}
+.gcl-step-card.is-active{
+  background:rgba(69,216,255,.14);
+  border-color:var(--data);
+}
+
+.gcl-list{display:flex;flex-direction:column;gap:6px}
+.gcl-list-item{
+  width:100%;padding:9px 11px;border-radius:10px;border:1px solid var(--line);
+  background:rgba(255,255,255,.03);color:var(--text);text-align:left;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;
+}
+.gcl-list-item strong{font-size:13px;color:var(--text)}
+.gcl-list-item small{font-size:11px;color:var(--muted)}
+.gcl-list-item.is-active{
+  background:rgba(69,216,255,.15);
+  border-color:var(--data);
+}
+
+.gcl-table{
+  width:100%;border-collapse:collapse;font-size:13px;
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;
+}
+.gcl-table th,.gcl-table td{
+  padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;
+}
+.gcl-table th{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--muted);background:rgba(255,255,255,.04);
+}
+.gcl-table tr:last-child td{border-bottom:none}
+.gcl-table tr.is-active td{
+  background:rgba(255,209,102,.16);
+  color:var(--gold);
+  font-weight:700;
+}
+
+.gcl-code{
+  margin:0;padding:11px 12px;border-radius:10px;border:1px solid var(--line);
+  background:rgba(7,10,28,.7);color:var(--text);font-family:var(--mono);font-size:12px;
+  line-height:1.5;overflow-x:auto;white-space:pre-wrap;
+}
+
+.gcl-mail-card{
+  padding:12px;border-radius:12px;border:1px solid var(--line);
+  background:rgba(255,255,255,.04);display:flex;flex-direction:column;gap:6px;font-size:13px;
+}
+.gcl-mail-card strong{color:var(--gold)}
+
+.gcl-wireframe{
+  padding:12px;border-radius:12px;border:1px solid var(--line);
+  background:rgba(255,255,255,.04);display:flex;flex-direction:column;gap:8px;
+}
+.gcl-wireframe.is-wire{
+  border-style:dashed;border-width:2px;background:rgba(255,255,255,.01);
+}
+.gcl-wf-box{
+  padding:8px 10px;border-radius:8px;border:1px dashed var(--line);
+  background:rgba(69,216,255,.08);font-size:12px;font-weight:700;text-align:center;
+}
+.gcl-wf-body{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:8px}
+
+/* Sankofa Parchment Overrides for Ghana SHS Computing Labs */
+.theme-sankofa .gcl-bit-btn{
+  background:#fffaf0;border-color:#c8b58d;color:#26382d;
+}
+.theme-sankofa .gcl-bit-btn small{color:#4b594c}
+.theme-sankofa .math-lab .gcl-bit-btn.is-on,
+.theme-sankofa .gcl-bit-btn.is-on{
+  background:#e1f0e6;border-color:#1e684b;color:#174b36;
+  box-shadow:0 0 0 1px rgba(30,104,75,.28);
+}
+.theme-sankofa .math-lab .gcl-btn-row .btn.ghost[aria-pressed="true"],
+.theme-sankofa .math-lab .gcl-btn-row .btn.ghost[aria-pressed="true"]:hover:not(:disabled){
+  background:#1e684b;border-color:#174b36;color:#fffaf0;
+}
+.theme-sankofa .gcl-step-card,
+.theme-sankofa .gcl-list-item,
+.theme-sankofa .gcl-mail-card{
+  background:#fffaf0;border-color:#cbb890;color:#26382d;
+}
+.theme-sankofa .gcl-step-card strong,
+.theme-sankofa .gcl-mail-card strong{color:#7d560f}
+.theme-sankofa .gcl-step-card small,
+.theme-sankofa .gcl-list-item small{color:#4b594c}
+.theme-sankofa .gcl-step-card.is-active,
+.theme-sankofa .gcl-list-item.is-active{
+  background:#e1f0e6;border-color:#1e684b;color:#174b36;
+}
+.theme-sankofa .gcl-table{border-color:#cbb890;background:#fffaf0;color:#26382d}
+.theme-sankofa .gcl-table th{background:#efe4cf;color:#3c4a3e;border-bottom-color:#cbb890}
+.theme-sankofa .gcl-table td{border-bottom-color:#e2d4b7}
+.theme-sankofa .gcl-table tr.is-active td{
+  background:#e1f0e6;color:#174b36;
+}
+.theme-sankofa .gcl-code{
+  background:#fbf4e6;border-color:#c8b58d;color:#26382d;
+}
+.theme-sankofa .gcl-wireframe{
+  background:#fffaf0;border-color:#b7a274;color:#26382d;
+}
+.theme-sankofa .gcl-wf-box{
+  background:#eef3ea;border-color:#1e684b;color:#1e684b;
+}
+@media(max-width:640px){
+  .gcl-wf-body{grid-template-columns:1fr}
+  .gcl-bit-btn{min-width:38px;padding:6px 5px}
+}
+
 /* Italian grammar: verb tables (tavole attive dei verbi) */
 .itv{margin:0;display:flex;flex-direction:column;gap:10px}
 .itv figcaption{font-family:var(--display,inherit);font-size:18px;color:var(--sakura);text-align:center}
