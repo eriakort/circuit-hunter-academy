@@ -9,6 +9,7 @@ import { getChemVisual } from "./chemVisuals";
 import { getHistGeoVisual } from "./histGeoVisuals";
 import { getMathAdvVisual } from "./mathAdvVisuals";
 import { animateVisual } from "./visualsMotion";
+import { csMotion } from "./csMotion";
 
 import { PHYS_VISUAL_BUILDERS } from './physVisualsG9';
 import { MATH9_BUILDERS } from './mathVisualsG9';
@@ -72,7 +73,11 @@ export const VIS: Record<string, () => string> = {
   ['music',['Art & music','Arte e musica'],['Digital drawing, animation, music production.','Disegno digitale, animazione, produzione musicale.']],
 ]);},
   "feed": function feed(){
-  const posts=L([['Dance video','You watched 3 like it',96],['Anime clip','You liked 12 like it',91],['Friend\'s photo','You often comment',74],['News article','You rarely open these',22]],[['Video di ballo','Ne hai guardati 3 simili',96],['Clip anime','Ne hai messi 12 "mi piace"',91],['Foto di un\'amica','Commenti spesso',74],['Articolo di notizie','Li apri raramente',22]]);
+  const posts=[
+    [L(['Dance video','Video di ballo']),L(['You watched 3 like it','Ne hai guardati 3 simili']),96],
+    [L(['Anime clip','Clip anime']),L(['You liked 12 like it','Ne hai messi 12 "mi piace"']),91],
+    [L(['Friend\'s photo','Foto di un\'amica']),L(['You often comment','Commenti spesso']),74],
+    [L(['News article','Articolo di notizie']),L(['You rarely open these','Li apri raramente']),22]];
   return `<div class="ladder">${posts.map(p=>`<div class="rung"><b>${p[2]}</b><span><b style="font-family:var(--body);color:var(--text)">${p[0]}</b> · ${p[1]}</span></div>`).join('')}</div>
    <p class="muted" style="margin-top:8px;font-size:14px">${L(['Example scores: the feed algorithm ranks posts and shows the highest first.','Punteggi di esempio: l\'algoritmo del feed ordina i post e mostra prima quelli col punteggio più alto.'])}</p>`;
 },
@@ -896,7 +901,7 @@ for (const [key, build] of Object.entries(G5_SCIENCE_BUILDERS)) VIS[key] = () =>
 
 export function getVisualHtml(key: string, lang: Language, missionId?: string): string {
   currentLang = lang;
-  if (VIS[key]) return animateVisual(VIS[key]());
+  if (VIS[key]) return animateVisual(csMotion(key, VIS[key]()));
   const grade5Math = getGrade5MathVisual(key, lang);
   if (grade5Math !== null) return grade5Math;
   const chemVisual = getChemVisual(key, lang);

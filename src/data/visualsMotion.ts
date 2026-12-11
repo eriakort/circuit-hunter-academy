@@ -8,7 +8,7 @@
  * animations through the global rule and SMIL through the effect in MissionScreen.
  */
 
-const HAS_MOTION = /<animate|<set\b|class="[^"]*\b(anim|scan|spin|flow|float|pulse|vm-tour|vm-sweep)\b/;
+const HAS_MOTION = /<animate|<set\b|class="[^"]*\b(anim|scan|spin|flow|float|pulse|vm-tour|vm-sweep|cm-[a-z0-9-]+)(?=[\s"])/;
 
 const MAX_SHAPES = 9;
 
