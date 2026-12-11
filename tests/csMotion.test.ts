@@ -3,7 +3,8 @@ import { VIS, getVisualHtml } from '../src/data/visuals';
 
 // Computer Science diagrams that carry concept-specific motion (src/data/csMotion.ts).
 const KEYS = ['switches', 'places', 'div2', 'units', 'asciitable', 'unicode', 'rgbmix', 'rle', 'hex', 'infowords', 'recipe', 'pixels',
-  'ioflow', 'email', 'share', 'calendar', 'wp', 'ergo', 'sheetvis', 'pytypes', 'pyops', 'rangevis', 'powercut', 'props', 'badalgo', 'ct', 'sciences', 'feed', 'divide', 'hwsw', 'pyramid', 'both', 'earth', 'stack', 'osjobs', 'process', 'gui', 'fileops', 'apps', 'licences', 'networks', 'webnet', 'search', 'phishing', 'netiquette', 'iot', 'cia', 'pwdtips', 'malware', 'netsec', 'safeweb', 'backup', 'cloudmodels', 'videocall', 'wpformats', 'wpextra', 'autofill', 'sheetfn', 'slides', 'slidetips', 'slidefx', 'pioneers', 'langlevels', 'compinterp', 'climate', 'fifolifo'];
+  'ioflow', 'email', 'share', 'calendar', 'wp', 'ergo', 'sheetvis', 'pytypes', 'pyops', 'rangevis', 'powercut', 'props', 'badalgo', 'ct', 'sciences', 'feed', 'divide', 'hwsw', 'pyramid', 'both', 'earth', 'stack', 'osjobs', 'process', 'gui', 'fileops', 'apps', 'licences', 'networks', 'webnet', 'search', 'phishing', 'netiquette', 'iot', 'cia', 'pwdtips', 'malware', 'netsec', 'safeweb', 'backup', 'cloudmodels', 'videocall', 'wpformats', 'wpextra', 'autofill', 'sheetfn', 'slides', 'slidetips', 'slidefx', 'pioneers', 'langlevels', 'compinterp', 'climate', 'fifolifo',
+  'flowex', 'structures', 'sampling', 'charts', 'ramstick', 'g5s-food-chains', 'g5s-scientific-investigation'];
 const text = (h: string) => h.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 
 for (const key of KEYS) {
@@ -16,7 +17,7 @@ for (const key of KEYS) {
     assert.equal(text(html), text(VIS[key]()), `${key} (${lang}) keeps exactly the same text`);
   }
 }
-console.log(`csMotion.test.ts ok! ${KEYS.length} Computer Science diagrams have concept-specific motion and unchanged text.`);
+console.log(`csMotion.test.ts ok! ${KEYS.length} Computer Science and Grade 5 science diagrams have concept-specific motion and unchanged text.`);
 
 // The feed-algorithm diagram once printed "undefined" and single letters instead of its posts.
 for (const lang of ['en', 'it', 'pt', 'es', 'fr', 'de'] as const) {

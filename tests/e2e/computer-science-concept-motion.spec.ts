@@ -3,7 +3,8 @@ import { MISSIONS } from '../../src/data/gameData';
 
 // Diagrams whose motion shows the idea they teach (src/data/csMotion.ts).
 const KEYS = ['switches', 'places', 'div2', 'units', 'asciitable', 'unicode', 'rgbmix', 'rle', 'hex', 'infowords', 'recipe', 'pixels',
-  'ioflow', 'email', 'share', 'calendar', 'wp', 'ergo', 'sheetvis', 'rangevis', 'pyops', 'props', 'hwsw', 'malware', 'stack', 'networks'];
+  'ioflow', 'email', 'share', 'calendar', 'wp', 'ergo', 'sheetvis', 'rangevis', 'pyops', 'props', 'hwsw', 'malware', 'stack', 'networks',
+  'flowex', 'structures', 'sampling', 'charts', 'ramstick'];
 
 function locate(key: string) {
   for (let m = 0; m < MISSIONS.length; m++) {
