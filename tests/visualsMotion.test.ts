@@ -3,7 +3,7 @@ import { VIS, getVisualHtml } from '../src/data/visuals';
 import { animateVisual } from '../src/data/visualsMotion';
 import { ITALIAN_QUINTA_VISUAL_KEYS, getItalianQuintaVisual } from '../src/data/italianQuintaVisuals';
 
-const MOTION = /<animate|<set\b|class="[^"]*\b(anim|scan|spin|flow|float|pulse|vm-tour|vm-sweep|itv-lit|itv-grow|g5m-rows)\b/;
+const MOTION = /<animate|<set\b|class="[^"]*\b(anim|scan|spin|flow|float|pulse|vm-tour|vm-sweep|itv-lit|itv-grow|g5m-rows|cm-[a-z0-9-]+)(?=[\s"])/;
 
 for (const key of Object.keys(VIS)) {
   for (const lang of ['en', 'it'] as const) {
