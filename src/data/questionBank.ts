@@ -5,6 +5,7 @@ import { EXTRA_MATH_QUESTIONS } from './mathQuestions';
 import { ITALIAN_GRAMMAR_TOPICS } from './italianGrammar';
 import { shuffle } from '../helpers';
 import { HISTORY5_BOOK_QUESTIONS } from './historyG5BookQuestions';
+import { CS_CH4_QUESTIONS } from './csCh4Questions';
 
 // Compile all questions from missions into an indexed bank
 let cachedBank: TaggedQuestion[] | null = null;
@@ -39,25 +40,36 @@ export function getCompleteQuestionBank(): TaggedQuestion[] {
   bank.push(...EXTRA_PHYSICS_QUESTIONS);
   bank.push(...EXTRA_MATH_QUESTIONS);
 
-  // Supplemental Grade 5 History questions organised by the approved textbook's topics.
-  HISTORY5_BOOK_QUESTIONS.forEach((item, index) => {
-    const mission = MISSIONS.find(m => m.id === item.missionId);
-    if (!mission) return;
-    const arc = ARCS[mission.arc];
-    bank.push({
-      q: item.q,
-      a: item.a,
-      why: item.why,
-      id: `${item.missionId}-book${index}`,
-      subject: (arc?.subject || 'hist5') as SubjectId,
-      unitIndex: arc?.unit ?? 0,
-      arcIndex: mission.arc,
-      missionId: mission.id,
-      chapterTitle: arc?.title || mission.title,
-      missionTitle: mission.title,
-      bookRef: item.bookRef
+  // Supplemental textbook-based questions join the test pool of the mission they belong to.
+  const addMissionQuestions = (
+    items: Array<{ missionId: string; q: BilingualText; a: BilingualText[]; why: BilingualText; bookRef: string }>,
+    idTag: (index: number) => string,
+    fallbackSubject: SubjectId
+  ) => {
+    items.forEach((item, index) => {
+      const mission = MISSIONS.find(m => m.id === item.missionId);
+      if (!mission) return;
+      const arc = ARCS[mission.arc];
+      bank.push({
+        q: item.q,
+        a: item.a,
+        why: item.why,
+        id: `${item.missionId}-${idTag(index)}`,
+        subject: (arc?.subject || fallbackSubject) as SubjectId,
+        unitIndex: arc?.unit ?? 0,
+        arcIndex: mission.arc,
+        missionId: mission.id,
+        chapterTitle: arc?.title || mission.title,
+        missionTitle: mission.title,
+        bookRef: item.bookRef
+      });
     });
-  });
+  };
+
+  // Grade 5 History questions organised by the approved textbook's topics.
+  addMissionQuestions(HISTORY5_BOOK_QUESTIONS, index => `book${index}`, 'hist5');
+  // Computer Science Chapter 4 (operating systems & applications): the teacher's 100-question set.
+  addMissionQuestions(CS_CH4_QUESTIONS, index => `ch4q${index + 1}`, 'cs');
 
   // Reuse the exact grammar MCQs shown in Grammar Training; keep one source of truth.
   ITALIAN_GRAMMAR_TOPICS.forEach(topic => {
