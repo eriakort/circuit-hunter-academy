@@ -6,6 +6,7 @@ import { ITALIAN_GRAMMAR_TOPICS } from './italianGrammar';
 import { shuffle } from '../helpers';
 import { HISTORY5_BOOK_QUESTIONS } from './historyG5BookQuestions';
 import { CS_CH4_QUESTIONS } from './csCh4Questions';
+import { CS_CH4_BOOK_QUESTIONS } from './csCh4BookQuestions';
 
 // Compile all questions from missions into an indexed bank
 let cachedBank: TaggedQuestion[] | null = null;
@@ -70,6 +71,8 @@ export function getCompleteQuestionBank(): TaggedQuestion[] {
   addMissionQuestions(HISTORY5_BOOK_QUESTIONS, index => `book${index}`, 'hist5');
   // Computer Science Chapter 4 (operating systems & applications): the teacher's 100-question set.
   addMissionQuestions(CS_CH4_QUESTIONS, index => `ch4q${index + 1}`, 'cs');
+  // ...plus questions written from the textbook pages 72–95 in the same style.
+  addMissionQuestions(CS_CH4_BOOK_QUESTIONS, index => `ch4b${index + 1}`, 'cs');
 
   // Reuse the exact grammar MCQs shown in Grammar Training; keep one source of truth.
   ITALIAN_GRAMMAR_TOPICS.forEach(topic => {
