@@ -26,6 +26,9 @@ export const TestScreen: React.FC = () => {
   const categories = useMemo(() => getCategories(curSub), [curSub]);
   const [selectedCatId, setSelectedCatId] = useState<string>(() => categories[0]?.id || '');
   const [questionCount, setQuestionCount] = useState<number>(10);
+  // Custom count: the learner types any number from 1 up to the questions available.
+  const [customMode, setCustomMode] = useState(false);
+  const [customText, setCustomText] = useState('10');
   const [testMode, setTestMode] = useState<'practice' | 'exam'>('practice');
 
   // Active Test State
@@ -49,9 +52,15 @@ export const TestScreen: React.FC = () => {
     return filterQuestionPool(curSub, selectedCategory);
   }, [curSub, selectedCategory]);
 
+  const customParsed = /^\d+$/.test(customText.trim()) ? parseInt(customText.trim(), 10) : NaN;
+  const customValid = Number.isFinite(customParsed) && customParsed >= 1;
+  const customEffective = customValid ? Math.min(customParsed, pool.length) : 0;
+  const effectiveCount = customMode ? customEffective : questionCount;
+  const canStart = pool.length > 0 && (!customMode || customValid);
+
   const startTest = () => {
-    if (pool.length === 0) return;
-    const picked = pickRandomQuestions(pool, questionCount);
+    if (!canStart) return;
+    const picked = pickRandomQuestions(pool, effectiveCount);
 
     const prepared = picked.map(q => {
       const shuffledAnswerIndexes = shuffle(q.a.map((_, index) => index));
@@ -153,7 +162,7 @@ export const TestScreen: React.FC = () => {
           <div className="row" style={{ gap: '8px' }}>
             {[5, 10, 15, 0].map(cnt => {
               const label = cnt === 0 ? L(['All Available', 'Tutte le disponibili'], lang) : `${cnt}`;
-              const isSelected = questionCount === cnt;
+              const isSelected = !customMode && questionCount === cnt;
               const disabled = cnt !== 0 && pool.length < cnt && cnt > 5;
 
               return (
@@ -162,13 +171,46 @@ export const TestScreen: React.FC = () => {
                   type="button"
                   className={`btn ${isSelected ? '' : 'ghost'}`}
                   disabled={disabled}
-                  onClick={() => setQuestionCount(cnt)}
+                  onClick={() => { setCustomMode(false); setQuestionCount(cnt); }}
                 >
                   {label}
                 </button>
               );
             })}
+            <button
+              type="button"
+              className={`btn ${customMode ? '' : 'ghost'}`}
+              aria-pressed={customMode}
+              onClick={() => setCustomMode(true)}
+            >
+              {L(['Custom', 'Personalizzato'], lang)}
+            </button>
           </div>
+          {customMode && (
+            <div style={{ marginTop: '10px' }}>
+              <label className="row" style={{ gap: '8px', alignItems: 'center' }}>
+                <span>{L(['How many questions?', 'Quante domande?'], lang)}</span>
+                <input
+                  type="number"
+                  inputMode="numeric"
+                  min={1}
+                  max={Math.max(1, pool.length)}
+                  value={customText}
+                  aria-label={L(['How many questions?', 'Quante domande?'], lang)}
+                  onChange={e => setCustomText(e.target.value)}
+                  style={{ width: '90px', padding: '8px 10px', borderRadius: '10px', border: '1px solid var(--line, #3a3f7a)', background: 'rgba(255,255,255,0.06)', color: 'inherit', font: 'inherit' }}
+                />
+                <span className="muted" style={{ fontSize: '13px' }}>
+                  {L(['Between 1 and', 'Tra 1 e'], lang)} {pool.length}
+                </span>
+              </label>
+              {customValid && (
+                <div className="muted" style={{ fontSize: '13px', marginTop: '4px' }}>
+                  {L(['Questions in this test', 'Domande in questo test'], lang)}: <b>{customEffective}</b>
+                </div>
+              )}
+            </div>
+          )}
           <div className="muted" style={{ fontSize: '13px', marginTop: '6px' }}>
             {L(['Pool size', 'Dimensione pool'], lang)}: <b>{pool.length}</b> {L(['questions available', 'domande disponibili'], lang)}
           </div>
@@ -208,7 +250,7 @@ export const TestScreen: React.FC = () => {
           <button
             type="button"
             className="btn"
-            disabled={pool.length === 0}
+            disabled={!canStart}
             onClick={startTest}
           >
             {L(['Start Knowledge Test', 'Inizia il Test'], lang)}
