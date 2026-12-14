@@ -8,6 +8,7 @@ import {
   ListeningTheme,
   ListeningPassage
 } from '../data/italianListening';
+import { loadListeningPrefs, saveListeningPrefs } from '../listeningPrefs';
 import { LISTEN_UI, LISTEN_THEME_UI, partialScoreLine } from '../data/italianListeningUi';
 import { getItalianListeningSceneSvg } from '../data/italianVisuals';
 import {
@@ -34,16 +35,17 @@ export const ItalianListeningScreen: React.FC = () => {
   const { lang } = state;
   const T = (key: keyof typeof LISTEN_UI) => L(LISTEN_UI[key], lang);
 
-  const [level, setLevel] = useState<GrammarLevel>('A1');
-  const [theme, setTheme] = useState<ListeningTheme>('everyday');
-  const [passageIndex, setPassageIndex] = useState(0);
-  const [speed, setSpeed] = useState(0.9);
+  const saved = useMemo(() => loadListeningPrefs(), []);
+  const [level, setLevel] = useState<GrammarLevel>(saved.level);
+  const [theme, setTheme] = useState<ListeningTheme>(saved.theme);
+  const [passageIndex, setPassageIndex] = useState(saved.passageIndex);
+  const [speed, setSpeed] = useState(saved.speed);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [isPaused, setIsPaused] = useState(false);
   const [audioError, setAudioError] = useState<string | null>(null);
   const [showTranscript, setShowTranscript] = useState(false);
   const [answers, setAnswers] = useState<Record<string, number>>({});
-  const [sessionScores, setSessionScores] = useState<Record<string, { correct: number; total: number }>>({});
+  const [sessionScores, setSessionScores] = useState<Record<string, { correct: number; total: number }>>(saved.scores);
   const utteranceKeyRef = useRef<string | null>(null);
 
   const passages = useMemo(
@@ -52,6 +54,7 @@ export const ItalianListeningScreen: React.FC = () => {
   );
   const passage: ListeningPassage | undefined = passages[passageIndex] || passages[0];
 
+  useEffect(() => { saveListeningPrefs({ level, theme, passageIndex, speed, scores: sessionScores }); }, [level, theme, passageIndex, speed, sessionScores]);
   useEffect(() => () => { stopSpeaking(); }, []);
   useEffect(() => {
     stopSpeaking();
